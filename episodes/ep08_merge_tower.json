@@ -1,0 +1,62 @@
+{
+  "episode": "ep08_merge_tower",
+  "title": "NEON MERGE TOWER",
+  "hook": "SAME NUMBER = MERGE x2",
+  "subtitle": "can it reach 256 before the red line?",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "substeps": 5,
+  "tank": {
+    "x0": 130.0,
+    "x1": 950.0,
+    "y0": 450.0,
+    "y1": 1470.0,
+    "limit_y": 550.0
+  },
+  "drop_y": 488.0,
+  "drop_interval": 0.60,
+  "drop_sweep_omega": 1.38,
+  "drop_probs": [0.44, 0.36, 0.20],
+  "tiers": [
+    {"val": 2,   "r": 24.0,  "hex": "#38F2FF"},
+    {"val": 4,   "r": 32.0,  "hex": "#4A8CFF"},
+    {"val": 8,   "r": 42.0,  "hex": "#6E6BFF"},
+    {"val": 16,  "r": 54.0,  "hex": "#A65CFF"},
+    {"val": 32,  "r": 68.0,  "hex": "#DE48E6"},
+    {"val": 64,  "r": 86.0,  "hex": "#FF429D"},
+    {"val": 128, "r": 108.0, "hex": "#FF8C3B"},
+    {"val": 256, "r": 136.0, "hex": "#FFC83D"}
+  ],
+  "gravity": 1220.0,
+  "wall_restitution": 0.30,
+  "orb_restitution": 0.26,
+  "damping": 0.994,
+  "max_orbs": 180,
+  "climax_hold_sec": 1.1,
+  "reform_sec": 2.3,
+  "seed": 20268002,
+  "output": "e:\\Anti-short\\renders\\ep08_merge_tower.mp4",
+  "palette": {
+    "bg_center": "#10142D",
+    "bg_edge": "#040610",
+    "tank_rim": "#496199",
+    "limit_red": "#FF3B6B"
+  },
+  "scale_hz": [
+    293.66,
+    329.63,
+    349.23,
+    392.00,
+    440.00,
+    466.16,
+    523.25,
+    587.33,
+    659.25,
+    698.46,
+    783.99,
+    880.00,
+    1046.50,
+    1174.66
+  ]
+}

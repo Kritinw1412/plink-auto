@@ -67,6 +67,26 @@
       "video": "renders/ep06_laser_splitter.mp4",
       "sha256": "128adc705aa62b8a5a4b4e3ff354072c9b330043ac7a24380cc9d5c644e325b2",
       "platforms": {}
+    },
+    "ep07_prism_slicer": {
+      "video": "renders/ep07_prism_slicer.mp4",
+      "sha256": "b7bcb0b63d4570a5331a8fb92c37bc132f646dbb62279c6b652cbac105ad79e4",
+      "platforms": {}
+    },
+    "ep08_merge_tower": {
+      "video": "renders/ep08_merge_tower.mp4",
+      "sha256": "8d49f8776db0a478d279b585eff318781f2ddadea956056ff61e5cd37fe20869",
+      "platforms": {}
+    },
+    "ep09_bridge_stress": {
+      "video": "renders/ep09_bridge_stress.mp4",
+      "sha256": "ce38b62c66c37b5f0cc596f0456cf8c291f9b12c5164371ff3952a57afcb6564",
+      "platforms": {}
+    },
+    "ep10_laser_royale": {
+      "video": "renders/ep10_laser_royale.mp4",
+      "sha256": "3fb6cb12969286a158666c877cf6e2a07a07f6233b1c77095ca54d9dfcadeb76",
+      "platforms": {}
     }
   }
 }

@@ -1,0 +1,61 @@
+{
+  "episode": "ep07_prism_slicer",
+  "title": "CRYSTAL PRISM SLICER",
+  "hook": "LASER SLICES = x2 SHARDS",
+  "subtitle": "can the glass tank hold them all?",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "substeps": 4,
+  "tank": {
+    "x0": 120.0,
+    "x1": 960.0,
+    "y0": 470.0,
+    "y1": 1460.0,
+    "limit_y": 590.0
+  },
+  "r0": 118.0,
+  "r_min": 25.0,
+  "split_ratio": 0.80,
+  "max_shards": 320,
+  "gravity": 1080.0,
+  "wall_restitution": 0.42,
+  "shard_restitution": 0.32,
+  "damping": 0.996,
+  "laser_speed": 410.0,
+  "slice_cooldown": 7.9,
+  "climax_hold_sec": 0.9,
+  "reform_sec": 2.3,
+  "seed": 20267001,
+  "output": "e:\\Anti-short\\renders\\ep07_prism_slicer.mp4",
+  "palette": {
+    "bg_center": "#10142D",
+    "bg_edge": "#040610",
+    "tank_rim": "#496199",
+    "limit_red": "#FF3B6B",
+    "laser_core": "#FF2E93",
+    "orb_stops": [
+      [0.00, "#38F2FF"],
+      [0.28, "#4A8CFF"],
+      [0.56, "#A65CFF"],
+      [0.82, "#FF42B4"],
+      [1.00, "#FFC83D"]
+    ]
+  },
+  "scale_hz": [
+    293.66,
+    329.63,
+    349.23,
+    392.00,
+    440.00,
+    466.16,
+    523.25,
+    587.33,
+    659.25,
+    698.46,
+    783.99,
+    880.00,
+    1046.50,
+    1174.66
+  ]
+}

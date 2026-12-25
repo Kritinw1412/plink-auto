@@ -1,0 +1,59 @@
+{
+  "episode": "ep09_bridge_stress",
+  "title": "BRIDGE STRESS LIMIT",
+  "hook": "HOW MANY ORBS TO BREAK IT?",
+  "subtitle": "watch the crystal bridge bend to 100%",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "substeps": 5,
+  "bridge": {
+    "x0": 140.0,
+    "x1": 940.0,
+    "y_base": 1080.0,
+    "thickness": 28.0,
+    "max_sag": 96.0,
+    "max_load": 70.0
+  },
+  "drop_y": 465.0,
+  "drop_interval": 0.90,
+  "drop_sweep_omega": 1.45,
+  "orb_r_min": 25.0,
+  "orb_r_max": 35.0,
+  "gravity": 1160.0,
+  "restitution": 0.28,
+  "wall_restitution": 0.32,
+  "damping": 0.994,
+  "climax_hold_sec": 1.25,
+  "reform_sec": 2.25,
+  "seed": null,
+  "output": "e:\\Anti-short\\renders\\ep09_bridge_stress.mp4",
+  "palette": {
+    "bg_center": "#10142D",
+    "bg_edge": "#040610",
+    "wall_rim": "#3F5385",
+    "orb_stops": [
+      [0.00, "#38F2FF"],
+      [0.35, "#4A8CFF"],
+      [0.65, "#A65CFF"],
+      [0.85, "#FF8C3B"],
+      [1.00, "#FF3B6B"]
+    ]
+  },
+  "scale_hz": [
+    293.66,
+    329.63,
+    349.23,
+    392.00,
+    440.00,
+    466.16,
+    523.25,
+    587.33,
+    659.25,
+    698.46,
+    783.99,
+    880.00,
+    1046.50,
+    1174.66
+  ]
+}
