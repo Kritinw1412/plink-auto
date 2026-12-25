@@ -57,6 +57,11 @@
       "video": "renders/ep04_gravity_slingshot.mp4",
       "sha256": "34abc474a82a01f15b80dbc0aa152160f4c4ce508dcde28ca6e2aef89e7de745",
       "platforms": {}
+    },
+    "ep05_growing_orb": {
+      "video": "renders/ep05_growing_orb.mp4",
+      "sha256": "bdb25d3e8410a0f8f71493c8349c404df8e8cad818eb3d7cd424d12cf1411528",
+      "platforms": {}
     }
   }
 }
