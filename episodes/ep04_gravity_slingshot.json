@@ -1,0 +1,52 @@
+{
+  "episode": "ep04_gravity_slingshot",
+  "title": "GRAVITY SLINGSHOT",
+  "subtitle": "60 BODIES • ONLY 1 SURVIVES",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "min_duration": 62.0,
+  "max_duration": 95.0,
+  "seed": 20264001,
+  "arena": {
+    "cx": 540,
+    "cy": 960,
+    "radius": 445,
+    "core_radius": 28
+  },
+  "physics": {
+    "num_bodies": 60,
+    "base_radius": 5.8,
+    "max_radius": 50.0,
+    "gm_core": 22000000.0,
+    "gm_body": 60000.0,
+    "softening": 34.0,
+    "wall_restitution": 0.99,
+    "core_restitution": 1.02,
+    "drag": 0.0005,
+    "max_speed": 980.0,
+    "substeps": 4,
+    "celebrate_sec": 1.25,
+    "reform_sec": 2.0
+  },
+  "colors": [
+    "#38F2FF",
+    "#A864FF",
+    "#FF5EC7",
+    "#FFC857"
+  ],
+  "bg": {
+    "center": "#10142A",
+    "edge": "#05060C"
+  },
+  "audio": {
+    "sample_rate": 48000,
+    "scale_hz": [
+      146.83, 174.61, 196.00, 220.00, 261.63,
+      293.66, 349.23, 392.00, 440.00, 523.25,
+      587.33, 698.46, 783.99, 880.00, 1046.50
+    ],
+    "master_gain_db": -1.5
+  },
+  "font_path": "C:\\Windows\\Fonts\\bahnschrift.ttf"
+}

@@ -9,6 +9,7 @@ Credentials are loaded strictly from `e:\\Anti-short\\.env` (never hardcoded).
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import math
 import os
@@ -23,7 +24,108 @@ import requests
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_ENV = ROOT_DIR / ".env"
+REGISTRY_PATH = ROOT_DIR / "published_registry.json"
+ALL_PLATFORMS = ("yt", "fb", "ig", "tt")
 META_API_VERSION = os.environ.get("META_GRAPH_VERSION", "v27.0")
+
+
+def file_sha256(path: Path) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def load_registry(path: Path = REGISTRY_PATH) -> dict:
+    if not path.exists():
+        return {"episodes": {}}
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def save_registry(reg: dict, path: Path = REGISTRY_PATH) -> None:
+    path.write_text(json.dumps(reg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def find_existing_upload(reg: dict, episode_id: str, video_sha: str, platform: str) -> Tuple[str, dict] | None:
+    episodes = reg.get("episodes", {})
+    ep_entry = episodes.get(episode_id)
+    if ep_entry:
+        p_info = ep_entry.get("platforms", {}).get(platform)
+        if p_info:
+            return episode_id, p_info
+    for ep_id, ep_data in episodes.items():
+        p_info = ep_data.get("platforms", {}).get(platform)
+        if not p_info:
+            continue
+        if ep_data.get("sha256") == video_sha or p_info.get("sha256") == video_sha:
+            return ep_id, p_info
+    return None
+
+
+def record_upload(
+    reg: dict,
+    episode_id: str,
+    video_path: Path,
+    video_sha: str,
+    platform: str,
+    res: dict,
+    path: Path = REGISTRY_PATH,
+) -> None:
+    episodes = reg.setdefault("episodes", {})
+    try:
+        rel_video = video_path.resolve().relative_to(ROOT_DIR.resolve()).as_posix()
+    except ValueError:
+        rel_video = video_path.name
+    ep_entry = episodes.setdefault(
+        episode_id,
+        {"video": rel_video, "sha256": video_sha, "platforms": {}},
+    )
+    ep_entry.setdefault("video", rel_video)
+    ep_entry["sha256"] = video_sha
+
+    rec_id = res.get("video_id") or res.get("media_id") or res.get("container_id") or res.get("publish_id")
+    state = res.get("state") or res.get("status") or res.get("mode") or "uploaded"
+    entry: dict = {
+        "state": state,
+        "id": rec_id,
+        "url": res.get("url"),
+        "sha256": video_sha,
+        "uploaded_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    }
+    post_id = None
+    if isinstance(res.get("response"), dict):
+        post_id = res["response"].get("post_id")
+    if post_id:
+        entry["post_id"] = post_id
+    ep_entry.setdefault("platforms", {})[platform] = entry
+    save_registry(reg, path)
+
+
+def print_status_table(reg: dict) -> None:
+    episodes = reg.get("episodes", {})
+    if not episodes:
+        print("No episodes recorded in published_registry.json")
+        return
+    headers = ["Episode", "YT", "FB", "IG", "TT"]
+    rows: List[List[str]] = []
+    for ep_id in sorted(episodes.keys()):
+        plats = episodes[ep_id].get("platforms", {})
+        row = [ep_id]
+        for p in ALL_PLATFORMS:
+            info = plats.get(p)
+            if not info:
+                row.append("-")
+            else:
+                row.append(str(info.get("state") or "uploaded"))
+        rows.append(row)
+    widths = [max(len(headers[i]), *(len(r[i]) for r in rows)) for i in range(len(headers))]
+    fmt = " | ".join(f"{{:<{w}}}" for w in widths)
+    sep = "-+-".join("-" * w for w in widths)
+    print(fmt.format(*headers))
+    print(sep)
+    for r in rows:
+        print(fmt.format(*r))
 
 
 def load_dotenv(path: Path) -> Dict[str, str]:
@@ -444,13 +546,23 @@ def upload_tiktok(manifest: dict, video_path: Path, env_map: Dict[str, str], env
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Upload Anti-Short video via official APIs (YT, FB, IG, TT)")
-    parser.add_argument("manifest", type=Path, help="Path to episode upload manifest JSON")
+    parser.add_argument("manifest", nargs="?", type=Path, help="Path to episode upload manifest JSON")
     parser.add_argument("--platforms", default="yt,fb,ig,tt", help="Comma-separated: yt,fb,ig,tt")
     parser.add_argument("--env", type=Path, default=DEFAULT_ENV, help="Path to .env credentials file")
     parser.add_argument("--video-url", type=str, default=None, help="Public HTTPS URL for IG video_url mode")
     parser.add_argument("--video-path", type=Path, default=None, help="Override local video file path")
+    parser.add_argument("--status", action="store_true", help="Print published status matrix and exit")
+    parser.add_argument("--force", action="store_true", help="Bypass anti-duplicate registry guard")
     parser.add_argument("--dry-run", action="store_true", help="Validate video, payloads & .env without uploading")
     args = parser.parse_args()
+
+    reg = load_registry()
+    if args.status:
+        print_status_table(reg)
+        return
+
+    if not args.manifest:
+        parser.error("the following arguments are required: manifest (unless --status is used)")
 
     manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
     if args.video_url:
@@ -460,16 +572,20 @@ def main() -> None:
         print(f"ERROR: Video not found: {video_path}", file=sys.stderr)
         sys.exit(1)
 
+    episode_id = manifest.get("episode") or video_path.stem
+    video_sha = file_sha256(video_path)
+
     w, h, dur, vcodec, acodec, size_b = probe_video(video_path)
-    print(f"=== VIDEO CHECK: {video_path.name} ===")
+    print(f"=== VIDEO CHECK: {video_path.name} ({episode_id}) ===")
     print(f"Spec     : {w}x{h} | {dur:.2f}s | {vcodec}/{acodec} | {size_b / 1e6:.2f} MB")
+    print(f"SHA-256  : {video_sha[:16]}...")
     ok_spec = (w == 1080 and h == 1920 and dur >= 62.0 and dur <= 180.0 and vcodec == "h264" and acodec == "aac")
     print(f"Monetize : {'PASS' if ok_spec else 'CHECK WARN'} (9:16, 62-180s, H.264/AAC)")
 
     env_map = load_dotenv(args.env)
     platforms = [p.strip().lower() for p in args.platforms.split(",") if p.strip()]
     print(f"Mode     : {manifest.get('mode', 'draft')} | Schedule: {manifest.get('schedule_at') or 'none'}")
-    print(f"Targets  : {', '.join(platforms)}")
+    print(f"Targets  : {', '.join(platforms)} | Force: {args.force}")
 
     key_checks = {
         "yt": ["YT_CLIENT_SECRETS"],
@@ -481,6 +597,14 @@ def main() -> None:
     if args.dry_run:
         print("\n=== DRY RUN PAYLOAD & ENV CHECK ===")
         for p in platforms:
+            existing = None if args.force else find_existing_upload(reg, episode_id, video_sha, p)
+            if existing:
+                matched_ep, info = existing
+                rec_id = info.get("id") or "n/a"
+                print(
+                    f"[{p.upper()}] SKIP (ALREADY UPLOADED: ep={matched_ep}, state={info.get('state')}, id={rec_id})"
+                )
+                continue
             req_keys = key_checks.get(p, [])
             status = []
             for k in req_keys:
@@ -508,10 +632,21 @@ def main() -> None:
         if p not in runners:
             print(f"[{p.upper()}] SKIP unknown platform")
             continue
+        existing = None if args.force else find_existing_upload(reg, episode_id, video_sha, p)
+        if existing:
+            matched_ep, info = existing
+            rec_id = info.get("id") or "n/a"
+            print(
+                f"\n[{p.upper()}] SKIP duplicate (already uploaded: ep={matched_ep}, state={info.get('state')}, id={rec_id})",
+                flush=True,
+            )
+            results[p] = {"ok": True, "skipped_duplicate": True, "existing": info}
+            continue
         print(f"\n[{p.upper()}] Uploading...", flush=True)
         try:
             res = runners[p](manifest, video_path, env_map)
             results[p] = {"ok": True, **res}
+            record_upload(reg, episode_id, video_path, video_sha, p, res)
             print(f"[{p.upper()}] OK -> {json.dumps(res, ensure_ascii=False)}")
         except Exception as exc:
             results[p] = {"ok": False, "error": str(exc)}

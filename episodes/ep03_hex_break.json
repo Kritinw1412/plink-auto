@@ -1,0 +1,50 @@
+{
+  "episode": "ep03_hex_break",
+  "title": "HEX BREAK",
+  "subtitle": "BREAK 15 = +1 ORB • CLEAR 100%",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "min_duration": 62.0,
+  "max_duration": 95.0,
+  "seed": 20263001,
+  "arena": {
+    "x0": 96,
+    "y0": 330,
+    "width": 888,
+    "height": 1150
+  },
+  "hex": {
+    "radius": 37.0,
+    "spacing": 5.0,
+    "rings": 5
+  },
+  "physics": {
+    "orb_speed": 880.0,
+    "orb_radius": 14.0,
+    "substeps": 6,
+    "spawn_every_breaks": 15,
+    "max_orbs": 8,
+    "celebrate_sec": 1.15,
+    "reform_sec": 2.0
+  },
+  "tiers": {
+    "1": { "fill": "#0D3A4E", "edge": "#26E6FF" },
+    "2": { "fill": "#2E1552", "edge": "#B066FF" },
+    "3": { "fill": "#4C3108", "edge": "#FFC857" }
+  },
+  "bg": {
+    "center": "#11152A",
+    "edge": "#06070D"
+  },
+  "audio": {
+    "sample_rate": 48000,
+    "scale_hz": [
+      261.63, 293.66, 329.63, 392.00, 440.00,
+      523.25, 587.33, 659.25, 783.99, 880.00,
+      1046.50, 1174.66, 1318.51, 1567.98
+    ],
+    "master_gain_db": -1.5
+  },
+  "font_path": "C:\\Windows\\Fonts\\bahnschrift.ttf"
+}
