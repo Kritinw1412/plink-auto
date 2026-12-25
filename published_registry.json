@@ -62,6 +62,11 @@
       "video": "renders/ep05_growing_orb.mp4",
       "sha256": "bdb25d3e8410a0f8f71493c8349c404df8e8cad818eb3d7cd424d12cf1411528",
       "platforms": {}
+    },
+    "ep06_laser_splitter": {
+      "video": "renders/ep06_laser_splitter.mp4",
+      "sha256": "128adc705aa62b8a5a4b4e3ff354072c9b330043ac7a24380cc9d5c644e325b2",
+      "platforms": {}
     }
   }
 }

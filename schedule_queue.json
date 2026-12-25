@@ -1,4 +1,41 @@
 {
-  "_comment": "Add scheduled posts to 'items'. GitHub Actions checks every 30 min (PC can be OFF!). Example item: {\"id\": \"ep02\", \"manifest\": \"upload_pack/ep02.json\", \"video_url\": \"https://github.com/USER/REPO/releases/download/videos/ep02_territory_war.mp4\", \"platforms\": [\"fb\", \"ig\", \"tt\"], \"mode\": \"public\", \"schedule_at\": \"2026-12-26T18:00:00+07:00\", \"status\": \"pending\"}",
-  "items": []
+  "_comment": "Daily auto-publish queue (19:00 GMT+7). GitHub Actions checks every 30 min (PC can be OFF).",
+  "items": [
+    {
+      "id": "ep02",
+      "manifest": "upload_pack/ep02.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep02_territory_war.mp4",
+      "platforms": ["fb", "ig", "tt"],
+      "mode": "public",
+      "schedule_at": "2026-12-27T19:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep03",
+      "manifest": "upload_pack/ep03.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep03_hex_break.mp4",
+      "platforms": ["yt", "fb", "ig", "tt"],
+      "mode": "public",
+      "schedule_at": "2026-12-28T19:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep04",
+      "manifest": "upload_pack/ep04.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep04_gravity_slingshot.mp4",
+      "platforms": ["yt", "fb", "ig", "tt"],
+      "mode": "public",
+      "schedule_at": "2026-12-29T19:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep05",
+      "manifest": "upload_pack/ep05.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep05_growing_orb.mp4",
+      "platforms": ["yt", "fb", "ig", "tt"],
+      "mode": "public",
+      "schedule_at": "2026-12-30T19:00:00+07:00",
+      "status": "pending"
+    }
+  ]
 }

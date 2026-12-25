@@ -487,9 +487,19 @@ def upload_tiktok(manifest: dict, video_path: Path, env_map: Dict[str, str], env
     mode = manifest.get("mode", "draft")
 
     headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8"}
+    inbox_url = "https://open.tiktokapis.com/v2/post/publish/inbox/video/init/"
+    inbox_payload = {
+        "source_info": {
+            "source": "FILE_UPLOAD",
+            "video_size": size,
+            "chunk_size": chunk_size,
+            "total_chunk_count": total_chunks,
+        }
+    }
+    actual_mode = "INBOX_DRAFT"
     if mode == "public":
-        init_url = "https://open.tiktokapis.com/v2/post/publish/video/init/"
-        payload = {
+        direct_url = "https://open.tiktokapis.com/v2/post/publish/video/init/"
+        direct_payload = {
             "post_info": {
                 "title": tt_cfg.get("caption", "")[:2200],
                 "privacy_level": tt_cfg.get("privacy_level", "SELF_ONLY"),
@@ -504,19 +514,21 @@ def upload_tiktok(manifest: dict, video_path: Path, env_map: Dict[str, str], env
                 "total_chunk_count": total_chunks,
             },
         }
+        r1 = requests.post(direct_url, headers=headers, json=direct_payload, timeout=30)
+        if r1.status_code >= 400:
+            print(
+                f"    [TT] WARN: direct public init rejected ({r1.status_code}); falling back to INBOX_DRAFT.",
+                flush=True,
+            )
+            r1 = requests.post(inbox_url, headers=headers, json=inbox_payload, timeout=30)
+            actual_mode = "INBOX_DRAFT"
+        else:
+            actual_mode = "DIRECT"
     else:
         # Draft upload goes to creator's TikTok inbox so you review before posting
-        init_url = "https://open.tiktokapis.com/v2/post/publish/inbox/video/init/"
-        payload = {
-            "source_info": {
-                "source": "FILE_UPLOAD",
-                "video_size": size,
-                "chunk_size": chunk_size,
-                "total_chunk_count": total_chunks,
-            }
-        }
+        r1 = requests.post(inbox_url, headers=headers, json=inbox_payload, timeout=30)
+        actual_mode = "INBOX_DRAFT"
 
-    r1 = requests.post(init_url, headers=headers, json=payload, timeout=30)
     if r1.status_code >= 400:
         raise RuntimeError(f"TikTok init failed ({r1.status_code}): {r1.text}")
     data = r1.json().get("data", {})
@@ -541,7 +553,7 @@ def upload_tiktok(manifest: dict, video_path: Path, env_map: Dict[str, str], env
                 raise RuntimeError(f"TikTok chunk {i + 1} failed ({ru.status_code}): {ru.text}")
             print(f"    [TT] Chunk {i + 1}/{total_chunks} uploaded ({len(chunk) / 1e6:.2f} MB)", flush=True)
 
-    return {"publish_id": publish_id, "mode": "DIRECT" if mode == "public" else "INBOX_DRAFT"}
+    return {"publish_id": publish_id, "mode": actual_mode}
 
 
 def main() -> None:
