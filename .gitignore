@@ -1,0 +1,10 @@
+# Secrets & credentials — NEVER commit these!
+.env
+secrets/
+browser_profile/
+
+# Large rendered outputs (upload MP4s to GitHub Releases instead)
+renders/
+__pycache__/
+*.pyc
+*.log

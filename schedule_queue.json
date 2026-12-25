@@ -1,0 +1,4 @@
+{
+  "_comment": "Add scheduled posts to 'items'. GitHub Actions checks every 30 min (PC can be OFF!). Example item: {\"id\": \"ep02\", \"manifest\": \"upload_pack/ep02.json\", \"video_url\": \"https://github.com/USER/REPO/releases/download/videos/ep02_territory_war.mp4\", \"platforms\": [\"fb\", \"ig\", \"tt\"], \"mode\": \"public\", \"schedule_at\": \"2026-12-26T18:00:00+07:00\", \"status\": \"pending\"}",
+  "items": []
+}

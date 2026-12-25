@@ -1,0 +1,66 @@
+{
+  "episode": "ep01_orbital_prism",
+  "title": "ORBITAL PRISM",
+  "subtitle": "12 RINGS • MUSICAL ESCAPE",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "duration": 62.0,
+  "seed": 20261225,
+  "arena": {
+    "cx": 540,
+    "cy": 960,
+    "num_rings": 12,
+    "inner_radius": 118,
+    "outer_radius": 442,
+    "ring_thickness": 6,
+    "outer_tick_radius": 482,
+    "num_ticks": 72
+  },
+  "physics": {
+    "gravity": 560.0,
+    "restitution": 1.004,
+    "min_speed": 260.0,
+    "max_speed": 900.0,
+    "substeps": 6,
+    "orb_radius": 10,
+    "max_orbs": 16,
+    "orbs_per_break": 1,
+    "door_width_px": 56.0,
+    "init_orb_offset": [0.0, -38.0],
+    "init_orb_vel": [185.0, -250.0]
+  },
+  "timeline": {
+    "climax_window": [58.6, 59.4],
+    "reform_delay": 1.05,
+    "first_break_window": [2.5, 7.5]
+  },
+  "palette": [
+    "#38F2FF",
+    "#28C7FF",
+    "#4B9BFF",
+    "#7A7AFF",
+    "#A864FF",
+    "#D95BFF",
+    "#FF5ED2",
+    "#FF5C97",
+    "#FF6E6B",
+    "#FF9B54",
+    "#FFC857",
+    "#FFF07C"
+  ],
+  "bg": {
+    "center": "#101428",
+    "edge": "#06070D"
+  },
+  "audio": {
+    "sample_rate": 48000,
+    "scale_hz": [
+      293.66, 349.23, 392.00, 440.00, 523.25,
+      587.33, 698.46, 783.99, 880.00, 1046.50,
+      1174.66, 1396.91, 1567.98, 1760.00
+    ],
+    "master_gain_db": -1.5
+  },
+  "font_path": "C:\\Windows\\Fonts\\bahnschrift.ttf"
+}

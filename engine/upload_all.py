@@ -1,0 +1,525 @@
+"""Official-API 1-command uploader for YouTube Shorts, Facebook Reels, Instagram Reels, and TikTok.
+
+Usage:
+  python engine/upload_all.py upload_pack/ep01.json --dry-run
+  python engine/upload_all.py upload_pack/ep01.json --platforms yt,fb,ig,tt
+
+Credentials are loaded strictly from `e:\\Anti-short\\.env` (never hardcoded).
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import os
+import subprocess
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Dict, List, Tuple
+
+import requests
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+DEFAULT_ENV = ROOT_DIR / ".env"
+META_API_VERSION = os.environ.get("META_GRAPH_VERSION", "v27.0")
+
+
+def load_dotenv(path: Path) -> Dict[str, str]:
+    env: Dict[str, str] = {}
+    if not path.exists():
+        return env
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        env[k.strip()] = v.strip().strip('"').strip("'")
+    return env
+
+
+def get_env(env_map: Dict[str, str], key: str, default: str = "") -> str:
+    return os.environ.get(key) or env_map.get(key) or default
+
+
+def probe_video(video_path: Path) -> Tuple[int, int, float, str, str, int]:
+    """Return (width, height, duration_sec, vcodec, acodec, size_bytes)."""
+    out = subprocess.check_output(
+        ["ffprobe", "-v", "quiet", "-print_format", "json", "-show_streams", "-show_format", str(video_path)],
+        text=True,
+    )
+    info = json.loads(out)
+    vs = next(s for s in info["streams"] if s["codec_type"] == "video")
+    aus = [s for s in info["streams"] if s["codec_type"] == "audio"]
+    w, h = int(vs["width"]), int(vs["height"])
+    dur = float(vs.get("duration") or info["format"]["duration"])
+    vcodec = str(vs.get("codec_name", ""))
+    acodec = str(aus[0].get("codec_name", "")) if aus else "none"
+    size_bytes = video_path.stat().st_size
+    return w, h, dur, vcodec, acodec, size_bytes
+
+
+def parse_schedule_iso(schedule_str: str | None) -> Tuple[str | None, int | None]:
+    """Return (rfc3339_utc, unix_ts) or (None, None)."""
+    if not schedule_str:
+        return None, None
+    dt = datetime.fromisoformat(schedule_str.replace("Z", "+00:00"))
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    dt_utc = dt.astimezone(timezone.utc)
+    return dt_utc.strftime("%Y-%m-%dT%H:%M:%SZ"), int(dt_utc.timestamp())
+
+
+# ---------------------------------------------------------------------------
+# 1. YouTube Shorts (Data API v3 OAuth2 resumable upload)
+# ---------------------------------------------------------------------------
+def upload_youtube(manifest: dict, video_path: Path, env_map: Dict[str, str]) -> dict:
+    try:
+        from google.auth.transport.requests import Request
+        from google.oauth2.credentials import Credentials
+        from google_auth_oauthlib.flow import InstalledAppFlow
+        from googleapiclient.discovery import build
+        from googleapiclient.http import MediaFileUpload
+    except ImportError as exc:
+        raise RuntimeError(
+            "Missing YouTube deps. Run: pip install google-api-python-client google-auth-oauthlib google-auth-httplib2"
+        ) from exc
+
+    scopes = ["https://www.googleapis.com/auth/youtube.upload"]
+    secrets_path = Path(get_env(env_map, "YT_CLIENT_SECRETS", str(ROOT_DIR / "secrets" / "yt_client_secrets.json")))
+    token_path = Path(get_env(env_map, "YT_TOKEN_FILE", str(ROOT_DIR / "secrets" / "yt_token.json")))
+
+    if not secrets_path.exists():
+        raise RuntimeError(f"YT_CLIENT_SECRETS not found: {secrets_path}")
+
+    creds = None
+    if token_path.exists():
+        creds = Credentials.from_authorized_user_file(str(token_path), scopes)
+    if not creds or not creds.valid:
+        if creds and creds.expired and creds.refresh_token:
+            creds.refresh(Request())
+        else:
+            flow = InstalledAppFlow.from_client_secrets_file(str(secrets_path), scopes)
+            creds = flow.run_local_server(port=0)
+        token_path.parent.mkdir(parents=True, exist_ok=True)
+        token_path.write_text(creds.to_json(), encoding="utf-8")
+
+    yt = build("youtube", "v3", credentials=creds)
+    yt_cfg = manifest.get("youtube", {})
+    sched_iso, _ = parse_schedule_iso(manifest.get("schedule_at"))
+    mode = manifest.get("mode", "draft")  # draft | public | schedule
+
+    status_body: dict = {"selfDeclaredMadeForKids": False}
+    if mode == "schedule" and sched_iso:
+        status_body["privacyStatus"] = "private"
+        status_body["publishAt"] = sched_iso
+    elif mode == "public":
+        status_body["privacyStatus"] = "public"
+    else:
+        status_body["privacyStatus"] = "private"
+
+    body = {
+        "snippet": {
+            "title": yt_cfg["title"][:100],
+            "description": yt_cfg["description"],
+            "tags": yt_cfg.get("tags", []),
+            "categoryId": str(yt_cfg.get("category_id", "24")),
+        },
+        "status": status_body,
+    }
+    media = MediaFileUpload(str(video_path), chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4")
+    req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
+    resp = None
+    while resp is None:
+        status, resp = req.next_chunk()
+        if status:
+            print(f"    [YT] Upload {int(status.progress() * 100)}%", flush=True)
+    return {"video_id": resp["id"], "url": f"https://youtube.com/shorts/{resp['id']}", "status": status_body["privacyStatus"]}
+
+
+# ---------------------------------------------------------------------------
+# 2. Facebook Reels (Meta Graph API 3-step upload)
+# ---------------------------------------------------------------------------
+def upload_facebook(manifest: dict, video_path: Path, env_map: Dict[str, str]) -> dict:
+    page_id = get_env(env_map, "META_PAGE_ID")
+    token = get_env(env_map, "META_ACCESS_TOKEN")
+    if not page_id or not token:
+        raise RuntimeError("Missing META_PAGE_ID or META_ACCESS_TOKEN in .env")
+
+    base = f"https://graph.facebook.com/{META_API_VERSION}/{page_id}/video_reels"
+    # Step 1: start upload session
+    r1 = requests.post(base, data={"upload_phase": "start", "access_token": token}, timeout=30)
+    r1.raise_for_status()
+    j1 = r1.json()
+    video_id = j1["video_id"]
+    upload_url = j1["upload_url"]
+
+    # Step 2: upload binary
+    size = video_path.stat().st_size
+    with open(video_path, "rb") as f:
+        r2 = requests.post(
+            upload_url,
+            headers={
+                "Authorization": f"OAuth {token}",
+                "offset": "0",
+                "file_size": str(size),
+            },
+            data=f,
+            timeout=300,
+        )
+    r2.raise_for_status()
+
+    # Step 3: finish & set state
+    fb_cfg = manifest.get("facebook", {})
+    _, sched_ts = parse_schedule_iso(manifest.get("schedule_at"))
+    mode = manifest.get("mode", "draft")
+    finish_data = {
+        "upload_phase": "finish",
+        "video_id": video_id,
+        "description": fb_cfg.get("caption", ""),
+        "access_token": token,
+    }
+    if mode == "schedule" and sched_ts:
+        finish_data["video_state"] = "SCHEDULED"
+        finish_data["scheduled_publish_time"] = str(sched_ts)
+    elif mode == "public":
+        finish_data["video_state"] = "PUBLISHED"
+    else:
+        finish_data["video_state"] = "DRAFT"
+
+    r3 = requests.post(base, data=finish_data, timeout=60)
+    r3.raise_for_status()
+    return {"video_id": video_id, "state": finish_data["video_state"], "response": r3.json()}
+
+
+# ---------------------------------------------------------------------------
+# 3. Instagram Reels (Graph API resumable container upload)
+# ---------------------------------------------------------------------------
+def upsert_env(path: Path, updates: Dict[str, str]) -> None:
+    if not path.exists():
+        return
+    lines = path.read_text(encoding="utf-8").splitlines()
+    seen = set()
+    new_lines = []
+    for line in lines:
+        s = line.strip()
+        if s and not s.startswith("#") and "=" in s:
+            k = s.split("=", 1)[0].strip()
+            if k in updates:
+                new_lines.append(f"{k}={updates[k]}")
+                seen.add(k)
+                continue
+        new_lines.append(line)
+    for k, v in updates.items():
+        if k not in seen:
+            new_lines.append(f"{k}={v}")
+    path.write_text("\n".join(new_lines) + "\n", encoding="utf-8")
+
+
+def refresh_tiktok_token(env_map: Dict[str, str], env_path: Path | None = None) -> str:
+    """Refresh TIKTOK_ACCESS_TOKEN using TIKTOK_REFRESH_TOKEN if credentials are available."""
+    client_key = get_env(env_map, "TIKTOK_CLIENT_KEY")
+    client_secret = get_env(env_map, "TIKTOK_CLIENT_SECRET")
+    refresh_token = get_env(env_map, "TIKTOK_REFRESH_TOKEN")
+    if not (client_key and client_secret and refresh_token):
+        return get_env(env_map, "TIKTOK_ACCESS_TOKEN")
+
+    resp = requests.post(
+        "https://open.tiktokapis.com/v2/oauth/token/",
+        headers={"Content-Type": "application/x-www-form-urlencoded"},
+        data={
+            "client_key": client_key,
+            "client_secret": client_secret,
+            "grant_type": "refresh_token",
+            "refresh_token": refresh_token,
+        },
+        timeout=30,
+    )
+    if resp.status_code >= 400:
+        raise RuntimeError(f"TikTok token refresh failed ({resp.status_code}): {resp.text}")
+    data = resp.json()
+    new_access = data.get("access_token") or data.get("data", {}).get("access_token")
+    new_refresh = data.get("refresh_token") or data.get("data", {}).get("refresh_token")
+    if not new_access:
+        raise RuntimeError(f"TikTok token refresh returned no access_token: {data}")
+    env_map["TIKTOK_ACCESS_TOKEN"] = new_access
+    updates = {"TIKTOK_ACCESS_TOKEN": new_access}
+    if new_refresh:
+        env_map["TIKTOK_REFRESH_TOKEN"] = new_refresh
+        updates["TIKTOK_REFRESH_TOKEN"] = new_refresh
+    if env_path and env_path.exists():
+        upsert_env(env_path, updates)
+    print("    [TT] Access token refreshed automatically.", flush=True)
+    return new_access
+
+
+def upload_instagram(manifest: dict, video_path: Path, env_map: Dict[str, str]) -> dict:
+    import tempfile
+
+    ig_id = get_env(env_map, "META_IG_USER_ID")
+    token = get_env(env_map, "META_ACCESS_TOKEN")
+    if not ig_id or not token:
+        raise RuntimeError("Missing META_IG_USER_ID or META_ACCESS_TOKEN in .env")
+
+    ig_cfg = manifest.get("instagram", {})
+    video_url = manifest.get("video_url") or ig_cfg.get("video_url")
+
+    if video_url:
+        # Preferred reliable IG Graph API flow using a public HTTPS video_url (e.g. GitHub Release asset)
+        r1 = requests.post(
+            f"https://graph.facebook.com/{META_API_VERSION}/{ig_id}/media",
+            data={
+                "media_type": "REELS",
+                "video_url": video_url,
+                "caption": ig_cfg.get("caption", ""),
+                "share_to_feed": "true",
+                "access_token": token,
+            },
+            timeout=30,
+        )
+        if r1.status_code >= 400:
+            raise RuntimeError(f"IG video_url container create failed ({r1.status_code}): {r1.text}")
+        container_id = r1.json()["id"]
+        print(f"    [IG] Created container {container_id} via video_url -> waiting for processing...", flush=True)
+    else:
+        # Fallback: resumable rupload binary transfer
+        r1 = requests.post(
+            f"https://graph.facebook.com/{META_API_VERSION}/{ig_id}/media",
+            data={
+                "media_type": "REELS",
+                "upload_type": "resumable",
+                "caption": ig_cfg.get("caption", ""),
+                "share_to_feed": "true",
+                "access_token": token,
+            },
+            timeout=30,
+        )
+        if r1.status_code >= 400:
+            raise RuntimeError(f"IG container create failed ({r1.status_code}): {r1.text}")
+        j1 = r1.json()
+        container_id = j1["id"]
+        rupload_url = j1.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{META_API_VERSION}/{container_id}"
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            ig_mp4 = Path(tmpdir) / "ig_reel.mp4"
+            subprocess.check_call(
+                [
+                    "ffmpeg", "-y", "-loglevel", "error",
+                    "-i", str(video_path),
+                    "-c:v", "libx264", "-profile:v", "high", "-level", "4.0",
+                    "-pix_fmt", "yuv420p", "-r", "30",
+                    "-b:v", "4000k", "-maxrate", "4500k", "-bufsize", "8000k",
+                    "-c:a", "aac", "-b:a", "128k", "-ar", "48000",
+                    "-movflags", "+faststart",
+                    str(ig_mp4),
+                ]
+            )
+            size = ig_mp4.stat().st_size
+            print(f"    [IG] Encoded compliant MP4 ({size / 1e6:.2f} MB) -> uploading...", flush=True)
+            with open(ig_mp4, "rb") as f:
+                r2 = requests.post(
+                    rupload_url,
+                    headers={
+                        "Authorization": f"OAuth {token}",
+                        "Content-Type": "application/octet-stream",
+                        "offset": "0",
+                        "file_size": str(size),
+                    },
+                    data=f,
+                    timeout=300,
+                )
+        if r2.status_code >= 400:
+            raise RuntimeError(f"IG binary upload failed ({r2.status_code}): {r2.text}")
+
+    # Step 3: poll container processing status
+    for _ in range(30):
+        rp = requests.get(
+            f"https://graph.facebook.com/{META_API_VERSION}/{container_id}",
+            params={"fields": "status_code,status", "access_token": token},
+            timeout=30,
+        )
+        rp.raise_for_status()
+        st = rp.json().get("status_code")
+        if st == "FINISHED":
+            break
+        if st == "ERROR":
+            raise RuntimeError(f"IG processing error: {rp.json()}")
+        time.sleep(5)
+    else:
+        raise RuntimeError(f"IG container {container_id} timed out waiting for FINISHED")
+
+    # Note: IG Graph API publishes immediately when mode == public (otherwise leave container ready).
+    if manifest.get("mode", "draft") == "public":
+        r3 = requests.post(
+            f"https://graph.facebook.com/{META_API_VERSION}/{ig_id}/media_publish",
+            data={"creation_id": container_id, "access_token": token},
+            timeout=30,
+        )
+        r3.raise_for_status()
+        return {"media_id": r3.json().get("id"), "state": "PUBLISHED"}
+    return {"container_id": container_id, "state": "READY_CONTAINER_NOT_PUBLISHED"}
+
+
+# ---------------------------------------------------------------------------
+# 4. TikTok (Content Posting API v2 — FILE_UPLOAD chunked)
+# ---------------------------------------------------------------------------
+def upload_tiktok(manifest: dict, video_path: Path, env_map: Dict[str, str], env_path: Path | None = None) -> dict:
+    # Auto-refresh token if refresh credentials exist (expires every 2h)
+    token = get_env(env_map, "TIKTOK_ACCESS_TOKEN")
+    if get_env(env_map, "TIKTOK_REFRESH_TOKEN") and get_env(env_map, "TIKTOK_CLIENT_KEY") and get_env(env_map, "TIKTOK_CLIENT_SECRET"):
+        try:
+            token = refresh_tiktok_token(env_map, env_path)
+        except Exception as exc:
+            print(f"    [TT] WARN: token refresh skipped ({exc}); using current token.", flush=True)
+    if not token:
+        raise RuntimeError("Missing TIKTOK_ACCESS_TOKEN in .env")
+
+    tt_cfg = manifest.get("tiktok", {})
+    size = video_path.stat().st_size
+    chunk_size = 10 * 1024 * 1024
+    if size <= chunk_size:
+        chunk_size = size
+    # TikTok requires floor(video_size / chunk_size) where the final chunk carries the remainder bytes.
+    total_chunks = max(1, size // chunk_size)
+    mode = manifest.get("mode", "draft")
+
+    headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8"}
+    if mode == "public":
+        init_url = "https://open.tiktokapis.com/v2/post/publish/video/init/"
+        payload = {
+            "post_info": {
+                "title": tt_cfg.get("caption", "")[:2200],
+                "privacy_level": tt_cfg.get("privacy_level", "SELF_ONLY"),
+                "disable_duet": False,
+                "disable_comment": False,
+                "disable_stitch": False,
+            },
+            "source_info": {
+                "source": "FILE_UPLOAD",
+                "video_size": size,
+                "chunk_size": chunk_size,
+                "total_chunk_count": total_chunks,
+            },
+        }
+    else:
+        # Draft upload goes to creator's TikTok inbox so you review before posting
+        init_url = "https://open.tiktokapis.com/v2/post/publish/inbox/video/init/"
+        payload = {
+            "source_info": {
+                "source": "FILE_UPLOAD",
+                "video_size": size,
+                "chunk_size": chunk_size,
+                "total_chunk_count": total_chunks,
+            }
+        }
+
+    r1 = requests.post(init_url, headers=headers, json=payload, timeout=30)
+    if r1.status_code >= 400:
+        raise RuntimeError(f"TikTok init failed ({r1.status_code}): {r1.text}")
+    data = r1.json().get("data", {})
+    publish_id = data["publish_id"]
+    upload_url = data["upload_url"]
+
+    with open(video_path, "rb") as f:
+        for i in range(total_chunks):
+            start = i * chunk_size
+            chunk = f.read() if i == total_chunks - 1 else f.read(chunk_size)
+            end = start + len(chunk) - 1
+            ru = requests.put(
+                upload_url,
+                headers={
+                    "Content-Range": f"bytes {start}-{end}/{size}",
+                    "Content-Type": "video/mp4",
+                },
+                data=chunk,
+                timeout=300,
+            )
+            if ru.status_code >= 400:
+                raise RuntimeError(f"TikTok chunk {i + 1} failed ({ru.status_code}): {ru.text}")
+            print(f"    [TT] Chunk {i + 1}/{total_chunks} uploaded ({len(chunk) / 1e6:.2f} MB)", flush=True)
+
+    return {"publish_id": publish_id, "mode": "DIRECT" if mode == "public" else "INBOX_DRAFT"}
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Upload Anti-Short video via official APIs (YT, FB, IG, TT)")
+    parser.add_argument("manifest", type=Path, help="Path to episode upload manifest JSON")
+    parser.add_argument("--platforms", default="yt,fb,ig,tt", help="Comma-separated: yt,fb,ig,tt")
+    parser.add_argument("--env", type=Path, default=DEFAULT_ENV, help="Path to .env credentials file")
+    parser.add_argument("--video-url", type=str, default=None, help="Public HTTPS URL for IG video_url mode")
+    parser.add_argument("--video-path", type=Path, default=None, help="Override local video file path")
+    parser.add_argument("--dry-run", action="store_true", help="Validate video, payloads & .env without uploading")
+    args = parser.parse_args()
+
+    manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
+    if args.video_url:
+        manifest["video_url"] = args.video_url
+    video_path = args.video_path if args.video_path else Path(manifest["video"])
+    if not video_path.exists():
+        print(f"ERROR: Video not found: {video_path}", file=sys.stderr)
+        sys.exit(1)
+
+    w, h, dur, vcodec, acodec, size_b = probe_video(video_path)
+    print(f"=== VIDEO CHECK: {video_path.name} ===")
+    print(f"Spec     : {w}x{h} | {dur:.2f}s | {vcodec}/{acodec} | {size_b / 1e6:.2f} MB")
+    ok_spec = (w == 1080 and h == 1920 and dur >= 62.0 and dur <= 180.0 and vcodec == "h264" and acodec == "aac")
+    print(f"Monetize : {'PASS' if ok_spec else 'CHECK WARN'} (9:16, 62-180s, H.264/AAC)")
+
+    env_map = load_dotenv(args.env)
+    platforms = [p.strip().lower() for p in args.platforms.split(",") if p.strip()]
+    print(f"Mode     : {manifest.get('mode', 'draft')} | Schedule: {manifest.get('schedule_at') or 'none'}")
+    print(f"Targets  : {', '.join(platforms)}")
+
+    key_checks = {
+        "yt": ["YT_CLIENT_SECRETS"],
+        "fb": ["META_PAGE_ID", "META_ACCESS_TOKEN"],
+        "ig": ["META_IG_USER_ID", "META_ACCESS_TOKEN"],
+        "tt": ["TIKTOK_ACCESS_TOKEN"],
+    }
+
+    if args.dry_run:
+        print("\n=== DRY RUN PAYLOAD & ENV CHECK ===")
+        for p in platforms:
+            req_keys = key_checks.get(p, [])
+            status = []
+            for k in req_keys:
+                val = get_env(env_map, k)
+                if k == "YT_CLIENT_SECRETS":
+                    present = bool(val) and Path(val).exists()
+                else:
+                    present = bool(val)
+                status.append(f"{k}={'OK' if present else 'MISSING'}")
+            cfg_key = {"yt": "youtube", "fb": "facebook", "ig": "instagram", "tt": "tiktok"}[p]
+            section = manifest.get(cfg_key, {})
+            preview = section.get("title") or section.get("caption", "").splitlines()[0]
+            print(f"[{p.upper()}] {', '.join(status)} | preview: {preview[:70]}")
+        print("\nDry run complete (no uploads performed).")
+        return
+
+    runners = {
+        "yt": lambda m, vp, em: upload_youtube(m, vp, em),
+        "fb": lambda m, vp, em: upload_facebook(m, vp, em),
+        "ig": lambda m, vp, em: upload_instagram(m, vp, em),
+        "tt": lambda m, vp, em: upload_tiktok(m, vp, em, args.env),
+    }
+    results: Dict[str, dict] = {}
+    for p in platforms:
+        if p not in runners:
+            print(f"[{p.upper()}] SKIP unknown platform")
+            continue
+        print(f"\n[{p.upper()}] Uploading...", flush=True)
+        try:
+            res = runners[p](manifest, video_path, env_map)
+            results[p] = {"ok": True, **res}
+            print(f"[{p.upper()}] OK -> {json.dumps(res, ensure_ascii=False)}")
+        except Exception as exc:
+            results[p] = {"ok": False, "error": str(exc)}
+            print(f"[{p.upper()}] FAILED -> {exc}", file=sys.stderr)
+
+    print("\n=== SUMMARY ===")
+    print(json.dumps(results, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

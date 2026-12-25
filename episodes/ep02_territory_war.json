@@ -1,0 +1,62 @@
+{
+  "episode": "ep02_territory_war",
+  "title": "TERRITORY WAR",
+  "subtitle": "6 HITS = PIERCE • 100% TO WIN",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "min_duration": 62.0,
+  "max_duration": 95.0,
+  "seed": 20262001,
+  "grid": {
+    "cols": 12,
+    "rows": 16,
+    "tile_size": 74,
+    "origin_x": 96,
+    "origin_y": 330,
+    "tile_gap": 3
+  },
+  "physics": {
+    "orbs_per_team": 2,
+    "orb_speed": 920.0,
+    "orb_radius": 24.0,
+    "substeps": 6,
+    "celebrate_sec": 1.25,
+    "reform_sec": 2.0,
+    "pierce_charge": 6,
+    "pierce_count": 5,
+    "milestone_pcts": [60, 78]
+  },
+  "teams": {
+    "cyan": {
+      "name": "CYAN",
+      "tile_fill": "#0D3B4C",
+      "tile_edge": "#26E6FF",
+      "orb": "#8CF8FF",
+      "trail": "#22E4FF",
+      "bar": "#26E6FF"
+    },
+    "gold": {
+      "name": "GOLD",
+      "tile_fill": "#4B3009",
+      "tile_edge": "#FFB830",
+      "orb": "#FFE28A",
+      "trail": "#FFB830",
+      "bar": "#FFB830"
+    }
+  },
+  "bg": {
+    "center": "#101424",
+    "edge": "#06070D"
+  },
+  "audio": {
+    "sample_rate": 48000,
+    "scale_hz": [
+      220.00, 261.63, 293.66, 329.63, 392.00,
+      440.00, 523.25, 587.33, 659.25, 783.99,
+      880.00, 1046.50, 1174.66, 1318.51
+    ],
+    "master_gain_db": -1.5
+  },
+  "font_path": "C:\\Windows\\Fonts\\bahnschrift.ttf"
+}

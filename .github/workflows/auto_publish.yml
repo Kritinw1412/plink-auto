@@ -1,0 +1,66 @@
+name: Anti-Short Cloud Auto Publisher
+
+on:
+  schedule:
+    # Runs every 30 minutes automatically (PC can stay completely OFF)
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish_due:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q requests google-api-python-client google-auth-oauthlib google-auth-httplib2
+
+      - name: Materialize secrets
+        env:
+          YT_CLIENT_SECRETS_JSON: ${{ secrets.YT_CLIENT_SECRETS_JSON }}
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+        run: |
+          mkdir -p secrets
+          if [ -n "$YT_CLIENT_SECRETS_JSON" ]; then
+            printf '%s' "$YT_CLIENT_SECRETS_JSON" > secrets/yt_client_secrets.json
+          fi
+          if [ -n "$YT_TOKEN_JSON" ]; then
+            printf '%s' "$YT_TOKEN_JSON" > secrets/yt_token.json
+          fi
+
+      - name: Run due scheduled uploads
+        env:
+          YT_CLIENT_SECRETS: secrets/yt_client_secrets.json
+          YT_TOKEN_FILE: secrets/yt_token.json
+          META_GRAPH_VERSION: v27.0
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: python -u engine/run_queue.py --queue schedule_queue.json
+
+      - name: Commit updated queue status
+        run: |
+          if ! git diff --quiet schedule_queue.json; then
+            git config user.name "plink-bot"
+            git config user.email "plink-bot@users.noreply.github.com"
+            git add schedule_queue.json
+            git commit -m "chore: update schedule_queue status [skip ci]"
+            git push
+          fi
