@@ -25,6 +25,13 @@
           "url": null,
           "sha256": "ea8409333bd880ffe96326bb4114db97d0060597fc7bc0f043871bfd73a21827",
           "uploaded_at": "2026-12-25"
+        },
+        "ig": {
+          "state": "READY_CONTAINER_NOT_PUBLISHED",
+          "id": "17914978566377529",
+          "url": null,
+          "sha256": "ea8409333bd880ffe96326bb4114db97d0060597fc7bc0f043871bfd73a21827",
+          "uploaded_at": "2026-12-25T17:45:24Z"
         }
       }
     },
