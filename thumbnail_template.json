@@ -1,28 +1,47 @@
 {
   "width": 1080,
   "height": 1920,
-  "frame_pct": 0.88,
-  "brand_badge": "PLINK",
-  "footer_text": "WATCH TILL THE END",
-  "font_path": "C:\\Windows\\Fonts\\bahnschrift.ttf",
+  "jpeg_quality": 93,
+  "candidate_frame_pcts": [0.62, 0.70, 0.78, 0.84, 0.88],
+  "hero_zoom": 1.24,
+  "hero_y_offset": 0.02,
+  "brand_kicker": "PLINK",
+  "font_path": "C:\\Windows\\Fonts\\seguibl.ttf",
   "fallback_fonts": [
+    "C:\\Windows\\Fonts\\ariblk.ttf",
+    "C:\\Windows\\Fonts\\impact.ttf",
     "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
     "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
   ],
   "colors": {
-    "accent_cyan": "#38F2FF",
-    "accent_gold": "#FFC83D",
-    "badge_bg": "#0B1026",
-    "title_text": "#FFFFFF",
-    "footer_text": "#FFE596",
-    "border": "#38F2FF",
-    "vignette_rgb": [6, 9, 24]
+    "kicker_text": "#DCE6F5",
+    "title_primary": "#FFFFFF",
+    "title_highlight": "#FFD23F",
+    "stroke_rgb": [7, 10, 22],
+    "fade_rgb": [6, 9, 20]
   },
-  "vignette_strength": 0.72,
-  "contrast_boost": 1.12,
-  "color_boost": 1.14,
-  "badge_font_size": 36,
-  "title_font_size": 76,
-  "footer_font_size": 34,
-  "jpeg_quality": 92
+  "typography": {
+    "kicker_size": 30,
+    "kicker_tracking": 5,
+    "kicker_y": 268,
+    "headline_max_size": 118,
+    "headline_min_size": 84,
+    "headline_y": 316,
+    "headline_max_width": 900,
+    "line_spacing_ratio": 0.96,
+    "stroke_width": 9
+  },
+  "grading": {
+    "contrast_boost": 1.16,
+    "color_boost": 1.22,
+    "sharpen_percent": 130,
+    "top_solid_end": 0.165,
+    "top_fade_end": 0.245,
+    "bottom_fade_start": 0.835,
+    "bottom_solid_start": 0.875,
+    "radial_vignette": 0.30
+  },
+  "title_overrides": {
+    "ep01_orbital_prism": "1 ORB VS\n12 RINGS"
+  }
 }
