@@ -33,8 +33,13 @@ def hex_to_rgb(hex_str: str) -> Tuple[int, int, int]:
 def load_font(tpl: dict, size: int) -> ImageFont.FreeTypeFont:
     candidates = [tpl.get("font_path", "")] + list(tpl.get("fallback_fonts", []))
     for p in candidates:
-        if p and Path(p).exists():
-            return ImageFont.truetype(p, size)
+        if not p:
+            continue
+        fp = Path(p)
+        if not fp.is_absolute():
+            fp = ROOT_DIR / fp
+        if fp.exists():
+            return ImageFont.truetype(str(fp), size)
     return ImageFont.load_default()
 
 
@@ -288,10 +293,10 @@ def apply_studio_grading(
     lock_alpha = (lock_t * lock_t)[:, :, None] * 0.85
     arr = arr * (1.0 - lock_alpha) + bg_arr * lock_alpha
 
-    # 3. Center Lift (subtle ambient radial neon glow behind hero)
+    # 3. Center Lift (subtle ambient radial neon glow behind hero at y=960)
     yy = np.linspace(0.0, 1.0, th, dtype=np.float32)[:, None]
     xx = np.linspace(0.0, 1.0, tw, dtype=np.float32)[None, :]
-    dy_lift = (yy - 0.54) / 0.38
+    dy_lift = (yy - 0.50) / 0.38
     dx_lift = (xx - 0.50) / 0.52
     r_lift = np.sqrt(dx_lift * dx_lift + dy_lift * dy_lift)
     lift_mask = np.clip(1.0 - r_lift, 0.0, 1.0) ** 2.0
