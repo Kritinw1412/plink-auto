@@ -329,6 +329,67 @@ def build_title(
     return fb
 
 
+CORE_TAGS = [
+    "physics",
+    "simulation",
+    "loop",
+    "satisfying",
+    "shorts",
+    "plink",
+    "oddly satisfying",
+    "physics simulation",
+    "satisfying simulation",
+    "satisfying loop",
+    "satisfying video",
+    "youtube shorts",
+    "coded simulation",
+    "asmr",
+    "relaxing",
+    "satisfying animation",
+]
+
+ARCHETYPE_TAGS = {
+    "war": ["territory war", "battle simulation", "who wins", "vs simulation"],
+    "race": ["marble race", "physics race", "race simulation", "satisfying race"],
+    "break": ["satisfying destruction", "chain reaction", "laser simulation", "breaking physics"],
+    "grow": ["growing ball", "merge simulation", "overflow simulation", "satisfying physics"],
+    "motion": ["bouncing ball", "gravity simulation", "elastic collision", "pendulum physics"],
+    "pattern": ["procedural art", "cellular automata", "visual math", "generative art"],
+}
+
+
+def build_tags(name: str, arch_key: str, ep_id: str, max_chars: int = 440) -> list[str]:
+    """Build vidIQ-optimized spaced tags strictly under YouTube's 500-char limit."""
+    ep_tag = re.sub(r"\s+", " ", name.lower()).strip()
+    candidates: list[str] = []
+    # 1. Core high-score green tags (verified 71-76 in vidIQ)
+    candidates.extend(CORE_TAGS[:7])
+    # 2. Spaced episode-specific keywords
+    if ep_tag and ep_tag != "plink":
+        candidates.append(ep_tag)
+    if ep_id == "ep02_territory_war":
+        candidates.append("territory wars")
+    # 3. Archetype search phrases
+    candidates.extend(ARCHETYPE_TAGS.get(arch_key, ARCHETYPE_TAGS["motion"]))
+    # 4. Remaining core multi-word high-relevance tags
+    candidates.extend(CORE_TAGS[7:])
+
+    seen: set[str] = set()
+    final_tags: list[str] = []
+    cur_len = 0
+    for raw in candidates:
+        t = re.sub(r"\s+", " ", raw.strip().lower())
+        if not t or t == "oddlysatisfying" or t in seen:
+            continue
+        add_len = len(t) if not final_tags else (len(t) + 1)
+        if cur_len + add_len > max_chars:
+            continue
+        seen.add(t)
+        final_tags.append(t)
+        cur_len += add_len
+    return final_tags
+
+
 def trim_tiktok_caption(text: str, limit: int = 215) -> str:
     text = re.sub(r"\s+", " ", text).strip()
     if len(text) <= limit:
@@ -378,6 +439,7 @@ def upgrade_all() -> None:
             mechanic = clean_raw_description(raw_mechanic_src)
             cta = fm["cta"]
             slug = fm["slug"]
+            arch_key = pick_archetype(name, mechanic)
         else:
             # Recover clean episode name (handles both fresh & previously upgraded manifests)
             if man.get("thumbnail_headline"):
@@ -412,11 +474,7 @@ def upgrade_all() -> None:
         man["thumbnail_headline"] = thumb_hl
         man["youtube"]["title"] = new_title
         man["youtube"]["description"] = f"{body_desc}\n\n{yt_hashtags}"
-        tags = list(man["youtube"].get("tags", []))
-        for req_tag in [slug, "satisfying", "simulation", "physics", "oddlysatisfying", "loop", "shorts", "plink"]:
-            if req_tag not in tags:
-                tags.append(req_tag)
-        man["youtube"]["tags"] = tags[:12]
+        man["youtube"]["tags"] = build_tags(name, arch_key, ep_id)
 
         if "facebook" in man:
             man["facebook"]["caption"] = f"{hook_line}\n\n{mechanic}\n\n{cta}\n\n{reel_hashtags}"
@@ -434,7 +492,7 @@ def upgrade_all() -> None:
 
     print(f"Upgraded {upgraded} manifest(s). Unique titles: {len(used_titles)}.")
     for eid, ot, nt, hl in samples:
-        print(f"  [{eid}] HL='{hl}'\n    OLD: {ot}\n    NEW ({len(nt)}c): {nt}")
+        print(f"  [{eid}] HL='{hl}'\n    NEW ({len(nt)}c): {nt}")
 
 
 if __name__ == "__main__":
