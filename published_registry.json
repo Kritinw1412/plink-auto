@@ -87,6 +87,36 @@
       "video": "renders/ep10_laser_royale.mp4",
       "sha256": "3fb6cb12969286a158666c877cf6e2a07a07f6233b1c77095ca54d9dfcadeb76",
       "platforms": {}
+    },
+    "ep201_side_eye_cat": {
+      "video": "renders/ep201_side_eye_cat.mp4",
+      "sha256": "d2d900c0116c59df697e60e99286baa2a784c56ff33ddd208299d171472bdcce",
+      "platforms": {}
+    },
+    "ep202_staring_hamster": {
+      "video": "renders/ep202_staring_hamster.mp4",
+      "sha256": "95ae7bf93da6ce30e41a3fc64385d4b5af1046b6548ac7d8614f298c4b1fb308",
+      "platforms": {}
+    },
+    "ep203_smug_shiba": {
+      "video": "renders/ep203_smug_shiba.mp4",
+      "sha256": "a12c8a21b49456071954fa1e31bbd4c5606f56d1e9e60ddf362b2f9713334b75",
+      "platforms": {}
+    },
+    "ep204_sunglasses_cat": {
+      "video": "renders/ep204_sunglasses_cat.mp4",
+      "sha256": "1c2f54a0856ac9720293cb005a163e8203db11b6cc906444b4053613299edac6",
+      "platforms": {}
+    },
+    "ep205_shocked_cat": {
+      "video": "renders/ep205_shocked_cat.mp4",
+      "sha256": "6ed05f854cd14c01c664b65f85d5663e82c847af6e67e939e8df4c26c88b29e2",
+      "platforms": {}
+    },
+    "ep206_go_to_sleep": {
+      "video": "renders/ep206_go_to_sleep.mp4",
+      "sha256": "605407d3c7b94cf9d19e2291d5cbde23b810e713b089a01b84b1f76f13261a78",
+      "platforms": {}
     }
   }
 }

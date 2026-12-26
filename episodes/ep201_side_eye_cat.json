@@ -1,0 +1,48 @@
+{
+  "episode": "ep201_side_eye_cat",
+  "title": "NEON MOSAIC REVEAL",
+  "hook": "CAN YOU GUESS IT YET?",
+  "subtitle": "every bounce charges the next split",
+  "reveal_line1": "SEND TO THE FRIEND",
+  "reveal_line2": "WHO ALWAYS JUDGES YOU",
+  "artwork": "e:\\Anti-short\\assets\\memes\\meme_01_side_eye_cat.png",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "board_size": 860,
+  "board_y0": 515,
+  "bounces_per_wave": [
+    18,
+    20,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "reveal_hold_sec": 4.2,
+  "reform_sec": 2.4,
+  "seed": 2026101,
+  "output": "e:\\Anti-short\\renders\\ep201_side_eye_cat.mp4",
+  "palette": {
+    "bg_center": "#10142D",
+    "bg_edge": "#040610",
+    "rim_base": "#496199"
+  },
+  "scale_hz": [
+    293.66,
+    329.63,
+    349.23,
+    392.0,
+    440.0,
+    466.16,
+    523.25,
+    587.33,
+    659.25,
+    698.46,
+    783.99,
+    880.0,
+    1046.5,
+    1174.66
+  ]
+}
