@@ -4,19 +4,31 @@
   "mode": "draft",
   "schedule_at": null,
   "youtube": {
-    "title": "Same number = merge x2! Can it reach 256? | EP.08",
-    "description": "honest gravity and collision physics, zero cheats. matching neon orbs merge conserving momentum (2 -> 4 -> 8 -> 16 -> 32 -> 64 -> 128 -> 256!).\nhow many merges did it take to forge 256?\n\n#merge #suika #satisfying #simulation #physics #loop #shorts",
-    "tags": ["merge", "suika", "satisfying", "simulation", "physics", "oddlysatisfying", "loop", "shorts", "plink"],
+    "title": "Same Number = Merge x2! Will It Hit 256? 🎯 #simulation #satisfying #shorts",
+    "description": "Honest Suika physics — matching neon orbs merge conserving real momentum.\n\nhonest gravity and collision physics, zero cheats. matching neon orbs merge conserving momentum (2 -> 4 -> 8 -> 16 -> 32 -> 64 -> 128 -> 256!). how many merges did it take to forge 256?\n\nDrop your highest predicted tile before the final merge.\n\n#mergetower #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "tags": [
+      "merge",
+      "suika",
+      "satisfying",
+      "simulation",
+      "physics",
+      "oddlysatisfying",
+      "loop",
+      "shorts",
+      "plink",
+      "mergetower"
+    ],
     "category_id": "24"
   },
   "facebook": {
-    "caption": "same number = merge x2! real gravity physics until the 256 supernova orb is forged.\n\n#merge #suika #satisfying #simulation #physics #loop #reels"
+    "caption": "Honest Suika physics — matching neon orbs merge conserving real momentum.\n\nhonest gravity and collision physics, zero cheats. matching neon orbs merge conserving momentum (2 -> 4 -> 8 -> 16 -> 32 -> 64 -> 128 -> 256!). how many merges did it take to forge 256?\n\nDrop your highest predicted tile before the final merge.\n\n#mergetower #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "same number = merge x2! real gravity physics until the 256 supernova orb is forged.\n\n#merge #suika #satisfying #simulation #physics #loop #reels"
+    "caption": "Honest Suika physics — matching neon orbs merge conserving real momentum.\n\nhonest gravity and collision physics, zero cheats. matching neon orbs merge conserving momentum (2 -> 4 -> 8 -> 16 -> 32 -> 64 -> 128 -> 256!). how many merges did it take to forge 256?\n\nDrop your highest predicted tile before the final merge.\n\n#mergetower #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "matching orbs merge x2 under real gravity! can it forge 256 before the red line? #merge #suika #satisfying #simulation #physics #loop",
+    "caption": "Honest Suika physics — matching neon orbs merge conserving real momentum. Drop your highest predicted tile before the final merge. #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  }
+  },
+  "thumbnail_headline": "MERGE\nTOWER"
 }

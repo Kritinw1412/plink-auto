@@ -115,8 +115,18 @@ def extract_hook_lines(manifest: dict, tpl: dict, episode_id: str) -> list[str]:
         raw = str(overrides[episode_id]).strip().upper()
         return [ln.strip() for ln in raw.splitlines() if ln.strip()][:2]
 
+    thumb_hl = str(manifest.get("thumbnail_headline", "")).strip()
+    if thumb_hl:
+        raw = thumb_hl.upper()
+        lines = [ln.strip() for ln in raw.splitlines() if ln.strip()][:2]
+        if lines:
+            return lines
+
     yt_title = str(manifest.get("youtube", {}).get("title", "")).strip()
-    short = re.split(r"\s*[|—–]\s*", yt_title)[0].strip()
+    # Strip #hashtags and non-ASCII emojis so vidIQ SEO titles never pollute thumbnails
+    yt_title = re.sub(r"#\S+", "", yt_title)
+    yt_title = re.sub(r"[^\x00-\x7F]+", " ", yt_title)
+    short = re.split(r"\s*[|—–:]\s*", yt_title)[0].strip()
     short = re.sub(r"\s+", " ", short)
     short = re.sub(r"^(?:what\s+happens\s+when|can|could|will|does|do|watch)\s+", "", short, flags=re.I)
     short = re.sub(r"[\.\!\?]+$", "", short).strip()
