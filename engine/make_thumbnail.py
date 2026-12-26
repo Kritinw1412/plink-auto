@@ -364,6 +364,8 @@ def _draw_tracked_line_layered(
     glow_mask_flags: list[bool] | None = None,
     glow_color: Tuple[int, int, int] = (255, 255, 255),
     shadow_offset_y: float = 12.0,
+    shadow_rgb: Tuple[int, int, int] = (6, 9, 20),
+    shadow_alpha: int = 180,
 ) -> None:
     advs, total_w = _measure_tracked_chars(text_draw, text, font, tracking)
     start_x = center_x - total_w * 0.5
@@ -375,7 +377,8 @@ def _draw_tracked_line_layered(
         xs.append(cx)
         cx += adv + tracking
 
-    # Pass 1: Soft dark shadow + optional accent glow behind text
+    # Pass 1: Soft dark #060914 drop shadow + optional accent glow behind text
+    shadow_pad = stroke_w + 6
     for i, (ch, x) in enumerate(zip(text, xs)):
         if ch == " ":
             continue
@@ -383,9 +386,9 @@ def _draw_tracked_line_layered(
             (x, baseline_y + shadow_offset_y),
             ch,
             font=font,
-            fill=(0, 0, 0, 205),
-            stroke_width=stroke_w,
-            stroke_fill=(0, 0, 0, 205),
+            fill=(*shadow_rgb, shadow_alpha),
+            stroke_width=shadow_pad,
+            stroke_fill=(*shadow_rgb, shadow_alpha),
         )
         if glow_draw is not None and glow_mask_flags and glow_mask_flags[i]:
             glow_draw.text((x, baseline_y), ch, font=font, fill=(*glow_color, 255))
@@ -483,7 +486,9 @@ def generate_thumbnail(
     line_spacing_ratio = float(typo.get("line_spacing_ratio", 1.00))
     stroke_w = int(typo.get("stroke_width", 8))
     glow_radius = int(typo.get("accent_glow_radius", 18))
-    glow_alpha = int(typo.get("accent_glow_alpha", 95))
+    glow_alpha = int(typo.get("accent_glow_alpha", 90))
+    shadow_blur_radius = int(typo.get("shadow_blur_radius", 22))
+    shadow_alpha = int(typo.get("shadow_alpha", 180))
 
     grading = tpl.get("grading", {})
     grain_strength = float(grading.get("grain_strength", 0.024))
@@ -551,6 +556,8 @@ def generate_thumbnail(
             glow_mask_flags=glow_flags,
             glow_color=neon_rgb,
             shadow_offset_y=12.0,
+            shadow_rgb=bg_rgb,
+            shadow_alpha=shadow_alpha,
         )
     else:
         for idx, ln in enumerate(lines):
@@ -573,10 +580,12 @@ def generate_thumbnail(
                 glow_mask_flags=glow_flags,
                 glow_color=neon_rgb,
                 shadow_offset_y=12.0,
+                shadow_rgb=bg_rgb,
+                shadow_alpha=shadow_alpha,
             )
             cur_y += font_line_h
 
-    shadow_blur = shadow_layer.filter(ImageFilter.GaussianBlur(radius=16))
+    shadow_blur = shadow_layer.filter(ImageFilter.GaussianBlur(radius=shadow_blur_radius))
     glow_blur = glow_layer.filter(ImageFilter.GaussianBlur(radius=glow_radius))
     # Attenuate glow alpha cleanly to glow_alpha/255
     g_arr = np.array(glow_blur, dtype=np.float32)
