@@ -117,6 +117,21 @@
       "video": "renders/ep206_go_to_sleep.mp4",
       "sha256": "605407d3c7b94cf9d19e2291d5cbde23b810e713b089a01b84b1f76f13261a78",
       "platforms": {}
+    },
+    "ep207_hybrid_illusion": {
+      "video": "renders/ep207_hybrid_illusion.mp4",
+      "sha256": "596f9ee06d25a7ec879f06c83c894cd6439c115b6332e86a8961f42964b406d6",
+      "platforms": {}
+    },
+    "ep208_motion_illusion": {
+      "video": "renders/ep208_motion_illusion.mp4",
+      "sha256": "a91acbe06fa3a91915b05f6cfa04d51ebddda66f8b8896c100f8ea94f95fa26f",
+      "platforms": {}
+    },
+    "ep209_anamorphic_trick": {
+      "video": "renders/ep209_anamorphic_trick.mp4",
+      "sha256": "c27649dcd860968270711600cced7c3e7ef32746b90e187ea575c0d3ba767c45",
+      "platforms": {}
     }
   }
 }

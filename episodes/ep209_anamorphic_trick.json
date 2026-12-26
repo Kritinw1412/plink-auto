@@ -1,0 +1,22 @@
+{
+  "episode": "ep209_anamorphic_trick",
+  "title": "ANAMORPHIC TRICK",
+  "hook": "RANDOM STREAKS? WAIT FOR 0:48",
+  "subtitle": "tilt the angle to unlock the photo",
+  "reveal_line1": "SEND TO THE FRIEND",
+  "reveal_line2": "WHO NEVER REPLIES",
+  "artwork": "e:\\Anti-short\\assets\\memes\\photo_03_staring_hamster.png",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "board_size": 860,
+  "board_y0": 515,
+  "scan_sec": 48.0,
+  "pitch_sec": 9.5,
+  "reveal_hold_sec": 4.7,
+  "reform_sec": 2.6,
+  "seed": 2026209,
+  "output": "e:\\Anti-short\\renders\\ep209_anamorphic_trick.mp4",
+  "palette": { "bg_center": "#10142D", "bg_edge": "#040610" },
+  "scale_hz": [293.66, 329.63, 349.23, 392.00, 440.00, 466.16, 523.25, 587.33, 659.25, 698.46, 783.99, 880.00, 1046.50, 1174.66]
+}
