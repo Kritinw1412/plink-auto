@@ -1,4 +1,4 @@
-"""Editable Plink thumbnail pattern generator v3 (Hybrid Editorial Minimal + Bold Viral Hook).
+"""Editable Plink thumbnail pattern generator v4 (Anti-AI Engineering Studio / A24 x Teenage Engineering).
 
 Single editable config: `e:\\Anti-short\\thumbnail_template.json`
 
@@ -24,14 +24,15 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 TEMPLATE_PATH = ROOT_DIR / "thumbnail_template.json"
 OUT_DIR = ROOT_DIR / "thumbnails"
 
+DEFAULT_STUDIO_PALETTE = ["#FF5E3A", "#F5B731", "#B8F24B", "#58B8F0", "#F25C78"]
+
 
 def hex_to_rgb(hex_str: str) -> Tuple[int, int, int]:
     h = hex_str.lstrip("#")
     return (int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16))
 
 
-def load_font(tpl: dict, size: int) -> ImageFont.FreeTypeFont:
-    candidates = [tpl.get("font_path", "")] + list(tpl.get("fallback_fonts", []))
+def _load_font_from_candidates(candidates: Sequence[str], size: int) -> ImageFont.FreeTypeFont:
     for p in candidates:
         if not p:
             continue
@@ -41,6 +42,16 @@ def load_font(tpl: dict, size: int) -> ImageFont.FreeTypeFont:
         if fp.exists():
             return ImageFont.truetype(str(fp), size)
     return ImageFont.load_default()
+
+
+def load_font(tpl: dict, size: int) -> ImageFont.FreeTypeFont:
+    candidates = [tpl.get("font_path", "")] + list(tpl.get("fallback_fonts", []))
+    return _load_font_from_candidates(candidates, size)
+
+
+def load_mono_font(tpl: dict, size: int) -> ImageFont.FreeTypeFont:
+    candidates = [tpl.get("mono_font_path", "")] + list(tpl.get("mono_fallback_fonts", [])) + list(tpl.get("fallback_fonts", []))
+    return _load_font_from_candidates(candidates, size)
 
 
 def extract_ep_number(episode_id: str, yt_title: str) -> int | None:
@@ -53,18 +64,34 @@ def extract_ep_number(episode_id: str, yt_title: str) -> int | None:
     return None
 
 
-def format_kicker(tpl: dict, episode_id: str, yt_title: str) -> str:
+def extract_telemetry(manifest: dict, tpl: dict, episode_id: str) -> str:
+    overrides = tpl.get("telemetry_overrides", {}) or {}
+    if episode_id in overrides and str(overrides[episode_id]).strip():
+        return str(overrides[episode_id]).strip().upper()
+
+    yt_title = str(manifest.get("youtube", {}).get("title", ""))
+    yt_desc = str(manifest.get("youtube", {}).get("description", ""))
+    for src in (yt_title, yt_desc):
+        for m in re.finditer(r"\b(\d{1,4}\s+[A-Za-z]{3,12})\b", src):
+            cand = m.group(1).upper()
+            if any(skip in cand for skip in ("EP ", "FPS", "HTTP", "COM", "WATCH", "SEED")):
+                continue
+            if len(cand) <= 16:
+                return cand
+    return "REAL PHYSICS"
+
+
+def format_kicker(tpl: dict, manifest: dict, episode_id: str, yt_title: str) -> str:
     brand = str(tpl.get("brand_kicker", "PLINK")).strip()
     ep_num = extract_ep_number(episode_id, yt_title)
-    fmt = str(tpl.get("kicker_format", "")).strip()
-    if ep_num is not None and fmt:
-        try:
-            return fmt.format(ep=ep_num, brand=brand)
-        except Exception:
-            return f"{brand}  •  EP.{ep_num:02d}"
+    telemetry = extract_telemetry(manifest, tpl, episode_id)
+    fmt = str(tpl.get("kicker_format", "SIM_{ep:02d} // {telemetry}")).strip()
     if ep_num is not None:
-        return f"{brand}  •  EP.{ep_num:02d}"
-    return f"{brand}  •  SIM"
+        try:
+            return fmt.format(ep=ep_num, brand=brand, telemetry=telemetry)
+        except Exception:
+            return f"SIM_{ep_num:02d} // {telemetry}"
+    return f"SIM // {telemetry}"
 
 
 def _split_balanced_two_lines(words: list[str]) -> list[str]:
@@ -91,12 +118,10 @@ def extract_hook_lines(manifest: dict, tpl: dict, episode_id: str) -> list[str]:
     yt_title = str(manifest.get("youtube", {}).get("title", "")).strip()
     short = re.split(r"\s*[|—–]\s*", yt_title)[0].strip()
     short = re.sub(r"\s+", " ", short)
-    # Remove filler question/hook prefixes
     short = re.sub(r"^(?:what\s+happens\s+when|can|could|will|does|do|watch)\s+", "", short, flags=re.I)
     short = re.sub(r"[\.\!\?]+$", "", short).strip()
     words = [w.upper() for w in short.split() if w.strip()]
 
-    # Drop filler words if the headline is longer than 4 words (never slice off the final noun!)
     if len(words) > 4:
         drop_set = {"A", "AN", "THE", "OF", "TO", "IN", "AT", "JUST", "REALLY", "VERY", "THAT", "THIS", "WITH", "FROM"}
         filtered = [w for w in words if w not in drop_set]
@@ -176,7 +201,7 @@ def select_peak_frame_rgb(video_path: Path, candidate_pcts: Sequence[float]) -> 
 
 
 def extract_dominant_neon_rgb(rgb: np.ndarray, fallback_rgb: Tuple[int, int, int]) -> Tuple[int, int, int]:
-    """Extract brightest saturated neon hue from center arena and boost to V>=245."""
+    """Extract brightest saturated neon hue from center arena."""
     h, w = rgb.shape[:2]
     crop = rgb[int(h * 0.25) : int(h * 0.80), int(w * 0.10) : int(w * 0.90)]
     hsv = cv2.cvtColor(crop, cv2.COLOR_RGB2HSV)
@@ -205,13 +230,41 @@ def extract_dominant_neon_rgb(rgb: np.ndarray, fallback_rgb: Tuple[int, int, int
         h_peak = float((lo + hi) * 0.5)
         s_peak = 220.0
 
-    # Guarantee luminous high-contrast neon readable on #060914 obsidian
     s_out = int(np.clip(max(s_peak, 210.0), 0, 245))
     v_out = 245
     h_out = int(np.clip(round(h_peak), 0, 179))
     hsv_px = np.uint8([[[h_out, s_out, v_out]]])
     rgb_px = cv2.cvtColor(hsv_px, cv2.COLOR_HSV2RGB)[0, 0]
     return (int(rgb_px[0]), int(rgb_px[1]), int(rgb_px[2]))
+
+
+def _rgb_hue_cv(rgb: Tuple[int, int, int]) -> float:
+    px = np.uint8([[[rgb[0], rgb[1], rgb[2]]]])
+    return float(cv2.cvtColor(px, cv2.COLOR_RGB2HSV)[0, 0, 0])
+
+
+def pick_studio_matte_accent(
+    rgb: np.ndarray,
+    palette_hex: Sequence[str],
+    fallback_rgb: Tuple[int, int, int],
+) -> Tuple[int, int, int]:
+    """Snap frame's dominant hue to the nearest restrained curated studio matte swatch."""
+    dom = extract_dominant_neon_rgb(rgb, fallback_rgb)
+    dom_h = _rgb_hue_cv(dom)
+    swatches = [hex_to_rgb(hx) for hx in (palette_hex or DEFAULT_STUDIO_PALETTE)]
+    if not swatches:
+        return fallback_rgb
+
+    best_col = swatches[0]
+    best_dist = 999.0
+    for sw in swatches:
+        sw_h = _rgb_hue_cv(sw)
+        diff = abs(dom_h - sw_h)
+        circ_dist = min(diff, 180.0 - diff)
+        if circ_dist < best_dist:
+            best_dist = circ_dist
+            best_col = sw
+    return best_col
 
 
 def zoom_and_crop_hero(rgb: np.ndarray, tw: int, th: int, zoom: float, y_offset: float) -> Image.Image:
@@ -242,66 +295,89 @@ def zoom_and_crop_hero(rgb: np.ndarray, tw: int, th: int, zoom: float, y_offset:
     return src.crop((x0, y0, x0 + crop_w, y0 + crop_h)).resize((tw, th), Image.Resampling.LANCZOS)
 
 
+def apply_radial_chromatic_aberration(arr_rgb: np.ndarray, shift_px: float) -> np.ndarray:
+    """Subtle optical lens dispersion: shift R left / B right near outer edges only."""
+    if shift_px <= 0.05:
+        return arr_rgb
+    h, w = arr_rgb.shape[:2]
+    ys, xs = np.mgrid[0:h, 0:w].astype(np.float32)
+    cx = (w - 1) * 0.5
+    cy = (h - 1) * 0.5
+    nx = (xs - cx) / max(cx, 1.0)
+    ny = (ys - cy) / max(cy, 1.0)
+    r = np.sqrt(nx * nx + ny * ny)
+    weight = np.clip((r - 0.30) / 0.70, 0.0, 1.0) ** 1.8
+
+    # Shift R left -> sample from x + dx; shift B right -> sample from x - dx
+    dx = (shift_px * weight).astype(np.float32)
+    r_ch = cv2.remap(arr_rgb[:, :, 0], xs + dx, ys, interpolation=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    b_ch = cv2.remap(arr_rgb[:, :, 2], xs - dx, ys, interpolation=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    out = arr_rgb.copy()
+    out[:, :, 0] = r_ch
+    out[:, :, 2] = b_ch
+    return out
+
+
 def apply_studio_grading(
     img: Image.Image,
     grading: dict,
     bg_rgb: Tuple[int, int, int],
-    neon_rgb: Tuple[int, int, int],
+    accent_rgb: Tuple[int, int, int],
 ) -> Image.Image:
-    bloom_thresh = float(grading.get("bloom_threshold", 180))
-    bloom_radius = int(grading.get("bloom_blur_radius", 38))
-    bloom_opacity = float(grading.get("bloom_opacity", 0.38))
-    midtone_lift = float(grading.get("midtone_lift", 1.10))
-    contrast = float(grading.get("contrast_boost", 1.14))
-    color = float(grading.get("color_boost", 1.18))
-    sharpen_pct = int(grading.get("sharpen_percent", 120))
-    center_lift_op = float(grading.get("center_lift_opacity", 0.13))
-    top_solid_end = float(grading.get("top_solid_end", 0.165))
-    top_fade_end = float(grading.get("top_fade_end", 0.265))
-    bot_fade_start = float(grading.get("bottom_fade_start", 0.815))
+    bloom_thresh = float(grading.get("bloom_threshold", 210))
+    bloom_radius = int(grading.get("bloom_blur_radius", 16))
+    bloom_opacity = float(grading.get("bloom_opacity", 0.18))
+    midtone_lift = float(grading.get("midtone_lift", 1.06))
+    contrast = float(grading.get("contrast_boost", 1.12))
+    color = float(grading.get("color_boost", 0.88))
+    sharpen_pct = int(grading.get("sharpen_percent", 145))
+    center_lift_op = float(grading.get("center_lift_opacity", 0.06))
+    top_solid_end = float(grading.get("top_solid_end", 0.168))
+    top_fade_end = float(grading.get("top_fade_end", 0.318))
+    bot_fade_start = float(grading.get("bottom_fade_start", 0.740))
     bot_solid_start = float(grading.get("bottom_solid_start", 0.875))
     rad_vig = float(grading.get("radial_vignette", 0.50))
+    ca_shift = float(grading.get("chromatic_aberration_px", 1.8))
 
-    # Crisp base enhancement + gentle unsharp mask
+    # Crisp base enhancement + restrained desaturation + razor-sharp vector edge sharpen
     base = ImageEnhance.Contrast(img).enhance(contrast)
     base = ImageEnhance.Color(base).enhance(color)
-    base = base.filter(ImageFilter.UnsharpMask(radius=1.6, percent=sharpen_pct, threshold=3))
+    base = base.filter(ImageFilter.UnsharpMask(radius=1.4, percent=sharpen_pct, threshold=2))
 
     arr = np.array(base, dtype=np.float32)
     th, tw = arr.shape[:2]
 
-    # 1. Bloom Extraction (HSV V > bloom_threshold -> large Gaussian blur -> additive glow)
-    hsv_u8 = cv2.cvtColor(np.clip(arr, 0, 255).astype(np.uint8), cv2.COLOR_RGB2HSV)
-    val_f = hsv_u8[:, :, 2].astype(np.float32)
-    bloom_mask = np.clip((val_f - bloom_thresh) / max(255.0 - bloom_thresh, 1.0), 0.0, 1.0)
-    bright_src = arr * bloom_mask[:, :, None]
-    ksize = max(3, bloom_radius * 2 + 1)
-    bloom_layer = cv2.GaussianBlur(bright_src, (ksize, ksize), sigmaX=bloom_radius * 0.6)
-    arr = np.clip(arr + bloom_layer * bloom_opacity, 0.0, 255.0)
+    # 1. Tight Vector Bloom (hugs crisp edges without muddy AI fog)
+    if bloom_opacity > 0 and bloom_radius > 0:
+        hsv_u8 = cv2.cvtColor(np.clip(arr, 0, 255).astype(np.uint8), cv2.COLOR_RGB2HSV)
+        val_f = hsv_u8[:, :, 2].astype(np.float32)
+        bloom_mask = np.clip((val_f - bloom_thresh) / max(255.0 - bloom_thresh, 1.0), 0.0, 1.0)
+        bright_src = arr * bloom_mask[:, :, None]
+        ksize = max(3, bloom_radius * 2 + 1)
+        bloom_layer = cv2.GaussianBlur(bright_src, (ksize, ksize), sigmaX=bloom_radius * 0.55)
+        arr = np.clip(arr + bloom_layer * bloom_opacity, 0.0, 255.0)
 
     # 2. Subtle Midtone Lift + Black Point Lock toward #060914
     luma = (0.2126 * arr[:, :, 0] + 0.7152 * arr[:, :, 1] + 0.0722 * arr[:, :, 2]) / 255.0
     bg_arr = np.array(bg_rgb, dtype=np.float32)[None, None, :]
 
-    # Lift midtones gently while keeping darks anchored
     lifted = np.power(np.clip(arr / 255.0, 0.0, 1.0), 1.0 / max(midtone_lift, 0.5)) * 255.0
     mid_weight = np.clip((luma - 0.12) / 0.35, 0.0, 1.0)[:, :, None]
     arr = arr * (1.0 - mid_weight) + lifted * mid_weight
 
-    # Lock deep darks cleanly into brand obsidian #060914
     lock_t = np.clip((0.08 - luma) / 0.08, 0.0, 1.0)
-    lock_alpha = (lock_t * lock_t)[:, :, None] * 0.85
+    lock_alpha = (lock_t * lock_t)[:, :, None] * 0.88
     arr = arr * (1.0 - lock_alpha) + bg_arr * lock_alpha
 
-    # 3. Center Lift (subtle ambient radial neon glow behind hero at y=960)
+    # 3. Restrained Center Lift (y=960)
     yy = np.linspace(0.0, 1.0, th, dtype=np.float32)[:, None]
     xx = np.linspace(0.0, 1.0, tw, dtype=np.float32)[None, :]
     dy_lift = (yy - 0.50) / 0.38
     dx_lift = (xx - 0.50) / 0.52
     r_lift = np.sqrt(dx_lift * dx_lift + dy_lift * dy_lift)
     lift_mask = np.clip(1.0 - r_lift, 0.0, 1.0) ** 2.0
-    neon_arr = np.array(neon_rgb, dtype=np.float32)[None, None, :]
-    arr = np.clip(arr + neon_arr * (lift_mask[:, :, None] * center_lift_op), 0.0, 255.0)
+    accent_arr = np.array(accent_rgb, dtype=np.float32)[None, None, :]
+    arr = np.clip(arr + accent_arr * (lift_mask[:, :, None] * center_lift_op), 0.0, 255.0)
 
     # 4. Top & Bottom Obsidian Gradient Scrims + Edge Vignette
     top_span = max(top_fade_end - top_solid_end, 1e-4)
@@ -321,11 +397,15 @@ def apply_studio_grading(
     alpha = np.clip(np.maximum(np.maximum(top_alpha, bot_alpha), rad_alpha), 0.0, 1.0)
     alpha3 = alpha[:, :, None]
     arr = arr * (1.0 - alpha3) + bg_arr * alpha3
-    return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA")
+
+    # 5. Subtle radial optical chromatic aberration on simulation layer (keeps UI/text razor-sharp!)
+    arr_u8 = np.clip(arr, 0, 255).astype(np.uint8)
+    arr_u8 = apply_radial_chromatic_aberration(arr_u8, ca_shift)
+    return Image.fromarray(arr_u8, mode="RGB").convert("RGBA")
 
 
 def apply_film_grain(img: Image.Image, grain_strength: float) -> Image.Image:
-    """Apply subtle deterministic monochrome film grain to eliminate dark obsidian banding."""
+    """Apply subtle deterministic monochrome film grain to eliminate dark banding & plastic look."""
     if grain_strength <= 0:
         return img
     arr = np.array(img, dtype=np.float32)
@@ -334,6 +414,32 @@ def apply_film_grain(img: Image.Image, grain_strength: float) -> Image.Image:
     noise = rng.normal(0.0, grain_strength * 255.0, size=(h, w, 1)).astype(np.float32)
     out = np.clip(arr + noise, 0.0, 255.0).astype(np.uint8)
     return Image.fromarray(out, mode="RGB")
+
+
+def draw_safezone_crosshairs(draw: ImageDraw.ImageDraw, tw: int, tpl: dict) -> None:
+    """Draw razor-sharp 1px engineering crosshairs (+) at the 4 corners of the 3:4 safe zone."""
+    md = tpl.get("micro_details", {}) or {}
+    if not md.get("enable_crosshairs", True):
+        return
+    cols = tpl.get("colors", {})
+    ch_rgb = tuple(int(c) for c in cols.get("crosshair_rgb", [161, 161, 170]))
+    ch_alpha = int(cols.get("crosshair_alpha", 48))
+    arm = int(md.get("crosshair_arm_px", 9))
+    thick = int(md.get("crosshair_thickness", 1))
+    inset_x = int(md.get("crosshair_inset_x", 72))
+    y_top = int(md.get("crosshair_y_top", 272))
+    y_bot = int(md.get("crosshair_y_bot", 1648))
+
+    fill = (*ch_rgb, ch_alpha)
+    pts = [
+        (inset_x, y_top),
+        (tw - inset_x, y_top),
+        (inset_x, y_bot),
+        (tw - inset_x, y_bot),
+    ]
+    for cx, cy in pts:
+        draw.line([(cx - arm, cy), (cx + arm, cy)], fill=fill, width=thick)
+        draw.line([(cx, cy - arm), (cx, cy + arm)], fill=fill, width=thick)
 
 
 def _measure_tracked_chars(
@@ -365,19 +471,17 @@ def _draw_tracked_line_layered(
     glow_color: Tuple[int, int, int] = (255, 255, 255),
     shadow_offset_y: float = 12.0,
     shadow_rgb: Tuple[int, int, int] = (6, 9, 20),
-    shadow_alpha: int = 180,
+    shadow_alpha: int = 175,
 ) -> None:
     advs, total_w = _measure_tracked_chars(text_draw, text, font, tracking)
     start_x = center_x - total_w * 0.5
 
-    # Compute x positions for every glyph
     xs: list[float] = []
     cx = start_x
     for adv in advs:
         xs.append(cx)
         cx += adv + tracking
 
-    # Pass 1: Soft dark #060914 drop shadow + optional accent glow behind text
     shadow_pad = stroke_w + 6
     for i, (ch, x) in enumerate(zip(text, xs)):
         if ch == " ":
@@ -393,7 +497,6 @@ def _draw_tracked_line_layered(
         if glow_draw is not None and glow_mask_flags and glow_mask_flags[i]:
             glow_draw.text((x, baseline_y), ch, font=font, fill=(*glow_color, 255))
 
-    # Pass 2: All crisp outer strokes first (prevents stroke of next char eating prev fill)
     for ch, x in zip(text, xs):
         if ch == " ":
             continue
@@ -406,7 +509,6 @@ def _draw_tracked_line_layered(
             stroke_fill=(*stroke_rgb, 250),
         )
 
-    # Pass 3: All clean solid fills on top
     for ch, x, col in zip(text, xs, char_colors):
         if ch == " ":
             continue
@@ -462,67 +564,77 @@ def generate_thumbnail(
     tpl = json.loads(template_path.read_text(encoding="utf-8"))
     tw, th = int(tpl["width"]), int(tpl["height"])
     candidate_pcts = tpl.get("candidate_frame_pcts", [0.45, 0.55, 0.65, 0.72, 0.80, 0.86])
-    hero_zoom = float(tpl.get("hero_zoom", 1.18))
+    hero_zoom = float(tpl.get("hero_zoom", 1.15))
     hero_y_offset = float(tpl.get("hero_y_offset", 0.02))
 
     cols = tpl["colors"]
     bg_rgb = hex_to_rgb(cols.get("bg_hex", "#060914"))
-    kicker_col = hex_to_rgb(cols.get("kicker_text", "#8A94A6"))
-    kicker_alpha = int(cols.get("kicker_alpha", 205))
-    primary_col = hex_to_rgb(cols.get("title_primary", "#F8FAFC"))
-    fallback_accent = hex_to_rgb(cols.get("fallback_accent", "#FFD23F"))
-    accent_setting = str(cols.get("accent_color", "auto_dominant_neon")).strip()
+    kicker_col = hex_to_rgb(cols.get("kicker_text", "#A1A1AA"))
+    kicker_alpha = int(cols.get("kicker_alpha", 220))
+    primary_col = hex_to_rgb(cols.get("title_primary", "#F4F4F5"))
+    fallback_accent = hex_to_rgb(cols.get("fallback_accent", "#FF5E3A"))
+    accent_setting = str(cols.get("accent_color", "auto_studio_matte")).strip()
+    studio_palette = list(cols.get("studio_palette", DEFAULT_STUDIO_PALETTE))
     stroke_rgb = tuple(int(c) for c in cols.get("stroke_rgb", [6, 9, 20]))
 
     typo = tpl.get("typography", {})
-    kicker_size = int(typo.get("kicker_size", 28))
-    kicker_tracking = float(typo.get("kicker_tracking", 6))
-    kicker_y = int(typo.get("kicker_y", 272))
-    hl_max_size = int(typo.get("headline_max_size", 114))
-    hl_min_size = int(typo.get("headline_min_size", 84))
-    hl_y = int(typo.get("headline_y", 322))
+    kicker_size = int(typo.get("kicker_size", 25))
+    kicker_tracking = float(typo.get("kicker_tracking", 3))
+    kicker_y = int(typo.get("kicker_y", 286))
+    hl_max_size = int(typo.get("headline_max_size", 112))
+    hl_min_size = int(typo.get("headline_min_size", 92))
+    hl_y = int(typo.get("headline_y", 334))
     hl_max_w = int(typo.get("headline_max_width", 900))
-    hl_tracking = float(typo.get("headline_tracking", -2))
-    line_spacing_ratio = float(typo.get("line_spacing_ratio", 1.00))
-    stroke_w = int(typo.get("stroke_width", 8))
-    glow_radius = int(typo.get("accent_glow_radius", 18))
-    glow_alpha = int(typo.get("accent_glow_alpha", 90))
-    shadow_blur_radius = int(typo.get("shadow_blur_radius", 22))
-    shadow_alpha = int(typo.get("shadow_alpha", 180))
+    hl_tracking = float(typo.get("headline_tracking", -2.5))
+    line_spacing_ratio = float(typo.get("line_spacing_ratio", 1.04))
+    stroke_w = int(typo.get("stroke_width", 7))
+    glow_radius = int(typo.get("accent_glow_radius", 0))
+    glow_alpha = int(typo.get("accent_glow_alpha", 0))
+    shadow_blur_radius = int(typo.get("shadow_blur_radius", 20))
+    shadow_alpha = int(typo.get("shadow_alpha", 175))
 
     grading = tpl.get("grading", {})
-    grain_strength = float(grading.get("grain_strength", 0.024))
+    grain_strength = float(grading.get("grain_strength", 0.020))
 
-    # 1. Select best peak-action frame & extract dynamic dominant neon accent
+    # 1. Select best peak-action frame & pick restrained matte studio accent
     rgb, _, _ = select_peak_frame_rgb(video_path, candidate_pcts)
-    if accent_setting.lower() == "auto_dominant_neon":
-        neon_rgb = extract_dominant_neon_rgb(rgb, fallback_accent)
+    accent_mode = accent_setting.lower()
+    if accent_mode == "auto_studio_matte":
+        accent_rgb = pick_studio_matte_accent(rgb, studio_palette, fallback_accent)
+    elif accent_mode == "auto_dominant_neon":
+        accent_rgb = extract_dominant_neon_rgb(rgb, fallback_accent)
     elif accent_setting.startswith("#") and len(accent_setting) in (7, 4):
-        neon_rgb = hex_to_rgb(accent_setting)
+        accent_rgb = hex_to_rgb(accent_setting)
     else:
-        neon_rgb = fallback_accent
+        accent_rgb = fallback_accent
 
-    # 2. Zoom hero & apply studio grading pipeline (Bloom, Midtone Lift, Black Point Lock, Center Lift, Scrims, Vignette)
+    # 2. Zoom hero & apply anti-AI studio grading pipeline
     zoomed = zoom_and_crop_hero(rgb, tw, th, hero_zoom, hero_y_offset)
-    canvas = apply_studio_grading(zoomed, grading, bg_rgb, neon_rgb)
+    canvas = apply_studio_grading(zoomed, grading, bg_rgb, accent_rgb)
 
+    use_glow = glow_radius > 0 and glow_alpha > 0
     shadow_layer = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
     sd = ImageDraw.Draw(shadow_layer)
-    glow_layer = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
-    gd = ImageDraw.Draw(glow_layer)
+    glow_layer = Image.new("RGBA", (tw, th), (0, 0, 0, 0)) if use_glow else None
+    gd = ImageDraw.Draw(glow_layer) if glow_layer is not None else None
+    ui_layer = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+    ud = ImageDraw.Draw(ui_layer)
     text_layer = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
     td = ImageDraw.Draw(text_layer)
 
+    # 3. 1px razor-sharp hairline crosshairs at 4 corners of 3:4 safe zone
+    draw_safezone_crosshairs(ud, tw, tpl)
+
     ep_id = str(manifest.get("episode", video_path.stem))
     yt_title = str(manifest.get("youtube", {}).get("title", ""))
-    kicker_text = format_kicker(tpl, ep_id, yt_title)
+    kicker_text = format_kicker(tpl, manifest, ep_id, yt_title)
 
-    # 3. Subtle tracked micro-kicker strictly inside 3:4 safe zone
-    f_kicker = load_font(tpl, kicker_size)
-    draw_tracked_centered(sd, tw * 0.5, kicker_y + 3, kicker_text, f_kicker, (0, 0, 0, 175), kicker_tracking)
+    # 4. Monospace telemetry micro-tag (JetBrains Mono Medium)
+    f_kicker = load_mono_font(tpl, kicker_size)
+    draw_tracked_centered(sd, tw * 0.5, kicker_y + 2, kicker_text, f_kicker, (*bg_rgb, 150), kicker_tracking)
     draw_tracked_centered(td, tw * 0.5, kicker_y, kicker_text, f_kicker, (*kicker_col, kicker_alpha), kicker_tracking)
 
-    # 4. Editorial headline with dynamic neon accent word/line + soft outer glow
+    # 5. Matte flat editorial headline (ZERO outer glow by default!)
     lines = extract_hook_lines(manifest, tpl, ep_id)
     f_hl = fit_headline_font(td, lines, tpl, hl_max_w, hl_max_size, hl_min_size, hl_tracking, stroke_w)
 
@@ -536,11 +648,11 @@ def generate_thumbnail(
         draw_y = cur_y - bb[1]
         words = ln.split()
         if len(words) >= 2:
-            split_pos = len(" ".join(words[:-1])) + 1  # start index of final accent word
-            char_cols = [primary_col if i < split_pos else neon_rgb for i in range(len(ln))]
+            split_pos = len(" ".join(words[:-1])) + 1
+            char_cols = [primary_col if i < split_pos else accent_rgb for i in range(len(ln))]
             glow_flags = [i >= split_pos for i in range(len(ln))]
         else:
-            char_cols = [neon_rgb for _ in ln]
+            char_cols = [accent_rgb for _ in ln]
             glow_flags = [True for _ in ln]
 
         _draw_tracked_line_layered(
@@ -554,7 +666,7 @@ def generate_thumbnail(
             stroke_rgb=stroke_rgb,
             char_colors=char_cols,
             glow_mask_flags=glow_flags,
-            glow_color=neon_rgb,
+            glow_color=accent_rgb,
             shadow_offset_y=12.0,
             shadow_rgb=bg_rgb,
             shadow_alpha=shadow_alpha,
@@ -564,7 +676,7 @@ def generate_thumbnail(
             bb = td.textbbox((0, 0), ln, font=f_hl, stroke_width=stroke_w)
             draw_y = cur_y - bb[1]
             is_accent = idx == (len(lines) - 1)
-            line_col = neon_rgb if is_accent else primary_col
+            line_col = accent_rgb if is_accent else primary_col
             char_cols = [line_col for _ in ln]
             glow_flags = [is_accent for _ in ln]
             _draw_tracked_line_layered(
@@ -578,7 +690,7 @@ def generate_thumbnail(
                 stroke_rgb=stroke_rgb,
                 char_colors=char_cols,
                 glow_mask_flags=glow_flags,
-                glow_color=neon_rgb,
+                glow_color=accent_rgb,
                 shadow_offset_y=12.0,
                 shadow_rgb=bg_rgb,
                 shadow_alpha=shadow_alpha,
@@ -586,17 +698,17 @@ def generate_thumbnail(
             cur_y += font_line_h
 
     shadow_blur = shadow_layer.filter(ImageFilter.GaussianBlur(radius=shadow_blur_radius))
-    glow_blur = glow_layer.filter(ImageFilter.GaussianBlur(radius=glow_radius))
-    # Attenuate glow alpha cleanly to glow_alpha/255
-    g_arr = np.array(glow_blur, dtype=np.float32)
-    g_arr[:, :, 3] *= (glow_alpha / 255.0)
-    glow_scaled = Image.fromarray(np.clip(g_arr, 0, 255).astype(np.uint8), mode="RGBA")
-
-    out_img = Image.alpha_composite(canvas, shadow_blur)
-    out_img = Image.alpha_composite(out_img, glow_scaled)
+    out_img = Image.alpha_composite(canvas, ui_layer)
+    out_img = Image.alpha_composite(out_img, shadow_blur)
+    if glow_layer is not None:
+        glow_blur = glow_layer.filter(ImageFilter.GaussianBlur(radius=glow_radius))
+        g_arr = np.array(glow_blur, dtype=np.float32)
+        g_arr[:, :, 3] *= (glow_alpha / 255.0)
+        glow_scaled = Image.fromarray(np.clip(g_arr, 0, 255).astype(np.uint8), mode="RGBA")
+        out_img = Image.alpha_composite(out_img, glow_scaled)
     out_img = Image.alpha_composite(out_img, text_layer).convert("RGB")
 
-    # 5. Subtle monochrome film grain for studio finish & anti-banding
+    # 6. Subtle 2% monochrome film grain
     out_img = apply_film_grain(out_img, grain_strength)
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -652,7 +764,7 @@ def render_grid_preview(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Generate Plink v3 studio thumbnails from template + video")
+    parser = argparse.ArgumentParser(description="Generate Plink v4 anti-AI studio thumbnails")
     parser.add_argument("manifest", nargs="?", type=Path, help="Episode manifest JSON (upload_pack/epNN.json)")
     parser.add_argument("--video-path", type=Path, default=None, help="Override video path")
     parser.add_argument("--out", type=Path, default=None, help="Override output JPEG path")

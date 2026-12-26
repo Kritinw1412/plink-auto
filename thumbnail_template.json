@@ -6,7 +6,12 @@
   "hero_zoom": 1.15,
   "hero_y_offset": 0.02,
   "brand_kicker": "PLINK",
-  "kicker_format": "SIM #{ep:02d}",
+  "kicker_format": "SIM_{ep:02d} // {telemetry}",
+  "telemetry_overrides": {
+    "ep01_orbital_prism": "12 RINGS",
+    "ep11_last_string": "36 STRINGS",
+    "ep55_lift_off": "WHALE LIFT"
+  },
   "font_path": "assets/fonts/SpaceGrotesk-Bold.ttf",
   "fallback_fonts": [
     "assets/fonts/BarlowCondensed-ExtraBold.ttf",
@@ -15,46 +20,70 @@
     "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
     "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
   ],
+  "mono_font_path": "assets/fonts/JetBrainsMono-Medium.ttf",
+  "mono_fallback_fonts": [
+    "C:\\Windows\\Fonts\\consolab.ttf",
+    "C:\\Windows\\Fonts\\consola.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
+  ],
   "colors": {
     "bg_hex": "#060914",
-    "kicker_text": "#8A94A6",
-    "kicker_alpha": 230,
-    "title_primary": "#F8FAFC",
-    "accent_color": "auto_dominant_neon",
-    "fallback_accent": "#FFD23F",
-    "stroke_rgb": [6, 9, 20]
+    "kicker_text": "#A1A1AA",
+    "kicker_alpha": 220,
+    "title_primary": "#F4F4F5",
+    "accent_color": "auto_studio_matte",
+    "studio_palette": [
+      "#FF5E3A",
+      "#F5B731",
+      "#B8F24B",
+      "#58B8F0",
+      "#F25C78"
+    ],
+    "fallback_accent": "#FF5E3A",
+    "stroke_rgb": [6, 9, 20],
+    "crosshair_rgb": [161, 161, 170],
+    "crosshair_alpha": 48
   },
   "typography": {
-    "kicker_size": 30,
-    "kicker_tracking": 5,
-    "kicker_y": 292,
+    "kicker_size": 25,
+    "kicker_tracking": 3,
+    "kicker_y": 286,
     "headline_max_size": 112,
     "headline_min_size": 92,
-    "headline_y": 342,
+    "headline_y": 334,
     "headline_max_width": 900,
     "headline_tracking": -2.5,
-    "line_spacing_ratio": 1.05,
-    "stroke_width": 8,
-    "accent_glow_radius": 18,
-    "accent_glow_alpha": 90,
-    "shadow_blur_radius": 22,
-    "shadow_alpha": 180
+    "line_spacing_ratio": 1.04,
+    "stroke_width": 7,
+    "accent_glow_radius": 0,
+    "accent_glow_alpha": 0,
+    "shadow_blur_radius": 20,
+    "shadow_alpha": 175
+  },
+  "micro_details": {
+    "enable_crosshairs": true,
+    "crosshair_arm_px": 9,
+    "crosshair_thickness": 1,
+    "crosshair_inset_x": 72,
+    "crosshair_y_top": 272,
+    "crosshair_y_bot": 1648
   },
   "grading": {
-    "bloom_threshold": 205,
-    "bloom_blur_radius": 40,
-    "bloom_opacity": 0.30,
-    "midtone_lift": 1.10,
-    "contrast_boost": 1.14,
-    "color_boost": 1.18,
-    "sharpen_percent": 120,
-    "center_lift_opacity": 0.12,
+    "bloom_threshold": 210,
+    "bloom_blur_radius": 16,
+    "bloom_opacity": 0.18,
+    "midtone_lift": 1.06,
+    "contrast_boost": 1.12,
+    "color_boost": 0.88,
+    "sharpen_percent": 145,
+    "center_lift_opacity": 0.06,
     "top_solid_end": 0.168,
     "top_fade_end": 0.318,
     "bottom_fade_start": 0.740,
     "bottom_solid_start": 0.875,
-    "radial_vignette": 0.55,
-    "grain_strength": 0.025
+    "radial_vignette": 0.50,
+    "chromatic_aberration_px": 1.8,
+    "grain_strength": 0.020
   },
   "title_overrides": {
     "ep01_orbital_prism": "1 ORB VS\n12 RINGS"
