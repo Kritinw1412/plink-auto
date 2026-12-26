@@ -2,10 +2,11 @@
   "width": 1080,
   "height": 1920,
   "jpeg_quality": 93,
-  "candidate_frame_pcts": [0.62, 0.70, 0.78, 0.84, 0.88],
-  "hero_zoom": 1.24,
+  "candidate_frame_pcts": [0.45, 0.55, 0.65, 0.72, 0.80, 0.86],
+  "hero_zoom": 1.18,
   "hero_y_offset": 0.02,
   "brand_kicker": "PLINK",
+  "kicker_format": "PLINK  •  EP.{ep:02d}",
   "font_path": "C:\\Windows\\Fonts\\seguibl.ttf",
   "fallback_fonts": [
     "C:\\Windows\\Fonts\\ariblk.ttf",
@@ -14,32 +15,43 @@
     "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
   ],
   "colors": {
-    "kicker_text": "#DCE6F5",
-    "title_primary": "#FFFFFF",
-    "title_highlight": "#FFD23F",
-    "stroke_rgb": [7, 10, 22],
-    "fade_rgb": [6, 9, 20]
+    "bg_hex": "#060914",
+    "kicker_text": "#8A94A6",
+    "kicker_alpha": 205,
+    "title_primary": "#F8FAFC",
+    "accent_color": "auto_dominant_neon",
+    "fallback_accent": "#FFD23F",
+    "stroke_rgb": [6, 9, 20]
   },
   "typography": {
-    "kicker_size": 30,
-    "kicker_tracking": 5,
-    "kicker_y": 268,
-    "headline_max_size": 118,
+    "kicker_size": 28,
+    "kicker_tracking": 6,
+    "kicker_y": 272,
+    "headline_max_size": 114,
     "headline_min_size": 84,
-    "headline_y": 316,
+    "headline_y": 322,
     "headline_max_width": 900,
-    "line_spacing_ratio": 0.96,
-    "stroke_width": 9
+    "headline_tracking": -2,
+    "line_spacing_ratio": 1.00,
+    "stroke_width": 8,
+    "accent_glow_radius": 18,
+    "accent_glow_alpha": 95
   },
   "grading": {
-    "contrast_boost": 1.16,
-    "color_boost": 1.22,
-    "sharpen_percent": 130,
+    "bloom_threshold": 180,
+    "bloom_blur_radius": 38,
+    "bloom_opacity": 0.38,
+    "midtone_lift": 1.10,
+    "contrast_boost": 1.14,
+    "color_boost": 1.18,
+    "sharpen_percent": 120,
+    "center_lift_opacity": 0.13,
     "top_solid_end": 0.165,
-    "top_fade_end": 0.245,
-    "bottom_fade_start": 0.835,
+    "top_fade_end": 0.265,
+    "bottom_fade_start": 0.815,
     "bottom_solid_start": 0.875,
-    "radial_vignette": 0.30
+    "radial_vignette": 0.50,
+    "grain_strength": 0.024
   },
   "title_overrides": {
     "ep01_orbital_prism": "1 ORB VS\n12 RINGS"
