@@ -1,0 +1,28 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "frame_pct": 0.88,
+  "brand_badge": "PLINK",
+  "footer_text": "WATCH TILL THE END",
+  "font_path": "C:\\Windows\\Fonts\\bahnschrift.ttf",
+  "fallback_fonts": [
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
+  ],
+  "colors": {
+    "accent_cyan": "#38F2FF",
+    "accent_gold": "#FFC83D",
+    "badge_bg": "#0B1026",
+    "title_text": "#FFFFFF",
+    "footer_text": "#FFE596",
+    "border": "#38F2FF",
+    "vignette_rgb": [6, 9, 24]
+  },
+  "vignette_strength": 0.72,
+  "contrast_boost": 1.12,
+  "color_boost": 1.14,
+  "badge_font_size": 36,
+  "title_font_size": 76,
+  "footer_font_size": 34,
+  "jpeg_quality": 92
+}

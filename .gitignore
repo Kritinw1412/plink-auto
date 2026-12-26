@@ -5,6 +5,7 @@ browser_profile/
 
 # Large rendered outputs (upload MP4s to GitHub Releases instead)
 renders/
+thumbnails/
 __pycache__/
 *.pyc
 *.log

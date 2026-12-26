@@ -237,7 +237,21 @@ def upload_youtube(manifest: dict, video_path: Path, env_map: Dict[str, str]) ->
         status, resp = req.next_chunk()
         if status:
             print(f"    [YT] Upload {int(status.progress() * 100)}%", flush=True)
-    return {"video_id": resp["id"], "url": f"https://youtube.com/shorts/{resp['id']}", "status": status_body["privacyStatus"]}
+    video_id = resp["id"]
+    # Auto-generate and attach Plink pattern thumbnail (non-fatal if channel lacks custom thumbnail access)
+    try:
+        import tempfile
+        engine_dir = str(Path(__file__).resolve().parent)
+        if engine_dir not in sys.path:
+            sys.path.insert(0, engine_dir)
+        from make_thumbnail import generate_thumbnail
+        with tempfile.TemporaryDirectory() as tmpdir:
+            thumb_path = generate_thumbnail(manifest, video_path, Path(tmpdir) / "cover.jpg")
+            yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(thumb_path), mimetype="image/jpeg")).execute()
+        print("    [YT] Thumbnail uploaded automatically.", flush=True)
+    except Exception as exc:
+        print(f"    [YT] WARN: thumbnail skipped ({exc})", flush=True)
+    return {"video_id": video_id, "url": f"https://youtube.com/shorts/{video_id}", "status": status_body["privacyStatus"]}
 
 
 # ---------------------------------------------------------------------------
@@ -366,18 +380,34 @@ def upload_instagram(manifest: dict, video_path: Path, env_map: Dict[str, str]) 
 
     ig_cfg = manifest.get("instagram", {})
     video_url = manifest.get("video_url") or ig_cfg.get("video_url")
+    cover_url = manifest.get("cover_url") or ig_cfg.get("cover_url")
+    thumb_offset_ms = None
+    try:
+        tpl_pct = 0.88
+        tpl_p = ROOT_DIR / "thumbnail_template.json"
+        if tpl_p.exists():
+            tpl_pct = float(json.loads(tpl_p.read_text(encoding="utf-8")).get("frame_pct", 0.88))
+        _, _, dur_s, _, _, _ = probe_video(video_path)
+        thumb_offset_ms = max(0, int(dur_s * tpl_pct * 1000))
+    except Exception:
+        thumb_offset_ms = None
 
     if video_url:
         # Preferred reliable IG Graph API flow using a public HTTPS video_url (e.g. GitHub Release asset)
+        ig_payload = {
+            "media_type": "REELS",
+            "video_url": video_url,
+            "caption": ig_cfg.get("caption", ""),
+            "share_to_feed": "true",
+            "access_token": token,
+        }
+        if cover_url:
+            ig_payload["cover_url"] = cover_url
+        elif thumb_offset_ms is not None:
+            ig_payload["thumb_offset"] = str(thumb_offset_ms)
         r1 = requests.post(
             f"https://graph.facebook.com/{META_API_VERSION}/{ig_id}/media",
-            data={
-                "media_type": "REELS",
-                "video_url": video_url,
-                "caption": ig_cfg.get("caption", ""),
-                "share_to_feed": "true",
-                "access_token": token,
-            },
+            data=ig_payload,
             timeout=30,
         )
         if r1.status_code >= 400:
