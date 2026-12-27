@@ -1,11 +1,12 @@
 {
-  "episode": "ep67_tilt",
-  "video": "E:\\Anti-short\\renders\\ep67_tilt.mp4",
+  "episode": "ep67_every_shape_once",
+  "video": "E:\\Anti-short\\renders\\ep169_every_shape_once.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "EVERY\nSHAPE ONCE",
   "youtube": {
-    "title": "Tilt: Oddly Satisfying Chaos in Motion! 🧠 #physics #simulation #shorts",
-    "description": "Tilt: Real equations, zero fakes — watch order emerge from motion.\n\nOne steel ball on a board with 18 holes. The ball is never pushed. Only the board tilts, a few degrees at most. Whoever tilts it sees the way, but reacts late and has a seeded shaky hand.\n\nWait for the final second — did you catch the loop? Tell us in the comments.\n\n#tilt #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Every Shape Once: Can You Watch Without Blinking? 😱 #oddlysatisfying #physics #shorts",
+    "description": "Every Shape Once: Pure coded physics simulation — watch every piece fall into place!\n\n488 balls, always the same ones. Nothing is added, nothing is taken away. They move in one long stream: the first ball leaves, the others follow, and everybody has one place in the next shape. Eight shapes, and the last move brings every ball back to the place where it started. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#everyshapeonce #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "tilt",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "every shape once",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Tilt: Real equations, zero fakes — watch order emerge from motion.\n\nOne steel ball on a board with 18 holes. The ball is never pushed. Only the board tilts, a few degrees at most. Whoever tilts it sees the way, but reacts late and has a seeded shaky hand.\n\nWait for the final second — did you catch the loop? Tell us in the comments.\n\n#tilt #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Every Shape Once: Pure coded physics simulation — watch every piece fall into place!\n\n488 balls, always the same ones. Nothing is added, nothing is taken away. They move in one long stream: the first ball leaves, the others follow, and everybody has one place in the next shape. Eight shapes, and the last move brings every ball back to the place where it started. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#everyshapeonce #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Tilt: Real equations, zero fakes — watch order emerge from motion.\n\nOne steel ball on a board with 18 holes. The ball is never pushed. Only the board tilts, a few degrees at most. Whoever tilts it sees the way, but reacts late and has a seeded shaky hand.\n\nWait for the final second — did you catch the loop? Tell us in the comments.\n\n#tilt #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Every Shape Once: Pure coded physics simulation — watch every piece fall into place!\n\n488 balls, always the same ones. Nothing is added, nothing is taken away. They move in one long stream: the first ball leaves, the others follow, and everybody has one place in the next shape. Eight shapes, and the last move brings every ball back to the place where it started. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#everyshapeonce #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Tilt: Real equations, zero fakes — watch order emerge from motion. Wait for the final second — did you catch the loop? Tell us in the comments. #satisfying #simulation #physics #loop",
+    "caption": "Every Shape Once: Pure coded physics simulation — watch every piece fall into place! Which second gave your brain the biggest dopamine hit? Tell us below. #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "TILT"
+  }
 }

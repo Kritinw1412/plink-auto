@@ -1,11 +1,12 @@
 {
-  "episode": "ep30_the_pillar",
-  "video": "E:\\Anti-short\\renders\\ep30_the_pillar.mp4",
+  "episode": "ep30_math_cup",
+  "video": "E:\\Anti-short\\renders\\ep122_math_cup.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "MATH CUP\nSEMIFINAL",
   "youtube": {
-    "title": "The Pillar: Simple Rules, Insane Result! 🌀 #physics #satisfying #shorts",
-    "description": "The Pillar: Watch a handful of simple rules evolve into something mesmerizing.\n\nTwo identical rooms, the same crowd in the same starting spots, the same door. The only difference: the right room has a pillar standing in front of its door.\n\nSimple math or pure art? Drop your take in the comments.\n\n#thepillar #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Math Cup Semifinal: Who Reaches the Grand Final? 🏆 #simulation #satisfying #shorts",
+    "description": "Math Cup — Semifinal (Matches 1 & 2) (Ep 15/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nDid you call the winner before the halfway mark? Tell us below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,12 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "the pillar",
-      "procedural art",
-      "cellular automata",
-      "visual math",
-      "generative art",
+      "math cup",
+      "glass break",
+      "satisfying destruction",
+      "battle simulation",
+      "who wins",
+      "vs simulation",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -27,19 +29,19 @@
       "coded simulation",
       "asmr",
       "relaxing",
-      "satisfying animation"
+      "satisfying animation",
+      "math tournament"
     ],
     "category_id": "24"
   },
   "facebook": {
-    "caption": "The Pillar: Watch a handful of simple rules evolve into something mesmerizing.\n\nTwo identical rooms, the same crowd in the same starting spots, the same door. The only difference: the right room has a pillar standing in front of its door.\n\nSimple math or pure art? Drop your take in the comments.\n\n#thepillar #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Math Cup — Semifinal (Matches 1 & 2) (Ep 15/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nDid you call the winner before the halfway mark? Tell us below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "The Pillar: Watch a handful of simple rules evolve into something mesmerizing.\n\nTwo identical rooms, the same crowd in the same starting spots, the same door. The only difference: the right room has a pillar standing in front of its door.\n\nSimple math or pure art? Drop your take in the comments.\n\n#thepillar #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Math Cup — Semifinal (Matches 1 & 2) (Ep 15/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nDid you call the winner before the halfway mark? Tell us below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "The Pillar: Watch a handful of simple rules evolve into something mesmerizing. Simple math or pure art? Drop your take in the comments. #satisfying #simulation #physics #loop",
+    "caption": "Math Cup Semifinal (Matches 1 & 2): Two formulas drop real balls on the same beat — who breaks the glass first? Did you call the winner before the halfway mark? Tell us below! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "THE PILLAR"
+  }
 }

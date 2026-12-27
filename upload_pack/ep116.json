@@ -1,12 +1,12 @@
 {
-  "episode": "ep116_math_cup",
-  "video": "E:\\Anti-short\\renders\\ep116_math_cup.mp4",
+  "episode": "ep116_one_line_fills_it",
+  "video": "E:\\Anti-short\\renders\\ep218_one_line_fills_it.mp4",
   "mode": "draft",
   "schedule_at": null,
-  "thumbnail_headline": "MATH CUP\nR16 M1",
+  "thumbnail_headline": "ONE LINE\nFILLS IT",
   "youtube": {
-    "title": "Math Cup R16 #1: Bigger Glass, Faster Drops! 💥 #simulation #satisfying #shorts",
-    "description": "Math Cup — Round of 16 (Pt. 1/4) (Ep 9/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nPick your side before the first drop — did your formula shatter the glass first? Comment below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "One Line Fills It: Strangely Satisfying Coded Physics! 🎯 #oddlysatisfying #simulation #shorts",
+    "description": "One Line Fills It: Pure coded physics simulation — watch every piece fall into place!\n\nOne single string of 512 balls. It crawls into a cube along one path that never crosses itself and never lifts. The path visits each of the 512 places exactly once. When the end of the string slips in, the cube is full. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep218_one_line_fills_it.py.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#onelinefillsit #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -15,12 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "math cup",
-      "glass break",
-      "satisfying destruction",
-      "battle simulation",
-      "who wins",
-      "vs simulation",
+      "one line fills it",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -29,19 +28,18 @@
       "coded simulation",
       "asmr",
       "relaxing",
-      "satisfying animation",
-      "dropping balls"
+      "satisfying animation"
     ],
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Math Cup — Round of 16 (Pt. 1/4) (Ep 9/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nPick your side before the first drop — did your formula shatter the glass first? Comment below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "One Line Fills It: Pure coded physics simulation — watch every piece fall into place!\n\nOne single string of 512 balls. It crawls into a cube along one path that never crosses itself and never lifts. The path visits each of the 512 places exactly once. When the end of the string slips in, the cube is full. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep218_one_line_fills_it.py.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#onelinefillsit #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Math Cup — Round of 16 (Pt. 1/4) (Ep 9/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nPick your side before the first drop — did your formula shatter the glass first? Comment below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "One Line Fills It: Pure coded physics simulation — watch every piece fall into place!\n\nOne single string of 512 balls. It crawls into a cube along one path that never crosses itself and never lifts. The path visits each of the 512 places exactly once. When the end of the string slips in, the cube is full. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep218_one_line_fills_it.py.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#onelinefillsit #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Math Cup Round of 16 (Pt. 1/4): Two formulas drop real balls on the same beat — who breaks the glass first? Pick your side before the first drop — did your formula shatter… #satisfying #simulation #physics #loop",
+    "caption": "One Line Fills It: Pure coded physics simulation — watch every piece fall into place! Watch it loop once more — did you notice how clean the final fit is? #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
   }
 }

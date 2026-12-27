@@ -1,11 +1,12 @@
 {
-  "episode": "ep85_jelly_sumo",
-  "video": "E:\\Anti-short\\renders\\ep85_jelly_sumo.mp4",
+  "episode": "ep85_nest_them_all",
+  "video": "E:\\Anti-short\\renders\\ep187_nest_them_all.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "NEST\nTHEM ALL",
   "youtube": {
-    "title": "Jelly Sumo: How Much Does It Take? 🎈 #simulation #satisfying #shorts",
-    "description": "Jelly Sumo: Watch small steps stack up under real physics until the payoff hits.\n\nTwo jellies of the same size and strength on one platform. Both are real soft bodies: skin, inner pressure, friction. Each one thinks for itself: push, charge or brace.\n\nGuess the final count before the ending — how close were you? Comment below!\n\n#jellysumo #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Nest Them All: Wait Until the Very Last Piece! ✨ #satisfying #simulation #loop",
+    "description": "Nest Them All: Pure coded physics simulation — watch every piece fall into place!\n\n24 cups stand in a ring, two floors high. The upper ones stand on the lower ones, so they have to go first. Every cup flies in an arc and falls over the cup before. It slides down until the walls touch. One cup after the other, and in the end only one single stack is left. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#nestthemall #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "jelly sumo",
-      "growing ball",
-      "merge simulation",
-      "overflow simulation",
-      "satisfying physics",
+      "nest them all",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Jelly Sumo: Watch small steps stack up under real physics until the payoff hits.\n\nTwo jellies of the same size and strength on one platform. Both are real soft bodies: skin, inner pressure, friction. Each one thinks for itself: push, charge or brace.\n\nGuess the final count before the ending — how close were you? Comment below!\n\n#jellysumo #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Nest Them All: Pure coded physics simulation — watch every piece fall into place!\n\n24 cups stand in a ring, two floors high. The upper ones stand on the lower ones, so they have to go first. Every cup flies in an arc and falls over the cup before. It slides down until the walls touch. One cup after the other, and in the end only one single stack is left. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#nestthemall #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Jelly Sumo: Watch small steps stack up under real physics until the payoff hits.\n\nTwo jellies of the same size and strength on one platform. Both are real soft bodies: skin, inner pressure, friction. Each one thinks for itself: push, charge or brace.\n\nGuess the final count before the ending — how close were you? Comment below!\n\n#jellysumo #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Nest Them All: Pure coded physics simulation — watch every piece fall into place!\n\n24 cups stand in a ring, two floors high. The upper ones stand on the lower ones, so they have to go first. Every cup flies in an arc and falls over the cup before. It slides down until the walls touch. One cup after the other, and in the end only one single stack is left. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#nestthemall #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Jelly Sumo: Watch small steps stack up under real physics until the payoff hits. Guess the final count before the ending — how close were you? Comment below! #satisfying #simulation #physics #loop",
+    "caption": "Nest Them All: Pure coded physics simulation — watch every piece fall into place! Which second gave your brain the biggest dopamine hit? Tell us below. #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "JELLY SUMO"
+  }
 }

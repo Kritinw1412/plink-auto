@@ -1,11 +1,12 @@
 {
-  "episode": "ep61_high_tide",
-  "video": "E:\\Anti-short\\renders\\ep61_high_tide.mp4",
+  "episode": "ep61_let_it_fall",
+  "video": "E:\\Anti-short\\renders\\ep163_let_it_fall.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "LET\nIT FALL",
   "youtube": {
-    "title": "High Tide: Watch the Pattern Take Over! 🧠 #simulation #satisfying #loop",
-    "description": "High Tide: Zero pre-baked animation — every pixel obeys real rules from frame one.\n\nA castle of wet sand grains, its lowest row dug into the beach. Neighbours stick together with their own seeded strength. A wave comes at one constant interval.\n\nDid your eyes catch the exact moment the pattern clicked? Comment below.\n\n#hightide #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Let It Fall: Wait Until the Very Last Piece! 🎯 #satisfying #simulation #loop",
+    "description": "Let It Fall: Pure coded physics simulation — watch every piece fall into place!\n\nOne cloth, 529 balls, every ball tied to its neighbors with short links that cannot stretch. It falls, wraps itself around whatever stands below, and comes to rest. Then it is picked up at one point and falls again. Eight shapes, one after the other. Every fold comes from gravity and the links alone.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#letitfall #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "high tide",
+      "let it fall",
+      "satisfying 3d",
+      "oddly satisfying video",
       "procedural art",
-      "cellular automata",
-      "visual math",
-      "generative art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "High Tide: Zero pre-baked animation — every pixel obeys real rules from frame one.\n\nA castle of wet sand grains, its lowest row dug into the beach. Neighbours stick together with their own seeded strength. A wave comes at one constant interval.\n\nDid your eyes catch the exact moment the pattern clicked? Comment below.\n\n#hightide #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Let It Fall: Pure coded physics simulation — watch every piece fall into place!\n\nOne cloth, 529 balls, every ball tied to its neighbors with short links that cannot stretch. It falls, wraps itself around whatever stands below, and comes to rest. Then it is picked up at one point and falls again. Eight shapes, one after the other. Every fold comes from gravity and the links alone.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#letitfall #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "High Tide: Zero pre-baked animation — every pixel obeys real rules from frame one.\n\nA castle of wet sand grains, its lowest row dug into the beach. Neighbours stick together with their own seeded strength. A wave comes at one constant interval.\n\nDid your eyes catch the exact moment the pattern clicked? Comment below.\n\n#hightide #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Let It Fall: Pure coded physics simulation — watch every piece fall into place!\n\nOne cloth, 529 balls, every ball tied to its neighbors with short links that cannot stretch. It falls, wraps itself around whatever stands below, and comes to rest. Then it is picked up at one point and falls again. Eight shapes, one after the other. Every fold comes from gravity and the links alone.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#letitfall #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "High Tide: Zero pre-baked animation — every pixel obeys real rules from frame one. Did your eyes catch the exact moment the pattern clicked? Comment below. #satisfying #simulation #physics #loop",
+    "caption": "Let It Fall: Pure coded physics simulation — watch every piece fall into place! Which second gave your brain the biggest dopamine hit? Tell us below. #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "HIGH TIDE"
+  }
 }

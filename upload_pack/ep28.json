@@ -1,11 +1,12 @@
 {
-  "episode": "ep28_avalanche",
-  "video": "E:\\Anti-short\\renders\\ep28_avalanche.mp4",
+  "episode": "ep28_math_cup",
+  "video": "E:\\Anti-short\\renders\\ep120_math_cup.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "MATH CUP\nQF M1",
   "youtube": {
-    "title": "Avalanche: Watch the Chain Reaction Explode! ⚡ #simulation #physics #shorts",
-    "description": "Avalanche: Honest physics with zero cheats — watch the exact moment it gives way.\n\nSand is poured on ONE cell in the middle of a round plate. The pour speeds up at a fixed rate. A cell that holds 4 grains or more topples: one grain to each of its 4 neighbours.\n\nGuess the exact moment it finally snaps — how close were you? Comment below.\n\n#avalanche #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Math Cup Quarterfinal #1: Huge Ball Rain vs Glass! 💥 #simulation #satisfying #shorts",
+    "description": "Math Cup — Quarterfinal (Pt. 1/2) (Ep 13/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nPick your side before the first drop — did your formula shatter the glass first? Comment below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,12 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "avalanche",
+      "math cup",
+      "glass break",
       "satisfying destruction",
-      "chain reaction",
-      "laser simulation",
-      "breaking physics",
+      "battle simulation",
+      "who wins",
+      "vs simulation",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -27,19 +29,19 @@
       "coded simulation",
       "asmr",
       "relaxing",
-      "satisfying animation"
+      "satisfying animation",
+      "dropping balls"
     ],
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Avalanche: Honest physics with zero cheats — watch the exact moment it gives way.\n\nSand is poured on ONE cell in the middle of a round plate. The pour speeds up at a fixed rate. A cell that holds 4 grains or more topples: one grain to each of its 4 neighbours.\n\nGuess the exact moment it finally snaps — how close were you? Comment below.\n\n#avalanche #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Math Cup — Quarterfinal (Pt. 1/2) (Ep 13/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nPick your side before the first drop — did your formula shatter the glass first? Comment below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Avalanche: Honest physics with zero cheats — watch the exact moment it gives way.\n\nSand is poured on ONE cell in the middle of a round plate. The pour speeds up at a fixed rate. A cell that holds 4 grains or more topples: one grain to each of its 4 neighbours.\n\nGuess the exact moment it finally snaps — how close were you? Comment below.\n\n#avalanche #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Math Cup — Quarterfinal (Pt. 1/2) (Ep 13/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nPick your side before the first drop — did your formula shatter the glass first? Comment below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Avalanche: Honest physics with zero cheats — watch the exact moment it gives way. Guess the exact moment it finally snaps — how close were you? Comment below. #satisfying #simulation #physics #loop",
+    "caption": "Math Cup Quarterfinal (Pt. 1/2): Two formulas drop real balls on the same beat — who breaks the glass first? Pick your side before the first drop — did your formula shatter… #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "AVALANCHE"
+  }
 }

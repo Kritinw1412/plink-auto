@@ -1,11 +1,12 @@
 {
-  "episode": "ep78_last_balloon",
-  "video": "E:\\Anti-short\\renders\\ep78_last_balloon.mp4",
+  "episode": "ep78_step_by_step",
+  "video": "E:\\Anti-short\\renders\\ep180_step_by_step.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "STEP\nBY STEP",
   "youtube": {
-    "title": "Last Balloon: Wait for That Impossible Moment! 🎯 #simulation #satisfying #shorts",
-    "description": "Last Balloon: One simple physics rule creates a surprisingly hypnotic payoff.\n\n44 balloons, solid soft bodies with real buoyancy. They push each other, bump the ceiling and swing in a seeded wind. One dart thrower swings left and right at a steady beat and throws on a clock.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#lastballoon #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Step By Step: Wait for That Final Click! ⚡ #physics #satisfying #shorts",
+    "description": "Step By Step: Real equations and smooth momentum from frame one.\n\nA spring of 14 rings walks down a stair. The top ring falls over the edge and pulls the next ones along, one after the other. What was on top is at the bottom afterwards, so the spring turns over with every step and lands without a jump. Every stair it stands on lights up. 26 stairs, and it never leaves one out.\n\nWhich moment felt the most satisfying? Drop the timestamp below!\n\n#stepbystep #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,14 +15,13 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "last balloon",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "step by step",
+      "marble race",
+      "physics motion",
+      "satisfying loop",
+      "kinetic art",
       "physics simulation",
       "satisfying simulation",
-      "satisfying loop",
       "satisfying video",
       "youtube shorts",
       "coded simulation",
@@ -32,14 +32,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Last Balloon: One simple physics rule creates a surprisingly hypnotic payoff.\n\n44 balloons, solid soft bodies with real buoyancy. They push each other, bump the ceiling and swing in a seeded wind. One dart thrower swings left and right at a steady beat and throws on a clock.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#lastballoon #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Step By Step: Real equations and smooth momentum from frame one.\n\nA spring of 14 rings walks down a stair. The top ring falls over the edge and pulls the next ones along, one after the other. What was on top is at the bottom afterwards, so the spring turns over with every step and lands without a jump. Every stair it stands on lights up. 26 stairs, and it never leaves one out.\n\nWhich moment felt the most satisfying? Drop the timestamp below!\n\n#stepbystep #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Last Balloon: One simple physics rule creates a surprisingly hypnotic payoff.\n\n44 balloons, solid soft bodies with real buoyancy. They push each other, bump the ceiling and swing in a seeded wind. One dart thrower swings left and right at a steady beat and throws on a clock.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#lastballoon #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Step By Step: Real equations and smooth momentum from frame one.\n\nA spring of 14 rings walks down a stair. The top ring falls over the edge and pulls the next ones along, one after the other. What was on top is at the bottom afterwards, so the spring turns over with every step and lands without a jump. Every stair it stands on lights up. 26 stairs, and it never leaves one out.\n\nWhich moment felt the most satisfying? Drop the timestamp below!\n\n#stepbystep #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Last Balloon: One simple physics rule creates a surprisingly hypnotic payoff. Pause your guess at 0:30 — did you predict the final pattern? Comment below! #satisfying #simulation #physics #loop",
+    "caption": "Step By Step: Real equations and smooth momentum from frame one. Which moment felt the most satisfying? Drop the timestamp below! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "LAST BALLOON"
+  }
 }

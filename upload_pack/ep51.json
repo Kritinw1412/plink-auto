@@ -1,11 +1,12 @@
 {
-  "episode": "ep51_bungee",
-  "video": "E:\\Anti-short\\renders\\ep51_bungee.mp4",
+  "episode": "ep51_unfold_it",
+  "video": "E:\\Anti-short\\renders\\ep153_unfold_it.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "UNFOLD IT",
   "youtube": {
-    "title": "Bungee: Oddly Satisfying Chaos in Motion! 🧠 #physics #simulation #shorts",
-    "description": "Bungee: Real equations, zero fakes — watch order emerge from motion.\n\nOne jumper, one rubber cord. The cord pulls only when it is longer than its own length, like a real spring. After every jump the cord loses a seeded part of its strength (4 to 15 percent).\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#bungee #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Unfold It: Can You Watch Without Blinking? 🎯 #oddlysatisfying #physics #shorts",
+    "description": "Unfold It: Pure coded physics simulation — watch every piece fall into place!\n\nA thick packet of 30 folded sheets, nine balls on each sheet, lies in the first corner. It can only turn over its own edge. Every turn leaves exactly one sheet behind, so the packet gets thinner and lighter and turns faster. The packet tips over like a real slab: slowly up to the balance point, then it falls by itself.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#unfoldit #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "bungee",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "unfold it",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Bungee: Real equations, zero fakes — watch order emerge from motion.\n\nOne jumper, one rubber cord. The cord pulls only when it is longer than its own length, like a real spring. After every jump the cord loses a seeded part of its strength (4 to 15 percent).\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#bungee #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Unfold It: Pure coded physics simulation — watch every piece fall into place!\n\nA thick packet of 30 folded sheets, nine balls on each sheet, lies in the first corner. It can only turn over its own edge. Every turn leaves exactly one sheet behind, so the packet gets thinner and lighter and turns faster. The packet tips over like a real slab: slowly up to the balance point, then it falls by itself.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#unfoldit #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Bungee: Real equations, zero fakes — watch order emerge from motion.\n\nOne jumper, one rubber cord. The cord pulls only when it is longer than its own length, like a real spring. After every jump the cord loses a seeded part of its strength (4 to 15 percent).\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#bungee #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Unfold It: Pure coded physics simulation — watch every piece fall into place!\n\nA thick packet of 30 folded sheets, nine balls on each sheet, lies in the first corner. It can only turn over its own edge. Every turn leaves exactly one sheet behind, so the packet gets thinner and lighter and turns faster. The packet tips over like a real slab: slowly up to the balance point, then it falls by itself.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#unfoldit #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Bungee: Real equations, zero fakes — watch order emerge from motion. Pause your guess at 0:30 — did you predict the final pattern? Comment below! #satisfying #simulation #physics #loop",
+    "caption": "Unfold It: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "BUNGEE"
+  }
 }

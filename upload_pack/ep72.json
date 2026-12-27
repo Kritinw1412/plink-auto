@@ -1,11 +1,12 @@
 {
-  "episode": "ep72_the_jump",
-  "video": "E:\\Anti-short\\renders\\ep72_the_jump.mp4",
+  "episode": "ep72_let_it_settle",
+  "video": "E:\\Anti-short\\renders\\ep174_let_it_settle.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "LET\nIT SETTLE",
   "youtube": {
-    "title": "The Jump: That Last-Second Comeback Was WILD! 🎯 #simulation #satisfying #shorts",
-    "description": "The Jump: No shortcuts, no rigging — watch how the lead changes in real time.\n\nOne rider, two equal ramps. After every jump one more truck is parked in between, and the rider comes back the other way. In the air there is only gravity.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#thejump #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Let It Settle: Strangely Satisfying Coded Physics! 😱 #oddlysatisfying #simulation #shorts",
+    "description": "Let It Settle: Pure coded physics simulation — watch every piece fall into place!\n\nSixteen thick rings fall over one another, the widest first. Each one lands tilted and rolls around on its edge. A ring that loses height rolls faster and faster: the smaller the tilt, the quicker it goes round. Then it is flat, all at once. Every ring is a little smaller than the one below, and the last one closes the top.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#letitsettle #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "the jump",
-      "marble race",
-      "physics race",
-      "race simulation",
-      "satisfying race",
+      "let it settle",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "The Jump: No shortcuts, no rigging — watch how the lead changes in real time.\n\nOne rider, two equal ramps. After every jump one more truck is parked in between, and the rider comes back the other way. In the air there is only gravity.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#thejump #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Let It Settle: Pure coded physics simulation — watch every piece fall into place!\n\nSixteen thick rings fall over one another, the widest first. Each one lands tilted and rolls around on its edge. A ring that loses height rolls faster and faster: the smaller the tilt, the quicker it goes round. Then it is flat, all at once. Every ring is a little smaller than the one below, and the last one closes the top.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#letitsettle #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "The Jump: No shortcuts, no rigging — watch how the lead changes in real time.\n\nOne rider, two equal ramps. After every jump one more truck is parked in between, and the rider comes back the other way. In the air there is only gravity.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#thejump #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Let It Settle: Pure coded physics simulation — watch every piece fall into place!\n\nSixteen thick rings fall over one another, the widest first. Each one lands tilted and rolls around on its edge. A ring that loses height rolls faster and faster: the smaller the tilt, the quicker it goes round. Then it is flat, all at once. Every ring is a little smaller than the one below, and the last one closes the top.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#letitsettle #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "The Jump: No shortcuts, no rigging — watch how the lead changes in real time. Which second was the biggest upset? Drop the timestamp below. #satisfying #simulation #physics #loop",
+    "caption": "Let It Settle: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "THE JUMP"
+  }
 }

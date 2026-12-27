@@ -1,11 +1,11 @@
 {
-  "episode": "ep12_lane_race",
-  "video": "E:\\Anti-short\\renders\\ep12_lane_race.mp4",
+  "episode": "ep12_gravity_maze",
+  "video": "E:\\Anti-short\\renders\\ep15_gravity_maze.mp4",
   "mode": "draft",
   "schedule_at": null,
   "youtube": {
-    "title": "Lane Race: That Last-Second Comeback Was WILD! 🎯 #simulation #satisfying #shorts",
-    "description": "Lane Race: No shortcuts, no rigging — watch how the lead changes in real time.\n\nOne orb at a time is released at rest from a dropper whose next position is a seeded uniform random number.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#lanerace #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Can It Beat Gravity Maze on Pure Physics? 🔥 #simulation #satisfying #loop",
+    "description": "Gravity Maze: Pure seeded physics from start to finish — who finishes first?\n\nThe seed carves a random 7 x 7 maze (every cell reachable, some extra openings). The same seed fixes when the maze reverses and how fast it turns; it never looks at the orbs.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#gravitymaze #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,7 +14,7 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "lane race",
+      "gravity maze",
       "marble race",
       "physics race",
       "race simulation",
@@ -32,14 +32,14 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Lane Race: No shortcuts, no rigging — watch how the lead changes in real time.\n\nOne orb at a time is released at rest from a dropper whose next position is a seeded uniform random number.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#lanerace #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Gravity Maze: Pure seeded physics from start to finish — who finishes first?\n\nThe seed carves a random 7 x 7 maze (every cell reachable, some extra openings). The same seed fixes when the maze reverses and how fast it turns; it never looks at the orbs.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#gravitymaze #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Lane Race: No shortcuts, no rigging — watch how the lead changes in real time.\n\nOne orb at a time is released at rest from a dropper whose next position is a seeded uniform random number.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#lanerace #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Gravity Maze: Pure seeded physics from start to finish — who finishes first?\n\nThe seed carves a random 7 x 7 maze (every cell reachable, some extra openings). The same seed fixes when the maze reverses and how fast it turns; it never looks at the orbs.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#gravitymaze #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Lane Race: No shortcuts, no rigging — watch how the lead changes in real time. Which second was the biggest upset? Drop the timestamp below. #satisfying #simulation #physics #loop",
+    "caption": "Gravity Maze: Pure seeded physics from start to finish — who finishes first? Which second was the biggest upset? Drop the timestamp below. #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
   },
-  "thumbnail_headline": "LANE RACE"
+  "thumbnail_headline": "GRAVITY MAZE"
 }

@@ -1,11 +1,12 @@
 {
-  "episode": "ep71_overflow",
-  "video": "E:\\Anti-short\\renders\\ep71_overflow.mp4",
+  "episode": "ep71_six_at_a_time",
+  "video": "E:\\Anti-short\\renders\\ep173_six_at_a_time.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "SIX AT\nA TIME",
   "youtube": {
-    "title": "Will Overflow Actually Pull It Off? 🔥 #simulation #satisfying #shorts",
-    "description": "Overflow: Watch small steps stack up under real physics until the payoff hits.\n\nFifteen equal glasses. One stream runs into the top glass. It never stops and grows by the same share every second. A full glass runs over: some to the left, some to the right.\n\nDid you expect it to tip over sooner or later? Tell us in the comments.\n\n#overflow #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Six At A Time: Can You Watch Without Blinking? 🎯 #oddlysatisfying #physics #shorts",
+    "description": "Six At A Time: Pure coded physics simulation — watch every piece fall into place!\n\nA free place on the grid may be taken only when it touches the right number of balls. The number for every round is fixed before the start. The rule cannot tell left from right, so whatever happens on one side happens on all six sides. Nobody draws the pattern. It grows from one ball in the middle.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#sixatatime #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "overflow",
-      "growing ball",
-      "merge simulation",
-      "overflow simulation",
-      "satisfying physics",
+      "six at a time",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Overflow: Watch small steps stack up under real physics until the payoff hits.\n\nFifteen equal glasses. One stream runs into the top glass. It never stops and grows by the same share every second. A full glass runs over: some to the left, some to the right.\n\nDid you expect it to tip over sooner or later? Tell us in the comments.\n\n#overflow #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Six At A Time: Pure coded physics simulation — watch every piece fall into place!\n\nA free place on the grid may be taken only when it touches the right number of balls. The number for every round is fixed before the start. The rule cannot tell left from right, so whatever happens on one side happens on all six sides. Nobody draws the pattern. It grows from one ball in the middle.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#sixatatime #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Overflow: Watch small steps stack up under real physics until the payoff hits.\n\nFifteen equal glasses. One stream runs into the top glass. It never stops and grows by the same share every second. A full glass runs over: some to the left, some to the right.\n\nDid you expect it to tip over sooner or later? Tell us in the comments.\n\n#overflow #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Six At A Time: Pure coded physics simulation — watch every piece fall into place!\n\nA free place on the grid may be taken only when it touches the right number of balls. The number for every round is fixed before the start. The rule cannot tell left from right, so whatever happens on one side happens on all six sides. Nobody draws the pattern. It grows from one ball in the middle.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#sixatatime #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Overflow: Watch small steps stack up under real physics until the payoff hits. Did you expect it to tip over sooner or later? Tell us in the comments. #satisfying #simulation #physics #loop",
+    "caption": "Six At A Time: Pure coded physics simulation — watch every piece fall into place! Watch it loop once more — did you notice how clean the final fit is? #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "OVERFLOW"
+  }
 }

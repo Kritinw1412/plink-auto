@@ -1,11 +1,12 @@
 {
-  "episode": "ep69_out_of_the_pit",
-  "video": "E:\\Anti-short\\renders\\ep69_out_of_the_pit.mp4",
+  "episode": "ep69_pop_every_dome",
+  "video": "E:\\Anti-short\\renders\\ep171_pop_every_dome.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "POP\nEVERY DOME",
   "youtube": {
-    "title": "Out Of The Pit: Pick Your Winner Before It Starts! 🏆 #simulation #satisfying #shorts",
-    "description": "Out Of The Pit: Pure seeded physics from start to finish — who finishes first?\n\nOne climber at the bottom of a pit, and rocks that fall in at a slowly rising pace. Place and size are seeded. All rocks are solid, have weight and roll. They stay where they come to rest.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#outofthepit #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Pop Every Dome: Wait Until the Very Last Piece! 🔥 #satisfying #simulation #loop",
+    "description": "Pop Every Dome: Pure coded physics simulation — watch every piece fall into place!\n\n37 soft domes of 19 balls each. A dome has only two resting shapes: up or down. In between it snaps. One heavy ball jumps from dome to dome. Every flight is a real throw, long jumps go higher. It never lands on the same dome twice, and it keeps the middle for the end. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#popeverydome #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "out of the pit",
-      "marble race",
-      "physics race",
-      "race simulation",
-      "satisfying race",
+      "pop every dome",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Out Of The Pit: Pure seeded physics from start to finish — who finishes first?\n\nOne climber at the bottom of a pit, and rocks that fall in at a slowly rising pace. Place and size are seeded. All rocks are solid, have weight and roll. They stay where they come to rest.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#outofthepit #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Pop Every Dome: Pure coded physics simulation — watch every piece fall into place!\n\n37 soft domes of 19 balls each. A dome has only two resting shapes: up or down. In between it snaps. One heavy ball jumps from dome to dome. Every flight is a real throw, long jumps go higher. It never lands on the same dome twice, and it keeps the middle for the end. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#popeverydome #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Out Of The Pit: Pure seeded physics from start to finish — who finishes first?\n\nOne climber at the bottom of a pit, and rocks that fall in at a slowly rising pace. Place and size are seeded. All rocks are solid, have weight and roll. They stay where they come to rest.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#outofthepit #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Pop Every Dome: Pure coded physics simulation — watch every piece fall into place!\n\n37 soft domes of 19 balls each. A dome has only two resting shapes: up or down. In between it snaps. One heavy ball jumps from dome to dome. Every flight is a real throw, long jumps go higher. It never lands on the same dome twice, and it keeps the middle for the end. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#popeverydome #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Out Of The Pit: Pure seeded physics from start to finish — who finishes first? Which second was the biggest upset? Drop the timestamp below. #satisfying #simulation #physics #loop",
+    "caption": "Pop Every Dome: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "OUT OF\nTHE PIT"
+  }
 }

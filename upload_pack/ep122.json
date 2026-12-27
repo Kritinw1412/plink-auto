@@ -1,12 +1,12 @@
 {
-  "episode": "ep122_math_cup",
-  "video": "E:\\Anti-short\\renders\\ep122_math_cup.mp4",
+  "episode": "ep122_it_fits_exactly",
+  "video": "E:\\Anti-short\\renders\\ep224_it_fits_exactly.mp4",
   "mode": "draft",
   "schedule_at": null,
-  "thumbnail_headline": "MATH CUP\nSEMIFINAL",
+  "thumbnail_headline": "IT\nFITS EXACTLY",
   "youtube": {
-    "title": "Math Cup Semifinal: Who Reaches the Grand Final? 🏆 #simulation #satisfying #shorts",
-    "description": "Math Cup — Semifinal (Matches 1 & 2) (Ep 15/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nDid you call the winner before the halfway mark? Tell us below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "It Fits Exactly: So Clean It Feels Illegal! 😱 #satisfying #physics #shorts",
+    "description": "It Fits Exactly: Pure coded physics simulation — watch every piece fall into place!\n\nOne eight-sided block of 1,320 balls. Nine times it is taken apart along another cut, and nine times it is pushed together again. Every ball always goes back to its own place. No part is ever swapped or left out. The last cut makes 280 little blocks. They fit as well as the first two. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#itfitsexactly #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -15,12 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "math cup",
-      "glass break",
-      "satisfying destruction",
-      "battle simulation",
-      "who wins",
-      "vs simulation",
+      "it fits exactly",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -29,19 +28,18 @@
       "coded simulation",
       "asmr",
       "relaxing",
-      "satisfying animation",
-      "math tournament"
+      "satisfying animation"
     ],
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Math Cup — Semifinal (Matches 1 & 2) (Ep 15/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nDid you call the winner before the halfway mark? Tell us below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "It Fits Exactly: Pure coded physics simulation — watch every piece fall into place!\n\nOne eight-sided block of 1,320 balls. Nine times it is taken apart along another cut, and nine times it is pushed together again. Every ball always goes back to its own place. No part is ever swapped or left out. The last cut makes 280 little blocks. They fit as well as the first two. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#itfitsexactly #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Math Cup — Semifinal (Matches 1 & 2) (Ep 15/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nDid you call the winner before the halfway mark? Tell us below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "It Fits Exactly: Pure coded physics simulation — watch every piece fall into place!\n\nOne eight-sided block of 1,320 balls. Nine times it is taken apart along another cut, and nine times it is pushed together again. Every ball always goes back to its own place. No part is ever swapped or left out. The last cut makes 280 little blocks. They fit as well as the first two. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#itfitsexactly #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Math Cup Semifinal (Matches 1 & 2): Two formulas drop real balls on the same beat — who breaks the glass first? Did you call the winner before the halfway mark? Tell us below! #satisfying #simulation #physics #loop",
+    "caption": "It Fits Exactly: Pure coded physics simulation — watch every piece fall into place! Watch it loop once more — did you notice how clean the final fit is? #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
   }
 }

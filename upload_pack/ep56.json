@@ -1,11 +1,12 @@
 {
-  "episode": "ep56_pull",
-  "video": "E:\\Anti-short\\renders\\ep56_pull.mp4",
+  "episode": "ep56_slide_it_shut",
+  "video": "E:\\Anti-short\\renders\\ep158_slide_it_shut.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "SLIDE\nIT SHUT",
   "youtube": {
-    "title": "Pull: This Coded Pattern Is Hypnotic! 🔥 #simulation #physics #loop",
-    "description": "Pull: Watch a handful of simple rules evolve into something mesmerizing.\n\nFour against four on one rope, with a pit between them. Both teams start equally strong. Everyone pulls with their own seeded ups and downs.\n\nWait for the loop — what does the final pattern remind you of?\n\n#pull #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Slide It Shut: Strangely Satisfying Coded Physics! 🎯 #oddlysatisfying #simulation #shorts",
+    "description": "Slide It Shut: Pure coded physics simulation — watch every piece fall into place!\n\nOne big cube of 729 balls, cut into 27 blocks. Every block comes in straight along its own axis and turns a quarter on the way. A block only fits when the turn and the slide end in the same moment. Then it clicks and the whole cube feels it. The last block closes the hole in the top. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#slideitshut #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "pull",
+      "slide it shut",
+      "satisfying 3d",
+      "oddly satisfying video",
       "procedural art",
-      "cellular automata",
-      "visual math",
-      "generative art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Pull: Watch a handful of simple rules evolve into something mesmerizing.\n\nFour against four on one rope, with a pit between them. Both teams start equally strong. Everyone pulls with their own seeded ups and downs.\n\nWait for the loop — what does the final pattern remind you of?\n\n#pull #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Slide It Shut: Pure coded physics simulation — watch every piece fall into place!\n\nOne big cube of 729 balls, cut into 27 blocks. Every block comes in straight along its own axis and turns a quarter on the way. A block only fits when the turn and the slide end in the same moment. Then it clicks and the whole cube feels it. The last block closes the hole in the top. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#slideitshut #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Pull: Watch a handful of simple rules evolve into something mesmerizing.\n\nFour against four on one rope, with a pit between them. Both teams start equally strong. Everyone pulls with their own seeded ups and downs.\n\nWait for the loop — what does the final pattern remind you of?\n\n#pull #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Slide It Shut: Pure coded physics simulation — watch every piece fall into place!\n\nOne big cube of 729 balls, cut into 27 blocks. Every block comes in straight along its own axis and turns a quarter on the way. A block only fits when the turn and the slide end in the same moment. Then it clicks and the whole cube feels it. The last block closes the hole in the top. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#slideitshut #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Pull: Watch a handful of simple rules evolve into something mesmerizing. Wait for the loop — what does the final pattern remind you of? #satisfying #simulation #physics #loop",
+    "caption": "Slide It Shut: Pure coded physics simulation — watch every piece fall into place! Watch it loop once more — did you notice how clean the final fit is? #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "PULL"
+  }
 }

@@ -1,11 +1,12 @@
 {
-  "episode": "ep44_one_ball",
-  "video": "E:\\Anti-short\\renders\\ep44_one_ball.mp4",
+  "episode": "ep44_one_becomes_32",
+  "video": "E:\\Anti-short\\renders\\ep146_one_becomes_32.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "ONE\nBECOMES 32",
   "youtube": {
-    "title": "Can One Ball Really Hit Perfection? ⚡ #simulation #satisfying #loop",
-    "description": "One Ball: One simple physics rule creates a surprisingly hypnotic payoff.\n\nA real pinball table: gravity, one ball, bumpers that kick, slingshots, two flippers with their own swing speed. A bot plays the flippers.\n\nWhich moment felt the most oddly satisfying? Drop it below.\n\n#oneball #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "One Becomes 32: Strangely Satisfying Coded Physics! 🔥 #oddlysatisfying #simulation #shorts",
+    "description": "One Becomes 32: Pure coded physics simulation — watch every piece fall into place!\n\nOne ball falls on a peg and opens into two, both fall on the next pegs and open again: 1, 2, 4, 8, 16, 32. Every hop is a real throw: same gravity, same bounce, only the sideways speed is halved from level to level. After five pegs the 32 small balls land side by side as one row. Twenty rows fill the box to the line.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#onebecomes32 #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "one ball",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "one becomes 32",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "One Ball: One simple physics rule creates a surprisingly hypnotic payoff.\n\nA real pinball table: gravity, one ball, bumpers that kick, slingshots, two flippers with their own swing speed. A bot plays the flippers.\n\nWhich moment felt the most oddly satisfying? Drop it below.\n\n#oneball #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "One Becomes 32: Pure coded physics simulation — watch every piece fall into place!\n\nOne ball falls on a peg and opens into two, both fall on the next pegs and open again: 1, 2, 4, 8, 16, 32. Every hop is a real throw: same gravity, same bounce, only the sideways speed is halved from level to level. After five pegs the 32 small balls land side by side as one row. Twenty rows fill the box to the line.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#onebecomes32 #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "One Ball: One simple physics rule creates a surprisingly hypnotic payoff.\n\nA real pinball table: gravity, one ball, bumpers that kick, slingshots, two flippers with their own swing speed. A bot plays the flippers.\n\nWhich moment felt the most oddly satisfying? Drop it below.\n\n#oneball #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "One Becomes 32: Pure coded physics simulation — watch every piece fall into place!\n\nOne ball falls on a peg and opens into two, both fall on the next pegs and open again: 1, 2, 4, 8, 16, 32. Every hop is a real throw: same gravity, same bounce, only the sideways speed is halved from level to level. After five pegs the 32 small balls land side by side as one row. Twenty rows fill the box to the line.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#onebecomes32 #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "One Ball: One simple physics rule creates a surprisingly hypnotic payoff. Which moment felt the most oddly satisfying? Drop it below. #satisfying #simulation #physics #loop",
+    "caption": "One Becomes 32: Pure coded physics simulation — watch every piece fall into place! Watch it loop once more — did you notice how clean the final fit is? #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "ONE BALL"
+  }
 }

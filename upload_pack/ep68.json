@@ -1,11 +1,12 @@
 {
-  "episode": "ep68_keep_spinning",
-  "video": "E:\\Anti-short\\renders\\ep68_keep_spinning.mp4",
+  "episode": "ep68_in_and_out",
+  "video": "E:\\Anti-short\\renders\\ep170_in_and_out.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "IN\nAND OUT",
   "youtube": {
-    "title": "Can Keep Spinning Really Hit Perfection? ⚡ #simulation #satisfying #loop",
-    "description": "Keep Spinning: One simple physics rule creates a surprisingly hypnotic payoff.\n\nEvery plate loses its spin at its own seeded speed. The slower it turns, the more it wobbles. Too slow, and it falls. One helper with one speed.\n\nWhich moment felt the most oddly satisfying? Drop it below.\n\n#keepspinning #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "In And Out: Strangely Satisfying Coded Physics! 🧠 #oddlysatisfying #simulation #shorts",
+    "description": "In And Out: Pure coded physics simulation — watch every piece fall into place!\n\n21 standing ropes, and one long rope that goes round them: outside one, inside the next, outside, inside. 21 is an odd number. So every new turn passes on the other side of every standing rope, and nothing can slip. There is no glue. The standing ropes lean out until the long rope pulls them in.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#inandout #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "keep spinning",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "in and out",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Keep Spinning: One simple physics rule creates a surprisingly hypnotic payoff.\n\nEvery plate loses its spin at its own seeded speed. The slower it turns, the more it wobbles. Too slow, and it falls. One helper with one speed.\n\nWhich moment felt the most oddly satisfying? Drop it below.\n\n#keepspinning #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "In And Out: Pure coded physics simulation — watch every piece fall into place!\n\n21 standing ropes, and one long rope that goes round them: outside one, inside the next, outside, inside. 21 is an odd number. So every new turn passes on the other side of every standing rope, and nothing can slip. There is no glue. The standing ropes lean out until the long rope pulls them in.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#inandout #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Keep Spinning: One simple physics rule creates a surprisingly hypnotic payoff.\n\nEvery plate loses its spin at its own seeded speed. The slower it turns, the more it wobbles. Too slow, and it falls. One helper with one speed.\n\nWhich moment felt the most oddly satisfying? Drop it below.\n\n#keepspinning #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "In And Out: Pure coded physics simulation — watch every piece fall into place!\n\n21 standing ropes, and one long rope that goes round them: outside one, inside the next, outside, inside. 21 is an odd number. So every new turn passes on the other side of every standing rope, and nothing can slip. There is no glue. The standing ropes lean out until the long rope pulls them in.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#inandout #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Keep Spinning: One simple physics rule creates a surprisingly hypnotic payoff. Which moment felt the most oddly satisfying? Drop it below. #satisfying #simulation #physics #loop",
+    "caption": "In And Out: Pure coded physics simulation — watch every piece fall into place! Watch it loop once more — did you notice how clean the final fit is? #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "KEEP SPINNING"
+  }
 }

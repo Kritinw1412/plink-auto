@@ -1,11 +1,12 @@
 {
-  "episode": "ep60_the_gold_one",
-  "video": "E:\\Anti-short\\renders\\ep60_the_gold_one.mp4",
+  "episode": "ep60_two_become_one",
+  "video": "E:\\Anti-short\\renders\\ep162_two_become_one.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "TWO\nBECOME ONE",
   "youtube": {
-    "title": "Can The Gold One Really Hit Perfection? ⚡ #simulation #satisfying #loop",
-    "description": "The Gold One: One simple physics rule creates a surprisingly hypnotic payoff.\n\nA claw, a pit full of balls and one gold ball at the bottom. All balls are solid, have the same weight and push each other.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#thegoldone #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Two Become One: Strangely Satisfying Coded Physics! ✨ #oddlysatisfying #simulation #shorts",
+    "description": "Two Become One: Pure coded physics simulation — watch every piece fall into place!\n\nDrops of light pull on each other. When two touch, they melt into one: same total volume, same total push. 512 drops become 256, then 128, and so on. Nine rounds, and nobody is left out. A melted drop swings long and flat before it is round again. Big drops swing slower than small ones. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#twobecomeone #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "the gold one",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "two become one",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "The Gold One: One simple physics rule creates a surprisingly hypnotic payoff.\n\nA claw, a pit full of balls and one gold ball at the bottom. All balls are solid, have the same weight and push each other.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#thegoldone #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Two Become One: Pure coded physics simulation — watch every piece fall into place!\n\nDrops of light pull on each other. When two touch, they melt into one: same total volume, same total push. 512 drops become 256, then 128, and so on. Nine rounds, and nobody is left out. A melted drop swings long and flat before it is round again. Big drops swing slower than small ones. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#twobecomeone #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "The Gold One: One simple physics rule creates a surprisingly hypnotic payoff.\n\nA claw, a pit full of balls and one gold ball at the bottom. All balls are solid, have the same weight and push each other.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#thegoldone #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Two Become One: Pure coded physics simulation — watch every piece fall into place!\n\nDrops of light pull on each other. When two touch, they melt into one: same total volume, same total push. 512 drops become 256, then 128, and so on. Nine rounds, and nobody is left out. A melted drop swings long and flat before it is round again. Big drops swing slower than small ones. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#twobecomeone #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "The Gold One: One simple physics rule creates a surprisingly hypnotic payoff. Pause your guess at 0:30 — did you predict the final pattern? Comment below! #satisfying #simulation #physics #loop",
+    "caption": "Two Become One: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "THE\nGOLD ONE"
+  }
 }

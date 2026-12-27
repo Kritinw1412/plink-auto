@@ -1,11 +1,12 @@
 {
-  "episode": "ep90_one_more_box",
-  "video": "E:\\Anti-short\\renders\\ep90_one_more_box.mp4",
+  "episode": "ep90_soft_landing",
+  "video": "E:\\Anti-short\\renders\\ep192_soft_landing.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "SOFT LANDING",
   "youtube": {
-    "title": "One More Box: Wait for That Impossible Moment! 🎯 #simulation #satisfying #shorts",
-    "description": "One More Box: One simple physics rule creates a surprisingly hypnotic payoff.\n\nOne kid on a unicycle keeps a stack of boxes upright. The stack is a real upside-down pendulum: it wants to fall.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#onemorebox #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Soft Landing: So Clean It Feels Illegal! ✨ #satisfying #physics #shorts",
+    "description": "Soft Landing: Pure coded physics simulation — watch every piece fall into place!\n\n27 soft cubes of 27 balls each. A cube can be bent and pressed, but it always wants its own shape back. They fall, bounce, wobble and push each other. A cube that has landed is drawn lightly to its place. When all have come to rest, there is only one big cube left. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#softlanding #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "one more box",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "soft landing",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "One More Box: One simple physics rule creates a surprisingly hypnotic payoff.\n\nOne kid on a unicycle keeps a stack of boxes upright. The stack is a real upside-down pendulum: it wants to fall.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#onemorebox #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Soft Landing: Pure coded physics simulation — watch every piece fall into place!\n\n27 soft cubes of 27 balls each. A cube can be bent and pressed, but it always wants its own shape back. They fall, bounce, wobble and push each other. A cube that has landed is drawn lightly to its place. When all have come to rest, there is only one big cube left. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#softlanding #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "One More Box: One simple physics rule creates a surprisingly hypnotic payoff.\n\nOne kid on a unicycle keeps a stack of boxes upright. The stack is a real upside-down pendulum: it wants to fall.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#onemorebox #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Soft Landing: Pure coded physics simulation — watch every piece fall into place!\n\n27 soft cubes of 27 balls each. A cube can be bent and pressed, but it always wants its own shape back. They fall, bounce, wobble and push each other. A cube that has landed is drawn lightly to its place. When all have come to rest, there is only one big cube left. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#softlanding #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "One More Box: One simple physics rule creates a surprisingly hypnotic payoff. Pause your guess at 0:30 — did you predict the final pattern? Comment below! #satisfying #simulation #physics #loop",
+    "caption": "Soft Landing: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "ONE\nMORE BOX"
+  }
 }

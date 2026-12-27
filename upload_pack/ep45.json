@@ -1,11 +1,12 @@
 {
-  "episode": "ep45_dont_drop",
-  "video": "E:\\Anti-short\\renders\\ep45_dont_drop.mp4",
+  "episode": "ep45_wind_it_up",
+  "video": "E:\\Anti-short\\renders\\ep147_wind_it_up.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "WIND\nIT UP",
   "youtube": {
-    "title": "Dont Drop: Pick Your Winner Before It Starts! 🏆 #simulation #satisfying #shorts",
-    "description": "Dont Drop: Pure seeded physics from start to finish — who finishes first?\n\nOne paddle keeps balls in the air. A new ball joins on a fixed clock. The first ball that touches the floor ends it. The paddle always runs to the ball that will land next.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#dontdrop #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Wind It Up: Wait Until the Very Last Piece! ✨ #satisfying #simulation #loop",
+    "description": "Wind It Up: Pure coded physics simulation — watch every piece fall into place!\n\nTwo ropes of glowing balls are pulled onto one drum. Every ball touches the one before it, all the way. A layer can only lie on top of the layer below, so the ropes move outward by exactly one ball per half turn. The drum pulls in steady strokes. It is full when the last two balls touch the gold line.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#winditup #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "dont drop",
-      "marble race",
-      "physics race",
-      "race simulation",
-      "satisfying race",
+      "wind it up",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Dont Drop: Pure seeded physics from start to finish — who finishes first?\n\nOne paddle keeps balls in the air. A new ball joins on a fixed clock. The first ball that touches the floor ends it. The paddle always runs to the ball that will land next.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#dontdrop #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Wind It Up: Pure coded physics simulation — watch every piece fall into place!\n\nTwo ropes of glowing balls are pulled onto one drum. Every ball touches the one before it, all the way. A layer can only lie on top of the layer below, so the ropes move outward by exactly one ball per half turn. The drum pulls in steady strokes. It is full when the last two balls touch the gold line.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#winditup #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Dont Drop: Pure seeded physics from start to finish — who finishes first?\n\nOne paddle keeps balls in the air. A new ball joins on a fixed clock. The first ball that touches the floor ends it. The paddle always runs to the ball that will land next.\n\nWhich second was the biggest upset? Drop the timestamp below.\n\n#dontdrop #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Wind It Up: Pure coded physics simulation — watch every piece fall into place!\n\nTwo ropes of glowing balls are pulled onto one drum. Every ball touches the one before it, all the way. A layer can only lie on top of the layer below, so the ropes move outward by exactly one ball per half turn. The drum pulls in steady strokes. It is full when the last two balls touch the gold line.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#winditup #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Dont Drop: Pure seeded physics from start to finish — who finishes first? Which second was the biggest upset? Drop the timestamp below. #satisfying #simulation #physics #loop",
+    "caption": "Wind It Up: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "DONT DROP"
+  }
 }

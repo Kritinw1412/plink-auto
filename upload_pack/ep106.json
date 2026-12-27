@@ -1,11 +1,12 @@
 {
-  "episode": "ep106_ink_on_water",
-  "video": "E:\\Anti-short\\renders\\ep106_ink_on_water.mp4",
+  "episode": "ep106_the_last_stone",
+  "video": "E:\\Anti-short\\renders\\ep208_the_last_stone.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "THE\nLAST STONE",
   "youtube": {
-    "title": "Ink On Water: Simple Rules, Insane Result! 🌀 #physics #satisfying #shorts",
-    "description": "Ink On Water: Watch a handful of simple rules evolve into something mesmerizing.\n\nDrops of ink fall on still water. Every new drop pushes all the older ones outward. Then combs are drawn through, slowly, and the rings turn into feathers.\n\nSimple math or pure art? Drop your take in the comments.\n\n#inkonwater #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "The Last Stone: So Clean It Feels Illegal! 🎯 #satisfying #physics #shorts",
+    "description": "The Last Stone: Pure coded physics simulation — watch every piece fall into place!\n\nA globe of stones. Every stone is a block of balls, two layers thick, and was cut for exactly one place. The stones go in ring by ring, always next to the one before. The stone at the top comes last. Nothing else fits into that hole. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep208_the_last_stone.py.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#thelaststone #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "ink on water",
+      "the last stone",
+      "satisfying 3d",
+      "oddly satisfying video",
       "procedural art",
-      "cellular automata",
-      "visual math",
-      "generative art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Ink On Water: Watch a handful of simple rules evolve into something mesmerizing.\n\nDrops of ink fall on still water. Every new drop pushes all the older ones outward. Then combs are drawn through, slowly, and the rings turn into feathers.\n\nSimple math or pure art? Drop your take in the comments.\n\n#inkonwater #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "The Last Stone: Pure coded physics simulation — watch every piece fall into place!\n\nA globe of stones. Every stone is a block of balls, two layers thick, and was cut for exactly one place. The stones go in ring by ring, always next to the one before. The stone at the top comes last. Nothing else fits into that hole. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep208_the_last_stone.py.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#thelaststone #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Ink On Water: Watch a handful of simple rules evolve into something mesmerizing.\n\nDrops of ink fall on still water. Every new drop pushes all the older ones outward. Then combs are drawn through, slowly, and the rings turn into feathers.\n\nSimple math or pure art? Drop your take in the comments.\n\n#inkonwater #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "The Last Stone: Pure coded physics simulation — watch every piece fall into place!\n\nA globe of stones. Every stone is a block of balls, two layers thick, and was cut for exactly one place. The stones go in ring by ring, always next to the one before. The stone at the top comes last. Nothing else fits into that hole. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep208_the_last_stone.py.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#thelaststone #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Ink On Water: Watch a handful of simple rules evolve into something mesmerizing. Simple math or pure art? Drop your take in the comments. #satisfying #simulation #physics #loop",
+    "caption": "The Last Stone: Pure coded physics simulation — watch every piece fall into place! Which second gave your brain the biggest dopamine hit? Tell us below. #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "INK\nON WATER"
+  }
 }

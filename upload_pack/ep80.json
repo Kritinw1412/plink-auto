@@ -1,11 +1,12 @@
 {
-  "episode": "ep80_downhill",
-  "video": "E:\\Anti-short\\renders\\ep80_downhill.mp4",
+  "episode": "ep80_turn_them_over",
+  "video": "E:\\Anti-short\\renders\\ep182_turn_them_over.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "TURN\nTHEM OVER",
   "youtube": {
-    "title": "Can Downhill Really Hit Perfection? ⚡ #simulation #satisfying #loop",
-    "description": "Downhill: One simple physics rule creates a surprisingly hypnotic payoff.\n\nOne skier, one snowball. The snowball rolls faster every second and grows with every metre. It never waits and never cheats.\n\nWhich moment felt the most oddly satisfying? Drop it below.\n\n#downhill #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Turn Them Over: Strangely Satisfying Coded Physics! ✨ #oddlysatisfying #simulation #shorts",
+    "description": "Turn Them Over: Pure coded physics simulation — watch every piece fall into place!\n\n80 tiles with 16 balls on each side. A tile that turns over knocks the next one, and that one turns too. Every wave starts with one single push. In every wave each tile turns exactly once. Eleven waves, eleven new pictures. Nobody moves a ball, the tiles only turn over. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#turnthemover #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "downhill",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "turn them over",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Downhill: One simple physics rule creates a surprisingly hypnotic payoff.\n\nOne skier, one snowball. The snowball rolls faster every second and grows with every metre. It never waits and never cheats.\n\nWhich moment felt the most oddly satisfying? Drop it below.\n\n#downhill #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Turn Them Over: Pure coded physics simulation — watch every piece fall into place!\n\n80 tiles with 16 balls on each side. A tile that turns over knocks the next one, and that one turns too. Every wave starts with one single push. In every wave each tile turns exactly once. Eleven waves, eleven new pictures. Nobody moves a ball, the tiles only turn over. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#turnthemover #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Downhill: One simple physics rule creates a surprisingly hypnotic payoff.\n\nOne skier, one snowball. The snowball rolls faster every second and grows with every metre. It never waits and never cheats.\n\nWhich moment felt the most oddly satisfying? Drop it below.\n\n#downhill #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Turn Them Over: Pure coded physics simulation — watch every piece fall into place!\n\n80 tiles with 16 balls on each side. A tile that turns over knocks the next one, and that one turns too. Every wave starts with one single push. In every wave each tile turns exactly once. Eleven waves, eleven new pictures. Nobody moves a ball, the tiles only turn over. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#turnthemover #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Downhill: One simple physics rule creates a surprisingly hypnotic payoff. Which moment felt the most oddly satisfying? Drop it below. #satisfying #simulation #physics #loop",
+    "caption": "Turn Them Over: Pure coded physics simulation — watch every piece fall into place! Watch it loop once more — did you notice how clean the final fit is? #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "DOWNHILL"
+  }
 }

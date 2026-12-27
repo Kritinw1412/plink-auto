@@ -1,11 +1,12 @@
 {
-  "episode": "ep64_steady",
-  "video": "E:\\Anti-short\\renders\\ep64_steady.mp4",
+  "episode": "ep64_knock_them_round",
+  "video": "E:\\Anti-short\\renders\\ep166_knock_them_round.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "KNOCK\nTHEM ROUND",
   "youtube": {
-    "title": "Can Steady Really Hit Perfection? ⚡ #simulation #satisfying #loop",
-    "description": "Steady: One simple physics rule creates a surprisingly hypnotic payoff.\n\nOne walker on a rope. Body and pole are two real swinging masses, only the walker's arms connect them. The arms react late, they shake a little and they have a fixed strength.\n\nWait for the final second — did you catch the loop? Tell us in the comments.\n\n#steady #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Knock Them Round: Watch Real Physics Make This Flow! 🌀 #satisfying #simulation #loop",
+    "description": "Knock Them Round: Real equations and smooth momentum from frame one.\n\nOne long spiral of standing rods, four balls in every rod. Only the first rod gets a push. A rod starts to fall when the rod behind it touches it, and it stops when it leans on the next one. Where the rods stand closer the wave runs faster, where the gaps are wider it slows down and almost stops.\n\nWhich moment felt the most satisfying? Drop the timestamp below!\n\n#knockthemround #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,14 +15,13 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "steady",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "knock them round",
+      "marble race",
+      "physics motion",
+      "satisfying loop",
+      "kinetic art",
       "physics simulation",
       "satisfying simulation",
-      "satisfying loop",
       "satisfying video",
       "youtube shorts",
       "coded simulation",
@@ -32,14 +32,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Steady: One simple physics rule creates a surprisingly hypnotic payoff.\n\nOne walker on a rope. Body and pole are two real swinging masses, only the walker's arms connect them. The arms react late, they shake a little and they have a fixed strength.\n\nWait for the final second — did you catch the loop? Tell us in the comments.\n\n#steady #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Knock Them Round: Real equations and smooth momentum from frame one.\n\nOne long spiral of standing rods, four balls in every rod. Only the first rod gets a push. A rod starts to fall when the rod behind it touches it, and it stops when it leans on the next one. Where the rods stand closer the wave runs faster, where the gaps are wider it slows down and almost stops.\n\nWhich moment felt the most satisfying? Drop the timestamp below!\n\n#knockthemround #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Steady: One simple physics rule creates a surprisingly hypnotic payoff.\n\nOne walker on a rope. Body and pole are two real swinging masses, only the walker's arms connect them. The arms react late, they shake a little and they have a fixed strength.\n\nWait for the final second — did you catch the loop? Tell us in the comments.\n\n#steady #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Knock Them Round: Real equations and smooth momentum from frame one.\n\nOne long spiral of standing rods, four balls in every rod. Only the first rod gets a push. A rod starts to fall when the rod behind it touches it, and it stops when it leans on the next one. Where the rods stand closer the wave runs faster, where the gaps are wider it slows down and almost stops.\n\nWhich moment felt the most satisfying? Drop the timestamp below!\n\n#knockthemround #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Steady: One simple physics rule creates a surprisingly hypnotic payoff. Wait for the final second — did you catch the loop? Tell us in the comments. #satisfying #simulation #physics #loop",
+    "caption": "Knock Them Round: Real equations and smooth momentum from frame one. Which moment felt the most satisfying? Drop the timestamp below! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "STEADY"
+  }
 }

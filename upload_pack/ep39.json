@@ -1,11 +1,12 @@
 {
-  "episode": "ep39_ten_in_a_row",
-  "video": "E:\\Anti-short\\renders\\ep39_ten_in_a_row.mp4",
+  "episode": "ep39_pop_every_one",
+  "video": "E:\\Anti-short\\renders\\ep141_pop_every_one.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "POP\nEVERY ONE",
   "youtube": {
-    "title": "Ten In A Row: Wait Until Everything Syncs Up! ✨ #simulation #satisfying #shorts",
-    "description": "Ten In A Row: Zero pre-baked animation — every pixel obeys real rules from frame one.\n\nOne fair coin, 30 flips a second. Bright gold-to-pink dot = heads, blue dot = tails, in the order they were thrown. Every flip is 50 / 50 and remembers nothing.\n\nSimple math or pure art? Drop your take in the comments.\n\n#teninarow #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Pop Every One: Can You Watch Without Blinking? 🔥 #oddlysatisfying #physics #shorts",
+    "description": "Pop Every One: Pure coded physics simulation — watch every piece fall into place!\n\nOne heavy ball rolls down eight gentle ramps. 152 small soft balls lie on the way. A small ball is squeezed flat under the big one until it pops. Every pop slows the big ball a little, the slope speeds it up again. At the end of a ramp it falls, lands on the next one and rolls back. The run is over when nothing is left to pop.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#popeveryone #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "ten in a row",
+      "pop every one",
+      "satisfying 3d",
+      "oddly satisfying video",
       "procedural art",
-      "cellular automata",
-      "visual math",
-      "generative art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Ten In A Row: Zero pre-baked animation — every pixel obeys real rules from frame one.\n\nOne fair coin, 30 flips a second. Bright gold-to-pink dot = heads, blue dot = tails, in the order they were thrown. Every flip is 50 / 50 and remembers nothing.\n\nSimple math or pure art? Drop your take in the comments.\n\n#teninarow #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Pop Every One: Pure coded physics simulation — watch every piece fall into place!\n\nOne heavy ball rolls down eight gentle ramps. 152 small soft balls lie on the way. A small ball is squeezed flat under the big one until it pops. Every pop slows the big ball a little, the slope speeds it up again. At the end of a ramp it falls, lands on the next one and rolls back. The run is over when nothing is left to pop.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#popeveryone #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Ten In A Row: Zero pre-baked animation — every pixel obeys real rules from frame one.\n\nOne fair coin, 30 flips a second. Bright gold-to-pink dot = heads, blue dot = tails, in the order they were thrown. Every flip is 50 / 50 and remembers nothing.\n\nSimple math or pure art? Drop your take in the comments.\n\n#teninarow #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Pop Every One: Pure coded physics simulation — watch every piece fall into place!\n\nOne heavy ball rolls down eight gentle ramps. 152 small soft balls lie on the way. A small ball is squeezed flat under the big one until it pops. Every pop slows the big ball a little, the slope speeds it up again. At the end of a ramp it falls, lands on the next one and rolls back. The run is over when nothing is left to pop.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#popeveryone #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Ten In A Row: Zero pre-baked animation — every pixel obeys real rules from frame one. Simple math or pure art? Drop your take in the comments. #satisfying #simulation #physics #loop",
+    "caption": "Pop Every One: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "TEN IN\nA ROW"
+  }
 }

@@ -1,11 +1,12 @@
 {
-  "episode": "ep96_ten_things",
-  "video": "E:\\Anti-short\\renders\\ep96_ten_things.mp4",
+  "episode": "ep96_pull_the_laces",
+  "video": "E:\\Anti-short\\renders\\ep198_pull_the_laces.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "PULL\nTHE LACES",
   "youtube": {
-    "title": "Can Ten Things Really Hit Perfection? ⚡ #simulation #satisfying #loop",
-    "description": "Ten Things: One simple physics rule creates a surprisingly hypnotic payoff.\n\nAn astronaut floats away from the ship. There is nothing to push against, so the only way to move is to throw something the other way.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#tenthings #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Pull The Laces: Strangely Satisfying Coded Physics! 🎯 #oddlysatisfying #simulation #shorts",
+    "description": "Pull The Laces: Pure coded physics simulation — watch every piece fall into place!\n\nOne open wall of balls, 23 rows high. Two laces cross in front of the gap, from hole to hole, every second row. Every pull brings the two edges of the next row together. The wall keeps its length, so it has to get rounder and narrower. The bands of color are broken at the gap. They only meet when the last row is shut.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#pullthelaces #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "ten things",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "pull the laces",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Ten Things: One simple physics rule creates a surprisingly hypnotic payoff.\n\nAn astronaut floats away from the ship. There is nothing to push against, so the only way to move is to throw something the other way.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#tenthings #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Pull The Laces: Pure coded physics simulation — watch every piece fall into place!\n\nOne open wall of balls, 23 rows high. Two laces cross in front of the gap, from hole to hole, every second row. Every pull brings the two edges of the next row together. The wall keeps its length, so it has to get rounder and narrower. The bands of color are broken at the gap. They only meet when the last row is shut.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#pullthelaces #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Ten Things: One simple physics rule creates a surprisingly hypnotic payoff.\n\nAn astronaut floats away from the ship. There is nothing to push against, so the only way to move is to throw something the other way.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#tenthings #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Pull The Laces: Pure coded physics simulation — watch every piece fall into place!\n\nOne open wall of balls, 23 rows high. Two laces cross in front of the gap, from hole to hole, every second row. Every pull brings the two edges of the next row together. The wall keeps its length, so it has to get rounder and narrower. The bands of color are broken at the gap. They only meet when the last row is shut.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#pullthelaces #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Ten Things: One simple physics rule creates a surprisingly hypnotic payoff. Pause your guess at 0:30 — did you predict the final pattern? Comment below! #satisfying #simulation #physics #loop",
+    "caption": "Pull The Laces: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "TEN THINGS"
+  }
 }

@@ -1,11 +1,12 @@
 {
-  "episode": "ep36_tipping_point",
-  "video": "E:\\Anti-short\\renders\\ep36_tipping_point.mp4",
+  "episode": "ep36_every_ball_fits",
+  "video": "E:\\Anti-short\\renders\\ep138_every_ball_fits.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "EVERY\nBALL FITS",
   "youtube": {
-    "title": "Can Tipping Point Really Hit Perfection? ⚡ #simulation #satisfying #loop",
-    "description": "Tipping Point: One simple physics rule creates a surprisingly hypnotic payoff.\n\nOne beam on a springy pivot, 13 slots, one ball every 0.85 s into a seeded random slot.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#tippingpoint #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Every Ball Fits: Strangely Satisfying Coded Physics! 🎯 #oddlysatisfying #simulation #shorts",
+    "description": "Every Ball Fits: Pure coded physics simulation — watch every piece fall into place!\n\n230 equal balls fall into a box that is exactly fourteen balls wide, with fourteen shallow cups in its floor. Droppers slide along the top and let go of one ball at a time. Every ball is a real body: it falls, hits the balls below, and rolls into the nearest pocket. A ball at rest stays where it is.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#everyballfits #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "tipping point",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "every ball fits",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Tipping Point: One simple physics rule creates a surprisingly hypnotic payoff.\n\nOne beam on a springy pivot, 13 slots, one ball every 0.85 s into a seeded random slot.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#tippingpoint #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Every Ball Fits: Pure coded physics simulation — watch every piece fall into place!\n\n230 equal balls fall into a box that is exactly fourteen balls wide, with fourteen shallow cups in its floor. Droppers slide along the top and let go of one ball at a time. Every ball is a real body: it falls, hits the balls below, and rolls into the nearest pocket. A ball at rest stays where it is.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#everyballfits #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Tipping Point: One simple physics rule creates a surprisingly hypnotic payoff.\n\nOne beam on a springy pivot, 13 slots, one ball every 0.85 s into a seeded random slot.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#tippingpoint #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Every Ball Fits: Pure coded physics simulation — watch every piece fall into place!\n\n230 equal balls fall into a box that is exactly fourteen balls wide, with fourteen shallow cups in its floor. Droppers slide along the top and let go of one ball at a time. Every ball is a real body: it falls, hits the balls below, and rolls into the nearest pocket. A ball at rest stays where it is.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#everyballfits #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Tipping Point: One simple physics rule creates a surprisingly hypnotic payoff. Pause your guess at 0:30 — did you predict the final pattern? Comment below! #satisfying #simulation #physics #loop",
+    "caption": "Every Ball Fits: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "TIPPING POINT"
+  }
 }

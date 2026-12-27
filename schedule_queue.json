@@ -1,5 +1,5 @@
 {
-  "_comment": "Multi-Market 4 videos/day auto-publish queue (01:00, 08:00, 12:00, 20:00 GMT+7 — TH + US + EU). Includes EP01 (fb,ig,tt) + EP03-EP10 + selected Duet EP11, EP15, EP42, EP52, EP107, EP108-EP123.",
+  "_comment": "Multi-Market 4 videos/day queue (01:00, 08:00, 12:00, 20:00 GMT+7 — TH+US+EU). Sequentially renumbered EP01-EP125.",
   "items": [
     {
       "id": "ep02",
@@ -176,8 +176,8 @@
       "status": "pending"
     },
     {
-      "id": "ep15",
-      "manifest": "upload_pack/ep15.json",
+      "id": "ep12",
+      "manifest": "upload_pack/ep12.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep15_gravity_maze.mp4",
       "platforms": [
         "yt",
@@ -190,8 +190,8 @@
       "status": "pending"
     },
     {
-      "id": "ep42",
-      "manifest": "upload_pack/ep42.json",
+      "id": "ep13",
+      "manifest": "upload_pack/ep13.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep42_wrecking_ball.mp4",
       "platforms": [
         "yt",
@@ -204,8 +204,8 @@
       "status": "pending"
     },
     {
-      "id": "ep52",
-      "manifest": "upload_pack/ep52.json",
+      "id": "ep14",
+      "manifest": "upload_pack/ep14.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep52_hold_the_wall.mp4",
       "platforms": [
         "yt",
@@ -218,8 +218,8 @@
       "status": "pending"
     },
     {
-      "id": "ep107",
-      "manifest": "upload_pack/ep107.json",
+      "id": "ep15",
+      "manifest": "upload_pack/ep15.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep107_one_line.mp4",
       "platforms": [
         "yt",
@@ -232,8 +232,8 @@
       "status": "pending"
     },
     {
-      "id": "ep108",
-      "manifest": "upload_pack/ep108.json",
+      "id": "ep16",
+      "manifest": "upload_pack/ep16.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep108_math_cup.mp4",
       "platforms": [
         "yt",
@@ -246,8 +246,8 @@
       "status": "pending"
     },
     {
-      "id": "ep109",
-      "manifest": "upload_pack/ep109.json",
+      "id": "ep17",
+      "manifest": "upload_pack/ep17.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep109_math_cup.mp4",
       "platforms": [
         "yt",
@@ -260,8 +260,8 @@
       "status": "pending"
     },
     {
-      "id": "ep110",
-      "manifest": "upload_pack/ep110.json",
+      "id": "ep18",
+      "manifest": "upload_pack/ep18.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep110_math_cup.mp4",
       "platforms": [
         "yt",
@@ -274,8 +274,8 @@
       "status": "pending"
     },
     {
-      "id": "ep111",
-      "manifest": "upload_pack/ep111.json",
+      "id": "ep19",
+      "manifest": "upload_pack/ep19.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep111_math_cup.mp4",
       "platforms": [
         "yt",
@@ -288,8 +288,8 @@
       "status": "pending"
     },
     {
-      "id": "ep112",
-      "manifest": "upload_pack/ep112.json",
+      "id": "ep20",
+      "manifest": "upload_pack/ep20.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep112_math_cup.mp4",
       "platforms": [
         "yt",
@@ -302,8 +302,8 @@
       "status": "pending"
     },
     {
-      "id": "ep113",
-      "manifest": "upload_pack/ep113.json",
+      "id": "ep21",
+      "manifest": "upload_pack/ep21.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep113_math_cup.mp4",
       "platforms": [
         "yt",
@@ -316,8 +316,8 @@
       "status": "pending"
     },
     {
-      "id": "ep114",
-      "manifest": "upload_pack/ep114.json",
+      "id": "ep22",
+      "manifest": "upload_pack/ep22.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep114_math_cup.mp4",
       "platforms": [
         "yt",
@@ -330,8 +330,8 @@
       "status": "pending"
     },
     {
-      "id": "ep115",
-      "manifest": "upload_pack/ep115.json",
+      "id": "ep23",
+      "manifest": "upload_pack/ep23.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep115_math_cup.mp4",
       "platforms": [
         "yt",
@@ -344,8 +344,8 @@
       "status": "pending"
     },
     {
-      "id": "ep116",
-      "manifest": "upload_pack/ep116.json",
+      "id": "ep24",
+      "manifest": "upload_pack/ep24.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep116_math_cup.mp4",
       "platforms": [
         "yt",
@@ -358,8 +358,8 @@
       "status": "pending"
     },
     {
-      "id": "ep117",
-      "manifest": "upload_pack/ep117.json",
+      "id": "ep25",
+      "manifest": "upload_pack/ep25.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep117_math_cup.mp4",
       "platforms": [
         "yt",
@@ -372,8 +372,8 @@
       "status": "pending"
     },
     {
-      "id": "ep118",
-      "manifest": "upload_pack/ep118.json",
+      "id": "ep26",
+      "manifest": "upload_pack/ep26.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep118_math_cup.mp4",
       "platforms": [
         "yt",
@@ -386,8 +386,8 @@
       "status": "pending"
     },
     {
-      "id": "ep119",
-      "manifest": "upload_pack/ep119.json",
+      "id": "ep27",
+      "manifest": "upload_pack/ep27.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep119_math_cup.mp4",
       "platforms": [
         "yt",
@@ -400,8 +400,8 @@
       "status": "pending"
     },
     {
-      "id": "ep120",
-      "manifest": "upload_pack/ep120.json",
+      "id": "ep28",
+      "manifest": "upload_pack/ep28.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep120_math_cup.mp4",
       "platforms": [
         "yt",
@@ -414,8 +414,8 @@
       "status": "pending"
     },
     {
-      "id": "ep121",
-      "manifest": "upload_pack/ep121.json",
+      "id": "ep29",
+      "manifest": "upload_pack/ep29.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep121_math_cup.mp4",
       "platforms": [
         "yt",
@@ -428,8 +428,8 @@
       "status": "pending"
     },
     {
-      "id": "ep122",
-      "manifest": "upload_pack/ep122.json",
+      "id": "ep30",
+      "manifest": "upload_pack/ep30.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep122_math_cup.mp4",
       "platforms": [
         "yt",
@@ -442,8 +442,8 @@
       "status": "pending"
     },
     {
-      "id": "ep123",
-      "manifest": "upload_pack/ep123.json",
+      "id": "ep31",
+      "manifest": "upload_pack/ep31.json",
       "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep123_math_cup.mp4",
       "platforms": [
         "yt",
@@ -453,6 +453,1322 @@
       ],
       "mode": "public",
       "schedule_at": "2027-01-03T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep32",
+      "manifest": "upload_pack/ep32.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep124_which_shield.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-04T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep33",
+      "manifest": "upload_pack/ep33.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep125_learning_to_run.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-04T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep34",
+      "manifest": "upload_pack/ep34.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep126_one_vs_thousand.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-04T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep35",
+      "manifest": "upload_pack/ep35.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep127_singing_spiral.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-04T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep36",
+      "manifest": "upload_pack/ep36.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep138_every_ball_fits.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-05T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep37",
+      "manifest": "upload_pack/ep37.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep139_every_color_home.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-05T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep38",
+      "manifest": "upload_pack/ep38.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep140_turn_the_glass.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-05T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep39",
+      "manifest": "upload_pack/ep39.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep141_pop_every_one.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-05T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep40",
+      "manifest": "upload_pack/ep40.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep142_every_socket_filled.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-06T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep41",
+      "manifest": "upload_pack/ep41.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep143_zip_it_up.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-06T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep42",
+      "manifest": "upload_pack/ep42.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep144_peel_it_off.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-06T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep43",
+      "manifest": "upload_pack/ep43.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep145_line_them_up.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-06T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep44",
+      "manifest": "upload_pack/ep44.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep146_one_becomes_32.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-07T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep45",
+      "manifest": "upload_pack/ep45.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep147_wind_it_up.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-07T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep46",
+      "manifest": "upload_pack/ep46.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep148_until_they_all_meet.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-07T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep47",
+      "manifest": "upload_pack/ep47.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep149_open_the_gates.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-07T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep48",
+      "manifest": "upload_pack/ep48.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep150_round_and_down.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-08T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep49",
+      "manifest": "upload_pack/ep49.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep151_push_them_through.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-08T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep50",
+      "manifest": "upload_pack/ep50.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep152_five_sizes.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-08T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep51",
+      "manifest": "upload_pack/ep51.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep153_unfold_it.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-08T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep52",
+      "manifest": "upload_pack/ep52.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep154_braid_it.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-09T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep53",
+      "manifest": "upload_pack/ep53.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep155_wrap_it_up.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-09T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep54",
+      "manifest": "upload_pack/ep54.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep156_perfect_pile.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-09T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep55",
+      "manifest": "upload_pack/ep55.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep157_tower_to_flower.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-09T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep56",
+      "manifest": "upload_pack/ep56.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep158_slide_it_shut.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-10T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep57",
+      "manifest": "upload_pack/ep57.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep159_fill_every_orbit.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-10T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep58",
+      "manifest": "upload_pack/ep58.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep160_close_the_bud.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-10T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep59",
+      "manifest": "upload_pack/ep59.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep161_wake_the_water.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-10T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep60",
+      "manifest": "upload_pack/ep60.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep162_two_become_one.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-11T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep61",
+      "manifest": "upload_pack/ep61.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep163_let_it_fall.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-11T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep62",
+      "manifest": "upload_pack/ep62.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep164_eight_perfect_shuffles.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-11T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep63",
+      "manifest": "upload_pack/ep63.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep165_twist_it_closed.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-11T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep64",
+      "manifest": "upload_pack/ep64.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep166_knock_them_round.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-12T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep65",
+      "manifest": "upload_pack/ep65.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep167_one_long_peel.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-12T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep66",
+      "manifest": "upload_pack/ep66.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep168_layer_by_layer.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-12T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep67",
+      "manifest": "upload_pack/ep67.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep169_every_shape_once.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-12T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep68",
+      "manifest": "upload_pack/ep68.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep170_in_and_out.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-13T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep69",
+      "manifest": "upload_pack/ep69.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep171_pop_every_dome.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-13T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep70",
+      "manifest": "upload_pack/ep70.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep172_every_wheel_turns.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-13T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep71",
+      "manifest": "upload_pack/ep71.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep173_six_at_a_time.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-13T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep72",
+      "manifest": "upload_pack/ep72.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep174_let_it_settle.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-14T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep73",
+      "manifest": "upload_pack/ep73.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep175_fill_the_slide.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-14T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep74",
+      "manifest": "upload_pack/ep74.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep176_four_make_one.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-14T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep75",
+      "manifest": "upload_pack/ep75.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep177_comb_it_straight.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-14T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep76",
+      "manifest": "upload_pack/ep76.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep178_until_it_sticks.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-15T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep77",
+      "manifest": "upload_pack/ep77.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep179_click_into_line.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-15T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep78",
+      "manifest": "upload_pack/ep78.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep180_step_by_step.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-15T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep79",
+      "manifest": "upload_pack/ep79.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep181_all_the_way_in.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-15T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep80",
+      "manifest": "upload_pack/ep80.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep182_turn_them_over.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-16T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep81",
+      "manifest": "upload_pack/ep81.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep183_roll_it_out.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-16T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep82",
+      "manifest": "upload_pack/ep82.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep184_fill_the_bowl.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-16T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep83",
+      "manifest": "upload_pack/ep83.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep185_shape_it_up.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-16T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep84",
+      "manifest": "upload_pack/ep84.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep186_open_the_fan.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-17T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep85",
+      "manifest": "upload_pack/ep85.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep187_nest_them_all.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-17T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep86",
+      "manifest": "upload_pack/ep86.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep188_pump_it_round.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-17T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep87",
+      "manifest": "upload_pack/ep87.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep189_let_it_overflow.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-17T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep88",
+      "manifest": "upload_pack/ep88.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep190_one_pull_is_enough.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-18T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep89",
+      "manifest": "upload_pack/ep89.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep191_roll_it_through.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-18T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep90",
+      "manifest": "upload_pack/ep90.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep192_soft_landing.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-18T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep91",
+      "manifest": "upload_pack/ep91.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep193_fold_it_up.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-18T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep92",
+      "manifest": "upload_pack/ep92.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep194_brush_it_flat.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-19T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep93",
+      "manifest": "upload_pack/ep93.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep195_press_it_flat.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-19T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep94",
+      "manifest": "upload_pack/ep94.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep196_clap_it_shut.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-19T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep95",
+      "manifest": "upload_pack/ep95.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep197_raise_every_ring.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-19T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep96",
+      "manifest": "upload_pack/ep96.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep198_pull_the_laces.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-20T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep97",
+      "manifest": "upload_pack/ep97.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep199_shut_every_door.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-20T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep98",
+      "manifest": "upload_pack/ep98.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep200_inside_out.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-20T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep99",
+      "manifest": "upload_pack/ep99.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep201_roll_over_all_of_it.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-20T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep100",
+      "manifest": "upload_pack/ep100.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep202_trade_with_your_neighbor.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-21T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep101",
+      "manifest": "upload_pack/ep101.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep203_snap_and_stack.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-21T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep102",
+      "manifest": "upload_pack/ep102.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep204_find_the_quiet_lines.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-21T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep103",
+      "manifest": "upload_pack/ep103.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep205_cube_to_globe.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-21T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep104",
+      "manifest": "upload_pack/ep104.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep206_until_the_ends_meet.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-22T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep105",
+      "manifest": "upload_pack/ep105.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep207_pull_it_all_in.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-22T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep106",
+      "manifest": "upload_pack/ep106.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep208_the_last_stone.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-22T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep107",
+      "manifest": "upload_pack/ep107.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep209_turn_and_close.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-22T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep108",
+      "manifest": "upload_pack/ep108.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep210_pack_the_hexagon.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-23T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep109",
+      "manifest": "upload_pack/ep109.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep211_turn_it_back.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-23T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep110",
+      "manifest": "upload_pack/ep110.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep212_let_it_down.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-23T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep111",
+      "manifest": "upload_pack/ep111.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep213_turn_the_wheel.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-23T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep112",
+      "manifest": "upload_pack/ep112.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep214_one_plane.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-24T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep113",
+      "manifest": "upload_pack/ep113.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep215_send_them_all_up.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-24T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep114",
+      "manifest": "upload_pack/ep114.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep216_edge_to_edge.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-24T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep115",
+      "manifest": "upload_pack/ep115.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep217_pull_it_flat.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-24T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep116",
+      "manifest": "upload_pack/ep116.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep218_one_line_fills_it.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-25T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep117",
+      "manifest": "upload_pack/ep117.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep219_sweep_it_round.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-25T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep118",
+      "manifest": "upload_pack/ep118.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep220_cut_it_slice_by_slice.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-25T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep119",
+      "manifest": "upload_pack/ep119.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep221_roll_them_home.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-25T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep120",
+      "manifest": "upload_pack/ep120.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep222_move_the_whole_stack.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-26T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep121",
+      "manifest": "upload_pack/ep121.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep223_only_one_side.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-26T08:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep122",
+      "manifest": "upload_pack/ep122.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep224_it_fits_exactly.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-26T12:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep123",
+      "manifest": "upload_pack/ep123.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep225_stitch_by_stitch.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-26T20:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep124",
+      "manifest": "upload_pack/ep124.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep226_fill_every_corner.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-27T01:00:00+07:00",
+      "status": "pending"
+    },
+    {
+      "id": "ep125",
+      "manifest": "upload_pack/ep125.json",
+      "video_url": "https://github.com/Kritinw1412/plink-auto/releases/download/videos/ep227_snap_it_round.mp4",
+      "platforms": [
+        "yt",
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "mode": "public",
+      "schedule_at": "2027-01-27T08:00:00+07:00",
       "status": "pending"
     }
   ]

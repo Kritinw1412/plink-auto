@@ -1,11 +1,12 @@
 {
-  "episode": "ep54_break_out",
-  "video": "E:\\Anti-short\\renders\\ep54_break_out.mp4",
+  "episode": "ep54_perfect_pile",
+  "video": "E:\\Anti-short\\renders\\ep156_perfect_pile.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "PERFECT PILE",
   "youtube": {
-    "title": "When Does Break Out Finally Snap? 🔥 #simulation #satisfying #loop",
-    "description": "Break Out: Honest physics with zero cheats — watch the exact moment it gives way.\n\nOne jumper on a trampoline. Every landing adds the same small amount of energy. Every glass floor takes a seeded amount of energy to break, and that energy is lost. Too slow to break it?\n\nHow long did you think it would hold? Drop your guess in the comments.\n\n#breakout #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Perfect Pile: So Clean It Feels Illegal! 🔥 #satisfying #physics #shorts",
+    "description": "Perfect Pile: Pure coded physics simulation — watch every piece fall into place!\n\n285 equal balls fall on a ground layer of 100: 81, 64, 49, 36, 25, 16, 9, 4, 1. Every ball falls freely and lands in the hollow between the balls below it. That hollow is the only place where it can rest. No glue and no walls. The last place is one ball wide. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep156_perfect_pile.py.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#perfectpile #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "break out",
-      "satisfying destruction",
-      "chain reaction",
-      "laser simulation",
-      "breaking physics",
+      "perfect pile",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Break Out: Honest physics with zero cheats — watch the exact moment it gives way.\n\nOne jumper on a trampoline. Every landing adds the same small amount of energy. Every glass floor takes a seeded amount of energy to break, and that energy is lost. Too slow to break it?\n\nHow long did you think it would hold? Drop your guess in the comments.\n\n#breakout #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Perfect Pile: Pure coded physics simulation — watch every piece fall into place!\n\n285 equal balls fall on a ground layer of 100: 81, 64, 49, 36, 25, 16, 9, 4, 1. Every ball falls freely and lands in the hollow between the balls below it. That hollow is the only place where it can rest. No glue and no walls. The last place is one ball wide. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep156_perfect_pile.py.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#perfectpile #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Break Out: Honest physics with zero cheats — watch the exact moment it gives way.\n\nOne jumper on a trampoline. Every landing adds the same small amount of energy. Every glass floor takes a seeded amount of energy to break, and that energy is lost. Too slow to break it?\n\nHow long did you think it would hold? Drop your guess in the comments.\n\n#breakout #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Perfect Pile: Pure coded physics simulation — watch every piece fall into place!\n\n285 equal balls fall on a ground layer of 100: 81, 64, 49, 36, 25, 16, 9, 4, 1. Every ball falls freely and lands in the hollow between the balls below it. That hollow is the only place where it can rest. No glue and no walls. The last place is one ball wide. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep156_perfect_pile.py.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#perfectpile #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Break Out: Honest physics with zero cheats — watch the exact moment it gives way. How long did you think it would hold? Drop your guess in the comments. #satisfying #simulation #physics #loop",
+    "caption": "Perfect Pile: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "BREAK OUT"
+  }
 }

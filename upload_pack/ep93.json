@@ -1,11 +1,12 @@
 {
-  "episode": "ep93_too_thin",
-  "video": "E:\\Anti-short\\renders\\ep93_too_thin.mp4",
+  "episode": "ep93_press_it_flat",
+  "video": "E:\\Anti-short\\renders\\ep195_press_it_flat.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "PRESS\nIT FLAT",
   "youtube": {
-    "title": "Too Thin: Watch the Pattern Take Over! 🧠 #simulation #satisfying #loop",
-    "description": "Too Thin: Zero pre-baked animation — every pixel obeys real rules from frame one.\n\nThe dough is a soft body: a chain of heavy points that can bend, held together by links, thrown up and caught on two fists.\n\nSimple math or pure art? Drop your take in the comments.\n\n#toothin #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Press It Flat: Wait Until the Very Last Piece! 🧠 #satisfying #simulation #loop",
+    "description": "Press It Flat: Pure coded physics simulation — watch every piece fall into place!\n\nSeven shapes made of balls. The balls stick together a little, and a bond that is pulled too far breaks for good. A glass plate comes down in pushes and stops one ball above the floor. Balls cannot get smaller, so they have to go outward. When the plate goes up again, nothing is left but one single layer.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#pressitflat #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "too thin",
+      "press it flat",
+      "satisfying 3d",
+      "oddly satisfying video",
       "procedural art",
-      "cellular automata",
-      "visual math",
-      "generative art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Too Thin: Zero pre-baked animation — every pixel obeys real rules from frame one.\n\nThe dough is a soft body: a chain of heavy points that can bend, held together by links, thrown up and caught on two fists.\n\nSimple math or pure art? Drop your take in the comments.\n\n#toothin #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Press It Flat: Pure coded physics simulation — watch every piece fall into place!\n\nSeven shapes made of balls. The balls stick together a little, and a bond that is pulled too far breaks for good. A glass plate comes down in pushes and stops one ball above the floor. Balls cannot get smaller, so they have to go outward. When the plate goes up again, nothing is left but one single layer.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#pressitflat #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Too Thin: Zero pre-baked animation — every pixel obeys real rules from frame one.\n\nThe dough is a soft body: a chain of heavy points that can bend, held together by links, thrown up and caught on two fists.\n\nSimple math or pure art? Drop your take in the comments.\n\n#toothin #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Press It Flat: Pure coded physics simulation — watch every piece fall into place!\n\nSeven shapes made of balls. The balls stick together a little, and a bond that is pulled too far breaks for good. A glass plate comes down in pushes and stops one ball above the floor. Balls cannot get smaller, so they have to go outward. When the plate goes up again, nothing is left but one single layer.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#pressitflat #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Too Thin: Zero pre-baked animation — every pixel obeys real rules from frame one. Simple math or pure art? Drop your take in the comments. #satisfying #simulation #physics #loop",
+    "caption": "Press It Flat: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "TOO THIN"
+  }
 }

@@ -1,11 +1,12 @@
 {
-  "episode": "ep82_seesaw",
-  "video": "E:\\Anti-short\\renders\\ep82_seesaw.mp4",
+  "episode": "ep82_fill_the_bowl",
+  "video": "E:\\Anti-short\\renders\\ep184_fill_the_bowl.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "FILL\nTHE BOWL",
   "youtube": {
-    "title": "Seesaw: Wait for That Crazy Photo Finish! ⚡ #simulation #physics #shorts",
-    "description": "Seesaw: No shortcuts, no rigging — watch how the lead changes in real time.\n\nTwo jumpers and one seesaw. The one who lands throws the other one up. Every landing loses a part of the energy, more if the feet land off the mark. How far off is seeded.\n\nPick your lane or contender before the drop — did they win? Comment below!\n\n#seesaw #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Fill The Bowl: So Clean It Feels Illegal! 😱 #satisfying #physics #shorts",
+    "description": "Fill The Bowl: Pure coded physics simulation — watch every piece fall into place!\n\n385 heavy balls fall into a round bowl, color by color. They roll, push and pack by themselves. After every color the bowl gets a few knocks, and the pile sinks flat. It is full when the balls stand level with the rim. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep184_fill_the_bowl.py.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#fillthebowl #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "seesaw",
-      "marble race",
-      "physics race",
-      "race simulation",
-      "satisfying race",
+      "fill the bowl",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Seesaw: No shortcuts, no rigging — watch how the lead changes in real time.\n\nTwo jumpers and one seesaw. The one who lands throws the other one up. Every landing loses a part of the energy, more if the feet land off the mark. How far off is seeded.\n\nPick your lane or contender before the drop — did they win? Comment below!\n\n#seesaw #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Fill The Bowl: Pure coded physics simulation — watch every piece fall into place!\n\n385 heavy balls fall into a round bowl, color by color. They roll, push and pack by themselves. After every color the bowl gets a few knocks, and the pile sinks flat. It is full when the balls stand level with the rim. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep184_fill_the_bowl.py.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#fillthebowl #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Seesaw: No shortcuts, no rigging — watch how the lead changes in real time.\n\nTwo jumpers and one seesaw. The one who lands throws the other one up. Every landing loses a part of the energy, more if the feet land off the mark. How far off is seeded.\n\nPick your lane or contender before the drop — did they win? Comment below!\n\n#seesaw #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Fill The Bowl: Pure coded physics simulation — watch every piece fall into place!\n\n385 heavy balls fall into a round bowl, color by color. They roll, push and pack by themselves. After every color the bowl gets a few knocks, and the pile sinks flat. It is full when the balls stand level with the rim. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep184_fill_the_bowl.py.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#fillthebowl #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Seesaw: No shortcuts, no rigging — watch how the lead changes in real time. Pick your lane or contender before the drop — did they win? Comment below! #satisfying #simulation #physics #loop",
+    "caption": "Fill The Bowl: Pure coded physics simulation — watch every piece fall into place! Which second gave your brain the biggest dopamine hit? Tell us below. #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "SEESAW"
+  }
 }

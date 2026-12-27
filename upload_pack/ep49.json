@@ -1,11 +1,12 @@
 {
-  "episode": "ep49_one_push",
-  "video": "E:\\Anti-short\\renders\\ep49_one_push.mp4",
+  "episode": "ep49_push_them_through",
+  "video": "E:\\Anti-short\\renders\\ep151_push_them_through.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "PUSH THEM\nTHROUGH",
   "youtube": {
-    "title": "One Push: Wait Until the Final Break! 😱 #simulation #satisfying #shorts",
-    "description": "One Push: Every impact builds real tension until the final breaking point.\n\nReal sizes, real gravity (9.81), real time. Nothing is sped up or slowed down. The first domino is 2 cm tall. Every next one is the same factor bigger.\n\nGuess the exact moment it finally snaps — how close were you? Comment below.\n\n#onepush #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Push Them Through: Wait Until the Very Last Piece! 🔥 #satisfying #simulation #loop",
+    "description": "Push Them Through: Pure coded physics simulation — watch every piece fall into place!\n\nOne long lane is packed with 255 cool balls. A pusher adds one warm ball at the start, so one cool ball has to leave at the end. The push travels: every ball only moves when the ball behind it touches it. The balls never change color. Their order alone makes the picture. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#pushthemthrough #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "one push",
-      "satisfying destruction",
-      "chain reaction",
-      "laser simulation",
-      "breaking physics",
+      "push them through",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "One Push: Every impact builds real tension until the final breaking point.\n\nReal sizes, real gravity (9.81), real time. Nothing is sped up or slowed down. The first domino is 2 cm tall. Every next one is the same factor bigger.\n\nGuess the exact moment it finally snaps — how close were you? Comment below.\n\n#onepush #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Push Them Through: Pure coded physics simulation — watch every piece fall into place!\n\nOne long lane is packed with 255 cool balls. A pusher adds one warm ball at the start, so one cool ball has to leave at the end. The push travels: every ball only moves when the ball behind it touches it. The balls never change color. Their order alone makes the picture. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#pushthemthrough #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "One Push: Every impact builds real tension until the final breaking point.\n\nReal sizes, real gravity (9.81), real time. Nothing is sped up or slowed down. The first domino is 2 cm tall. Every next one is the same factor bigger.\n\nGuess the exact moment it finally snaps — how close were you? Comment below.\n\n#onepush #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Push Them Through: Pure coded physics simulation — watch every piece fall into place!\n\nOne long lane is packed with 255 cool balls. A pusher adds one warm ball at the start, so one cool ball has to leave at the end. The push travels: every ball only moves when the ball behind it touches it. The balls never change color. Their order alone makes the picture. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#pushthemthrough #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "One Push: Every impact builds real tension until the final breaking point. Guess the exact moment it finally snaps — how close were you? Comment below. #satisfying #simulation #physics #loop",
+    "caption": "Push Them Through: Pure coded physics simulation — watch every piece fall into place! Which second gave your brain the biggest dopamine hit? Tell us below. #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "ONE PUSH"
+  }
 }

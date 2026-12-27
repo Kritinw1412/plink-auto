@@ -1,12 +1,12 @@
 {
-  "episode": "ep111_math_cup",
-  "video": "E:\\Anti-short\\renders\\ep111_math_cup.mp4",
+  "episode": "ep111_turn_the_wheel",
+  "video": "E:\\Anti-short\\renders\\ep213_turn_the_wheel.mp4",
   "mode": "draft",
   "schedule_at": null,
-  "thumbnail_headline": "MATH CUP\nR32 M4",
+  "thumbnail_headline": "TURN\nTHE WHEEL",
   "youtube": {
-    "title": "Math Cup R32 #4: Every Ball Hits Different — Wait! 😱 #simulation #satisfying #shorts",
-    "description": "Math Cup — Round of 32 (Pt. 4/8) (Ep 4/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nWait for the final glass break — how close was your guess?\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Turn The Wheel: Pure Momentum, Zero Fakes! 🔥 #simulation #physics #loop",
+    "description": "Turn The Wheel: Real equations and smooth momentum from frame one.\n\nA wheel with ten buckets and a stream of balls from above. Real physics for every single ball. No motor. Only the weight of the balls turns the wheel, and a bucket that comes down tips over by itself. It is done when the last ball lies in the box and the box is full. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWait for the final second — did you catch the seamless reset? Comment below.\n\n#turnthewheel #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -15,33 +15,30 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "math cup",
-      "glass break",
-      "satisfying destruction",
-      "battle simulation",
-      "who wins",
-      "vs simulation",
+      "turn the wheel",
+      "marble race",
+      "physics motion",
+      "satisfying loop",
+      "kinetic art",
       "physics simulation",
       "satisfying simulation",
-      "satisfying loop",
       "satisfying video",
       "youtube shorts",
       "coded simulation",
       "asmr",
       "relaxing",
-      "satisfying animation",
-      "dropping balls"
+      "satisfying animation"
     ],
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Math Cup — Round of 32 (Pt. 4/8) (Ep 4/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nWait for the final glass break — how close was your guess?\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Turn The Wheel: Real equations and smooth momentum from frame one.\n\nA wheel with ten buckets and a stream of balls from above. Real physics for every single ball. No motor. Only the weight of the balls turns the wheel, and a bucket that comes down tips over by itself. It is done when the last ball lies in the box and the box is full. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWait for the final second — did you catch the seamless reset? Comment below.\n\n#turnthewheel #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Math Cup — Round of 32 (Pt. 4/8) (Ep 4/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nWait for the final glass break — how close was your guess?\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Turn The Wheel: Real equations and smooth momentum from frame one.\n\nA wheel with ten buckets and a stream of balls from above. Real physics for every single ball. No motor. Only the weight of the balls turns the wheel, and a bucket that comes down tips over by itself. It is done when the last ball lies in the box and the box is full. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWait for the final second — did you catch the seamless reset? Comment below.\n\n#turnthewheel #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Math Cup Round of 32 (Pt. 4/8): Two formulas drop real balls on the same beat — who breaks the glass first? Wait for the final glass break — how close was your guess? #satisfying #simulation #physics #loop",
+    "caption": "Turn The Wheel: Real equations and smooth momentum from frame one. Wait for the final second — did you catch the seamless reset? Comment below. #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
   }
 }

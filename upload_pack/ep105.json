@@ -1,11 +1,12 @@
 {
-  "episode": "ep105_every_roll",
-  "video": "E:\\Anti-short\\renders\\ep105_every_roll.mp4",
+  "episode": "ep105_pull_it_all_in",
+  "video": "E:\\Anti-short\\renders\\ep207_pull_it_all_in.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "PULL IT\nALL IN",
   "youtube": {
-    "title": "Every Roll: Watch Pure Physics Nail This! 🌀 #physics #satisfying #loop",
-    "description": "Every Roll: Real equations, zero fakes — watch order emerge from motion.\n\nA blade shaves a striped block of soft wax one layer at a time. Each layer curls up into a roll, drops, and rolls into the box. The question: will every roll fit under the lid?\n\nWhich moment felt the most oddly satisfying? Drop it below.\n\n#everyroll #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Pull It All In: Wait Until the Very Last Piece! ✨ #satisfying #simulation #loop",
+    "description": "Pull It All In: Pure coded physics simulation — watch every piece fall into place!\n\n1,150 balls drift in three long arms around a small core. The core pulls every one of them in. What lands rolls down to the lowest place it can find. The lowest place is always the one closest to the middle. That is the only reason why the pile gets round. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep207_pull_it_all_in.py.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#pullitallin #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "every roll",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "pull it all in",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Every Roll: Real equations, zero fakes — watch order emerge from motion.\n\nA blade shaves a striped block of soft wax one layer at a time. Each layer curls up into a roll, drops, and rolls into the box. The question: will every roll fit under the lid?\n\nWhich moment felt the most oddly satisfying? Drop it below.\n\n#everyroll #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Pull It All In: Pure coded physics simulation — watch every piece fall into place!\n\n1,150 balls drift in three long arms around a small core. The core pulls every one of them in. What lands rolls down to the lowest place it can find. The lowest place is always the one closest to the middle. That is the only reason why the pile gets round. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep207_pull_it_all_in.py.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#pullitallin #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Every Roll: Real equations, zero fakes — watch order emerge from motion.\n\nA blade shaves a striped block of soft wax one layer at a time. Each layer curls up into a roll, drops, and rolls into the box. The question: will every roll fit under the lid?\n\nWhich moment felt the most oddly satisfying? Drop it below.\n\n#everyroll #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Pull It All In: Pure coded physics simulation — watch every piece fall into place!\n\n1,150 balls drift in three long arms around a small core. The core pulls every one of them in. What lands rolls down to the lowest place it can find. The lowest place is always the one closest to the middle. That is the only reason why the pile gets round. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep207_pull_it_all_in.py.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#pullitallin #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Every Roll: Real equations, zero fakes — watch order emerge from motion. Which moment felt the most oddly satisfying? Drop it below. #satisfying #simulation #physics #loop",
+    "caption": "Pull It All In: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "EVERY ROLL"
+  }
 }

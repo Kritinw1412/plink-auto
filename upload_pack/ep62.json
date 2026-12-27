@@ -1,11 +1,12 @@
 {
-  "episode": "ep62_the_drain",
-  "video": "E:\\Anti-short\\renders\\ep62_the_drain.mp4",
+  "episode": "ep62_eight_perfect_shuffles",
+  "video": "E:\\Anti-short\\renders\\ep164_eight_perfect_shuffles.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "EIGHT PERFECT\nSHUFFLES",
   "youtube": {
-    "title": "The Drain: Simple Rules, Insane Result! 🌀 #physics #satisfying #shorts",
-    "description": "The Drain: Watch a handful of simple rules evolve into something mesmerizing.\n\nTen toy ducks in one pool. The water turns around a drain and flows into it. The pull grows at one constant rate. Water drags every duck along.\n\nWait for the loop — what does the final pattern remind you of?\n\n#thedrain #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Eight Perfect Shuffles: So Clean It Feels Illegal! 😱 #satisfying #physics #shorts",
+    "description": "Eight Perfect Shuffles: Pure coded physics simulation — watch every piece fall into place!\n\nEighteen rows, cut in the middle, then laid into each other: one row from the top half, one from the bottom half, all the way down. That is a perfect shuffle, and it is the same move every time. After the first few the picture looks lost. But 2 to the power of 8 leaves the rest 1 when you divide it by 17.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#eightperfectshuffles #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "the drain",
+      "eight perfect shuffles",
+      "satisfying 3d",
+      "oddly satisfying video",
       "procedural art",
-      "cellular automata",
-      "visual math",
-      "generative art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "The Drain: Watch a handful of simple rules evolve into something mesmerizing.\n\nTen toy ducks in one pool. The water turns around a drain and flows into it. The pull grows at one constant rate. Water drags every duck along.\n\nWait for the loop — what does the final pattern remind you of?\n\n#thedrain #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Eight Perfect Shuffles: Pure coded physics simulation — watch every piece fall into place!\n\nEighteen rows, cut in the middle, then laid into each other: one row from the top half, one from the bottom half, all the way down. That is a perfect shuffle, and it is the same move every time. After the first few the picture looks lost. But 2 to the power of 8 leaves the rest 1 when you divide it by 17.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#eightperfectshuffles #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "The Drain: Watch a handful of simple rules evolve into something mesmerizing.\n\nTen toy ducks in one pool. The water turns around a drain and flows into it. The pull grows at one constant rate. Water drags every duck along.\n\nWait for the loop — what does the final pattern remind you of?\n\n#thedrain #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Eight Perfect Shuffles: Pure coded physics simulation — watch every piece fall into place!\n\nEighteen rows, cut in the middle, then laid into each other: one row from the top half, one from the bottom half, all the way down. That is a perfect shuffle, and it is the same move every time. After the first few the picture looks lost. But 2 to the power of 8 leaves the rest 1 when you divide it by 17.\n\nWatch it loop once more — did you notice how clean the final fit is?\n\n#eightperfectshuffles #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "The Drain: Watch a handful of simple rules evolve into something mesmerizing. Wait for the loop — what does the final pattern remind you of? #satisfying #simulation #physics #loop",
+    "caption": "Eight Perfect Shuffles: Pure coded physics simulation — watch every piece fall into place! Watch it loop once more — did you notice how clean the final fit is? #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "THE DRAIN"
+  }
 }

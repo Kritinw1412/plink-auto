@@ -1,12 +1,12 @@
 {
-  "episode": "ep120_math_cup",
-  "video": "E:\\Anti-short\\renders\\ep120_math_cup.mp4",
+  "episode": "ep120_move_the_whole_stack",
+  "video": "E:\\Anti-short\\renders\\ep222_move_the_whole_stack.mp4",
   "mode": "draft",
   "schedule_at": null,
-  "thumbnail_headline": "MATH CUP\nQF M1",
+  "thumbnail_headline": "MOVE THE\nWHOLE STACK",
   "youtube": {
-    "title": "Math Cup Quarterfinal #1: Huge Ball Rain vs Glass! 💥 #simulation #satisfying #shorts",
-    "description": "Math Cup — Quarterfinal (Pt. 1/2) (Ep 13/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nPick your side before the first drop — did your formula shatter the glass first? Comment below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Move The Whole Stack: Strangely Satisfying Coded Physics! ✨ #oddlysatisfying #simulation #shorts",
+    "description": "Move The Whole Stack: Pure coded physics simulation — watch every piece fall into place!\n\nThree places, five round plates made of balls. The whole stack has to move from one place to another. Only one plate at a time, and a bigger plate may never lie on a smaller one. There is no shorter way than 31 moves. This is that way. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep222_move_the_whole_stack.py.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#movethewholestack #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -15,12 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "math cup",
-      "glass break",
-      "satisfying destruction",
-      "battle simulation",
-      "who wins",
-      "vs simulation",
+      "move the whole stack",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -29,19 +28,18 @@
       "coded simulation",
       "asmr",
       "relaxing",
-      "satisfying animation",
-      "dropping balls"
+      "satisfying animation"
     ],
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Math Cup — Quarterfinal (Pt. 1/2) (Ep 13/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nPick your side before the first drop — did your formula shatter the glass first? Comment below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Move The Whole Stack: Pure coded physics simulation — watch every piece fall into place!\n\nThree places, five round plates made of balls. The whole stack has to move from one place to another. Only one plate at a time, and a bigger plate may never lie on a smaller one. There is no shorter way than 31 moves. This is that way. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep222_move_the_whole_stack.py.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#movethewholestack #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Math Cup — Quarterfinal (Pt. 1/2) (Ep 13/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nPick your side before the first drop — did your formula shatter the glass first? Comment below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Move The Whole Stack: Pure coded physics simulation — watch every piece fall into place!\n\nThree places, five round plates made of balls. The whole stack has to move from one place to another. Only one plate at a time, and a bigger plate may never lie on a smaller one. There is no shorter way than 31 moves. This is that way. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep222_move_the_whole_stack.py.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#movethewholestack #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Math Cup Quarterfinal (Pt. 1/2): Two formulas drop real balls on the same beat — who breaks the glass first? Pick your side before the first drop — did your formula shatter… #satisfying #simulation #physics #loop",
+    "caption": "Move The Whole Stack: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
   }
 }

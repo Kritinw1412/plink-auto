@@ -1,11 +1,12 @@
 {
-  "episode": "ep79_good_dog",
-  "video": "E:\\Anti-short\\renders\\ep79_good_dog.mp4",
+  "episode": "ep79_all_the_way_in",
+  "video": "E:\\Anti-short\\renders\\ep181_all_the_way_in.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "ALL THE\nWAY IN",
   "youtube": {
-    "title": "Can It Beat Good Dog on Pure Physics? 🔥 #simulation #satisfying #loop",
-    "description": "Good Dog: Pure seeded physics from start to finish — who finishes first?\n\n25 sheep on one meadow, all solid. A sheep grazes, stays near the others and runs from the dog when it comes too close.\n\nPick your lane or contender before the drop — did they win? Comment below!\n\n#gooddog #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "All The Way In: Can You Watch Without Blinking? 🔥 #oddlysatisfying #physics #shorts",
+    "description": "All The Way In: Pure coded physics simulation — watch every piece fall into place!\n\nThirteen screws stand in thirteen holes. A screw can only go down by turning: one full turn, one thread deeper. They start quickly, get harder to turn near the end, and stop when the head sits flat on the plate. All bands of color meet when the last head is down. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#allthewayin #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "good dog",
-      "marble race",
-      "physics race",
-      "race simulation",
-      "satisfying race",
+      "all the way in",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Good Dog: Pure seeded physics from start to finish — who finishes first?\n\n25 sheep on one meadow, all solid. A sheep grazes, stays near the others and runs from the dog when it comes too close.\n\nPick your lane or contender before the drop — did they win? Comment below!\n\n#gooddog #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "All The Way In: Pure coded physics simulation — watch every piece fall into place!\n\nThirteen screws stand in thirteen holes. A screw can only go down by turning: one full turn, one thread deeper. They start quickly, get harder to turn near the end, and stop when the head sits flat on the plate. All bands of color meet when the last head is down. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#allthewayin #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Good Dog: Pure seeded physics from start to finish — who finishes first?\n\n25 sheep on one meadow, all solid. A sheep grazes, stays near the others and runs from the dog when it comes too close.\n\nPick your lane or contender before the drop — did they win? Comment below!\n\n#gooddog #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "All The Way In: Pure coded physics simulation — watch every piece fall into place!\n\nThirteen screws stand in thirteen holes. A screw can only go down by turning: one full turn, one thread deeper. They start quickly, get harder to turn near the end, and stop when the head sits flat on the plate. All bands of color meet when the last head is down. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#allthewayin #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Good Dog: Pure seeded physics from start to finish — who finishes first? Pick your lane or contender before the drop — did they win? Comment below! #satisfying #simulation #physics #loop",
+    "caption": "All The Way In: Pure coded physics simulation — watch every piece fall into place! Which second gave your brain the biggest dopamine hit? Tell us below. #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "GOOD DOG"
+  }
 }

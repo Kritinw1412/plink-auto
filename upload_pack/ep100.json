@@ -1,11 +1,12 @@
 {
-  "episode": "ep100_100_steps",
-  "video": "E:\\Anti-short\\renders\\ep100_100_steps.mp4",
+  "episode": "ep100_trade_with_your_neighbor",
+  "video": "E:\\Anti-short\\renders\\ep202_trade_with_your_neighbor.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "TRADE WITH\nYOUR NEIGHBOR",
   "youtube": {
-    "title": "Can 100 Steps Really Hit Perfection? ⚡ #simulation #satisfying #loop",
-    "description": "100 Steps: One simple physics rule creates a surprisingly hypnotic payoff.\n\nA spring walks down one hundred steps, one flip at a time. No two steps are the same: every depth and every height is seeded.\n\nWait for the final second — did you catch the loop? Tell us in the comments.\n\n#100steps #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Trade With Your: Strangely Satisfying Coded Physics! ✨ #oddlysatisfying #simulation #shorts",
+    "description": "Trade With Your Neighbor: Pure coded physics simulation — watch every piece fall into place!\n\n912 balls on a barrel, all mixed up. A ball may only trade places with the ball next to it. First the pairs above each other: they trade if that is the right way round. Then the pairs side by side. No ball knows the picture. Every single trade is a correct one, and when no pair wants to trade any more the picture is there.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#tradewithyourneighbo #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "100 steps",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "trade with your neighbor",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "100 Steps: One simple physics rule creates a surprisingly hypnotic payoff.\n\nA spring walks down one hundred steps, one flip at a time. No two steps are the same: every depth and every height is seeded.\n\nWait for the final second — did you catch the loop? Tell us in the comments.\n\n#100steps #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Trade With Your Neighbor: Pure coded physics simulation — watch every piece fall into place!\n\n912 balls on a barrel, all mixed up. A ball may only trade places with the ball next to it. First the pairs above each other: they trade if that is the right way round. Then the pairs side by side. No ball knows the picture. Every single trade is a correct one, and when no pair wants to trade any more the picture is there.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#tradewithyourneighbo #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "100 Steps: One simple physics rule creates a surprisingly hypnotic payoff.\n\nA spring walks down one hundred steps, one flip at a time. No two steps are the same: every depth and every height is seeded.\n\nWait for the final second — did you catch the loop? Tell us in the comments.\n\n#100steps #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Trade With Your Neighbor: Pure coded physics simulation — watch every piece fall into place!\n\n912 balls on a barrel, all mixed up. A ball may only trade places with the ball next to it. First the pairs above each other: they trade if that is the right way round. Then the pairs side by side. No ball knows the picture. Every single trade is a correct one, and when no pair wants to trade any more the picture is there.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#tradewithyourneighbo #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "100 Steps: One simple physics rule creates a surprisingly hypnotic payoff. Wait for the final second — did you catch the loop? Tell us in the comments. #satisfying #simulation #physics #loop",
+    "caption": "Trade With Your Neighbor: Pure coded physics simulation — watch every piece fall into place! Which second gave your brain the biggest dopamine hit? Tell us below. #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "100 STEPS"
+  }
 }

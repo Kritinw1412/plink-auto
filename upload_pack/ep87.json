@@ -1,11 +1,12 @@
 {
-  "episode": "ep87_the_big_one",
-  "video": "E:\\Anti-short\\renders\\ep87_the_big_one.mp4",
+  "episode": "ep87_let_it_overflow",
+  "video": "E:\\Anti-short\\renders\\ep189_let_it_overflow.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "LET\nIT OVERFLOW",
   "youtube": {
-    "title": "The Big One: Oddly Satisfying Chaos in Motion! 🧠 #physics #simulation #shorts",
-    "description": "The Big One: Real equations, zero fakes — watch order emerge from motion.\n\nOne small boat, one line, one very big fish. The line is a spring that snaps at 100 percent. The fish swims away in seeded bursts. Every burst costs it strength, every rest gives a little back.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#thebigone #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Let It Overflow: Can You Watch Without Blinking? 😱 #oddlysatisfying #physics #shorts",
+    "description": "Let It Overflow: Pure coded physics simulation — watch every piece fall into place!\n\n20 cups in a tower of four floors. Balls are poured into the top cup only. A cup holds 13 balls. What does not fit any more jumps over the rim into a cup below. So the floors fill one after the other, and the last cup in the last corner is full at the very end. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#letitoverflow #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "the big one",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "let it overflow",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "The Big One: Real equations, zero fakes — watch order emerge from motion.\n\nOne small boat, one line, one very big fish. The line is a spring that snaps at 100 percent. The fish swims away in seeded bursts. Every burst costs it strength, every rest gives a little back.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#thebigone #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Let It Overflow: Pure coded physics simulation — watch every piece fall into place!\n\n20 cups in a tower of four floors. Balls are poured into the top cup only. A cup holds 13 balls. What does not fit any more jumps over the rim into a cup below. So the floors fill one after the other, and the last cup in the last corner is full at the very end. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#letitoverflow #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "The Big One: Real equations, zero fakes — watch order emerge from motion.\n\nOne small boat, one line, one very big fish. The line is a spring that snaps at 100 percent. The fish swims away in seeded bursts. Every burst costs it strength, every rest gives a little back.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#thebigone #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Let It Overflow: Pure coded physics simulation — watch every piece fall into place!\n\n20 cups in a tower of four floors. Balls are poured into the top cup only. A cup holds 13 balls. What does not fit any more jumps over the rim into a cup below. So the floors fill one after the other, and the last cup in the last corner is full at the very end. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#letitoverflow #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "The Big One: Real equations, zero fakes — watch order emerge from motion. Pause your guess at 0:30 — did you predict the final pattern? Comment below! #satisfying #simulation #physics #loop",
+    "caption": "Let It Overflow: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "THE\nBIG ONE"
+  }
 }

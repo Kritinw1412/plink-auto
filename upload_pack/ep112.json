@@ -1,12 +1,12 @@
 {
-  "episode": "ep112_math_cup",
-  "video": "E:\\Anti-short\\renders\\ep112_math_cup.mp4",
+  "episode": "ep112_one_plane",
+  "video": "E:\\Anti-short\\renders\\ep214_one_plane.mp4",
   "mode": "draft",
   "schedule_at": null,
-  "thumbnail_headline": "MATH CUP\nR32 M5",
+  "thumbnail_headline": "ONE PLANE",
   "youtube": {
-    "title": "Math Cup R32 #5: Pick Your Math Team Before 0:05! 🏆 #simulation #physics #shorts",
-    "description": "Math Cup — Round of 32 (Pt. 5/8) (Ep 5/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nPick your side before the first drop — did your formula shatter the glass first? Comment below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "One Plane: Strangely Satisfying Coded Physics! 😱 #oddlysatisfying #simulation #shorts",
+    "description": "One Plane: Pure coded physics simulation — watch every piece fall into place!\n\nEleven rings, one inside the other. Each one tumbles around its own axis. A ring that comes to rest clicks into the plane of the rings that rest already, and stays there. The smallest one goes first, the biggest one last. Then there is only one flat disc. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep214_one_plane.py.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#oneplane #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -15,12 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "math cup",
-      "glass break",
-      "satisfying destruction",
-      "battle simulation",
-      "who wins",
-      "vs simulation",
+      "one plane",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -29,19 +28,18 @@
       "coded simulation",
       "asmr",
       "relaxing",
-      "satisfying animation",
-      "dropping balls"
+      "satisfying animation"
     ],
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Math Cup — Round of 32 (Pt. 5/8) (Ep 5/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nPick your side before the first drop — did your formula shatter the glass first? Comment below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "One Plane: Pure coded physics simulation — watch every piece fall into place!\n\nEleven rings, one inside the other. Each one tumbles around its own axis. A ring that comes to rest clicks into the plane of the rings that rest already, and stays there. The smallest one goes first, the biggest one last. Then there is only one flat disc. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep214_one_plane.py.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#oneplane #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Math Cup — Round of 32 (Pt. 5/8) (Ep 5/16): Two counting formulas drop real balls on the same beat until one shatters the numbered glass!\n\nEvery ball is one real ball obeying honest gravity and collision physics. Each drop adds as many balls as that formula says, chipping the counter on the glass down to zero with zero cheats.\n\nPick your side before the first drop — did your formula shatter the glass first? Comment below!\n\n#mathcup #glassbreak #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "One Plane: Pure coded physics simulation — watch every piece fall into place!\n\nEleven rings, one inside the other. Each one tumbles around its own axis. A ring that comes to rest clicks into the plane of the rings that rest already, and stays there. The smallest one goes first, the biggest one last. Then there is only one flat disc. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH. Run: python ep214_one_plane.py.\n\nWhich second gave your brain the biggest dopamine hit? Tell us below.\n\n#oneplane #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Math Cup Round of 32 (Pt. 5/8): Two formulas drop real balls on the same beat — who breaks the glass first? Pick your side before the first drop — did your formula shatter… #satisfying #simulation #physics #loop",
+    "caption": "One Plane: Pure coded physics simulation — watch every piece fall into place! Which second gave your brain the biggest dopamine hit? Tell us below. #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
   }
 }

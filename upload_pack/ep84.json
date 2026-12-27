@@ -1,11 +1,12 @@
 {
-  "episode": "ep84_strike",
-  "video": "E:\\Anti-short\\renders\\ep84_strike.mp4",
+  "episode": "ep84_open_the_fan",
+  "video": "E:\\Anti-short\\renders\\ep186_open_the_fan.mp4",
   "mode": "draft",
   "schedule_at": null,
+  "thumbnail_headline": "OPEN\nTHE FAN",
   "youtube": {
-    "title": "Can Strike Really Hit Perfection? ⚡ #simulation #satisfying #loop",
-    "description": "Strike: One simple physics rule creates a surprisingly hypnotic payoff.\n\nTen pins, one ball, seen from above. Real pushes: the ball is heavy, the pins are light, everything that touches bounces. Every throw aims at the same spot.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#strike #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
+    "title": "Open The Fan: Strangely Satisfying Coded Physics! 🔥 #oddlysatisfying #simulation #shorts",
+    "description": "Open The Fan: Pure coded physics simulation — watch every piece fall into place!\n\n34 bars on one axis, 17 balls each. A bar can only turn, it cannot move up or down. A turn starts at the lowest bar. Every bar pulls the next one along as soon as it is one notch ahead. After every pull the bars stand open a bit wider, until they go all the way round, notch by notch. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#openthefan #satisfying #simulation #physics #oddlysatisfying #loop #shorts",
     "tags": [
       "physics",
       "simulation",
@@ -14,11 +15,11 @@
       "shorts",
       "plink",
       "oddly satisfying",
-      "strike",
-      "bouncing ball",
-      "gravity simulation",
-      "elastic collision",
-      "pendulum physics",
+      "open the fan",
+      "satisfying 3d",
+      "oddly satisfying video",
+      "procedural art",
+      "visual asmr",
       "physics simulation",
       "satisfying simulation",
       "satisfying loop",
@@ -32,14 +33,13 @@
     "category_id": "24"
   },
   "facebook": {
-    "caption": "Strike: One simple physics rule creates a surprisingly hypnotic payoff.\n\nTen pins, one ball, seen from above. Real pushes: the ball is heavy, the pins are light, everything that touches bounces. Every throw aims at the same spot.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#strike #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Open The Fan: Pure coded physics simulation — watch every piece fall into place!\n\n34 bars on one axis, 17 balls each. A bar can only turn, it cannot move up or down. A turn starts at the lowest bar. Every bar pulls the next one along as soon as it is one notch ahead. After every pull the bars stand open a bit wider, until they go all the way round, notch by notch. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#openthefan #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "instagram": {
-    "caption": "Strike: One simple physics rule creates a surprisingly hypnotic payoff.\n\nTen pins, one ball, seen from above. Real pushes: the ball is heavy, the pins are light, everything that touches bounces. Every throw aims at the same spot.\n\nPause your guess at 0:30 — did you predict the final pattern? Comment below!\n\n#strike #satisfying #simulation #physics #oddlysatisfying #loop #reels"
+    "caption": "Open The Fan: Pure coded physics simulation — watch every piece fall into place!\n\n34 bars on one axis, 17 balls each. A bar can only turn, it cannot move up or down. A turn starts at the lowest bar. Every bar pulls the next one along as soon as it is one notch ahead. After every pull the bars stand open a bit wider, until they go all the way round, notch by notch. Needs: python 3.8+, numpy, opencv-python, pillow, ffmpeg on PATH.\n\nRate the satisfaction from 1 to 10 in the comments!\n\n#openthefan #satisfying #simulation #physics #oddlysatisfying #loop #reels"
   },
   "tiktok": {
-    "caption": "Strike: One simple physics rule creates a surprisingly hypnotic payoff. Pause your guess at 0:30 — did you predict the final pattern? Comment below! #satisfying #simulation #physics #loop",
+    "caption": "Open The Fan: Pure coded physics simulation — watch every piece fall into place! Rate the satisfaction from 1 to 10 in the comments! #satisfying #simulation #physics #loop",
     "privacy_level": "SELF_ONLY"
-  },
-  "thumbnail_headline": "STRIKE"
+  }
 }
