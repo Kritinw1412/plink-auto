@@ -12,7 +12,29 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-27T09:00:00+07:00",
-      "status": "pending"
+      "status": "partial",
+      "results": {
+        "fb": {
+          "ok": true,
+          "video_id": "2761120854343676",
+          "state": "PUBLISHED",
+          "response": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122100989823597356"
+          }
+        },
+        "ig": {
+          "ok": true,
+          "media_id": "18040742330665843",
+          "state": "PUBLISHED"
+        },
+        "tt": {
+          "ok": false,
+          "error": "TikTok init failed (401): {\"data\":{},\"error\":{\"code\":\"access_token_invalid\",\"message\":\"The access token is invalid or not found in the request.\",\"log_id\":\"20261227101908FDFBE4C121BE9C3B32B3\"}}"
+        }
+      },
+      "ran_at": "2026-12-27T02:17:53Z"
     },
     {
       "id": "ep03",

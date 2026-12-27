@@ -45,6 +45,21 @@
           "url": "https://youtube.com/shorts/F5AcLWocrsA",
           "sha256": "a3476f290326d6827ab9a24fc9d20a2a3f71fb22b125949359f58f664e1a95f4",
           "uploaded_at": "2026-12-25"
+        },
+        "fb": {
+          "state": "PUBLISHED",
+          "id": "2761120854343676",
+          "url": null,
+          "sha256": "a3476f290326d6827ab9a24fc9d20a2a3f71fb22b125949359f58f664e1a95f4",
+          "uploaded_at": "2026-12-27T02:18:05Z",
+          "post_id": "122100989823597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "18040742330665843",
+          "url": null,
+          "sha256": "a3476f290326d6827ab9a24fc9d20a2a3f71fb22b125949359f58f664e1a95f4",
+          "uploaded_at": "2026-12-27T02:19:07Z"
         }
       }
     },
