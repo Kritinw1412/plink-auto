@@ -73,7 +73,30 @@
     "ep03_hex_break": {
       "video": "renders/ep03_hex_break.mp4",
       "sha256": "e9e8b38269a7f007923459f466ba2f608dbdea85e9dfcd372726588ff062e059",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "public",
+          "id": "MZcW3nwGmDY",
+          "url": "https://youtube.com/shorts/MZcW3nwGmDY",
+          "sha256": "e9e8b38269a7f007923459f466ba2f608dbdea85e9dfcd372726588ff062e059",
+          "uploaded_at": "2026-12-27T14:35:33Z"
+        },
+        "fb": {
+          "state": "PUBLISHED",
+          "id": "1700778238103698",
+          "url": null,
+          "sha256": "e9e8b38269a7f007923459f466ba2f608dbdea85e9dfcd372726588ff062e059",
+          "uploaded_at": "2026-12-27T14:35:41Z",
+          "post_id": "122101591647597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "18223816213314978",
+          "url": null,
+          "sha256": "e9e8b38269a7f007923459f466ba2f608dbdea85e9dfcd372726588ff062e059",
+          "uploaded_at": "2026-12-27T14:37:24Z"
+        }
+      }
     },
     "ep04_gravity_slingshot": {
       "video": "renders/ep04_gravity_slingshot.mp4",

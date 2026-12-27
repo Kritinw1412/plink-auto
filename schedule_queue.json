@@ -80,7 +80,31 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-27T20:00:00+07:00",
-      "status": "pending"
+      "status": "done",
+      "results": {
+        "yt": {
+          "ok": true,
+          "video_id": "MZcW3nwGmDY",
+          "url": "https://youtube.com/shorts/MZcW3nwGmDY",
+          "status": "public"
+        },
+        "fb": {
+          "ok": true,
+          "video_id": "1700778238103698",
+          "state": "PUBLISHED",
+          "response": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122101591647597356"
+          }
+        },
+        "ig": {
+          "ok": true,
+          "media_id": "18223816213314978",
+          "state": "PUBLISHED"
+        }
+      },
+      "ran_at": "2026-12-27T14:35:25Z"
     },
     {
       "id": "ep04",
