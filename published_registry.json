@@ -60,6 +60,13 @@
           "url": null,
           "sha256": "a3476f290326d6827ab9a24fc9d20a2a3f71fb22b125949359f58f664e1a95f4",
           "uploaded_at": "2026-12-27T02:19:07Z"
+        },
+        "tt": {
+          "state": "INBOX_DRAFT",
+          "id": "v_inbox_file~v2.7723852091000670209",
+          "url": null,
+          "sha256": "a3476f290326d6827ab9a24fc9d20a2a3f71fb22b125949359f58f664e1a95f4",
+          "uploaded_at": "2026-12-27T05:31:25Z"
         }
       }
     },

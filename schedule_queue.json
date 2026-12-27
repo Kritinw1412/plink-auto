@@ -12,7 +12,7 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-27T09:00:00+07:00",
-      "status": "partial",
+      "status": "done",
       "results": {
         "fb": {
           "ok": true,
@@ -30,8 +30,9 @@
           "state": "PUBLISHED"
         },
         "tt": {
-          "ok": false,
-          "error": "TikTok init failed (401): {\"data\":{},\"error\":{\"code\":\"access_token_invalid\",\"message\":\"The access token is invalid or not found in the request.\",\"log_id\":\"20261227101908FDFBE4C121BE9C3B32B3\"}}"
+          "ok": true,
+          "publish_id": "v_inbox_file~v2.7723852091000670209",
+          "mode": "INBOX_DRAFT"
         }
       },
       "ran_at": "2026-12-27T02:17:53Z"
