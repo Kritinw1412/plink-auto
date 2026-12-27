@@ -52,40 +52,22 @@
       "results": {
         "fb": {
           "ok": true,
-          "skipped_duplicate": true,
-          "existing": {
-            "state": "DRAFT",
-            "id": "2633206287172014",
-            "post_id": "122099503149597356",
-            "url": null,
-            "sha256": "ea8409333bd880ffe96326bb4114db97d0060597fc7bc0f043871bfd73a21827",
-            "uploaded_at": "2026-12-25"
-          }
+          "video_id": "2609276522902568",
+          "post_id": "122101111227597356",
+          "state": "PUBLISHED"
         },
         "ig": {
           "ok": true,
-          "skipped_duplicate": true,
-          "existing": {
-            "state": "READY_CONTAINER_NOT_PUBLISHED",
-            "id": "17914978566377529",
-            "url": null,
-            "sha256": "ea8409333bd880ffe96326bb4114db97d0060597fc7bc0f043871bfd73a21827",
-            "uploaded_at": "2026-12-25T17:45:24Z"
-          }
+          "media_id": "18160326451535250",
+          "state": "PUBLISHED"
         },
         "tt": {
           "ok": true,
-          "skipped_duplicate": true,
-          "existing": {
-            "state": "INBOX_DRAFT",
-            "id": "v_inbox_file~v2.7723232098156529716",
-            "url": null,
-            "sha256": "ea8409333bd880ffe96326bb4114db97d0060597fc7bc0f043871bfd73a21827",
-            "uploaded_at": "2026-12-25"
-          }
+          "publish_id": "v_inbox_file~v2.7723853820840790068",
+          "mode": "INBOX_DRAFT"
         }
       },
-      "ran_at": "2026-12-27T05:32:31Z"
+      "ran_at": "2026-12-27T05:39:10Z"
     },
     {
       "id": "ep03",
