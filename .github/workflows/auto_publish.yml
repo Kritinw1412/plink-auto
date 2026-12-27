@@ -2,8 +2,9 @@ name: Anti-Short Cloud Auto Publisher
 
 on:
   schedule:
-    # Runs every 30 minutes automatically (PC can stay completely OFF)
-    - cron: '*/30 * * * *'
+    # Targeted slot crons (UTC -> GMT+7: 08:05/08:35, 12:05/12:35, 20:05/20:35, 01:05/01:35)
+    - cron: '5 1,5,13,18 * * *'
+    - cron: '35 1,5,13,18 * * *'
   workflow_dispatch:
 
 permissions:
