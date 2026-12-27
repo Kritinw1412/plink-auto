@@ -101,7 +101,30 @@
     "ep04_gravity_slingshot": {
       "video": "renders/ep04_gravity_slingshot.mp4",
       "sha256": "34abc474a82a01f15b80dbc0aa152160f4c4ce508dcde28ca6e2aef89e7de745",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "public",
+          "id": "iHPK9-BYNl4",
+          "url": "https://youtube.com/shorts/iHPK9-BYNl4",
+          "sha256": "34abc474a82a01f15b80dbc0aa152160f4c4ce508dcde28ca6e2aef89e7de745",
+          "uploaded_at": "2026-12-27T22:00:17Z"
+        },
+        "fb": {
+          "state": "PUBLISHED",
+          "id": "1196501176215781",
+          "url": null,
+          "sha256": "34abc474a82a01f15b80dbc0aa152160f4c4ce508dcde28ca6e2aef89e7de745",
+          "uploaded_at": "2026-12-27T22:00:26Z",
+          "post_id": "122101925709597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "18064280321558122",
+          "url": null,
+          "sha256": "34abc474a82a01f15b80dbc0aa152160f4c4ce508dcde28ca6e2aef89e7de745",
+          "uploaded_at": "2026-12-27T22:01:22Z"
+        }
+      }
     },
     "ep05_growing_orb": {
       "video": "renders/ep05_growing_orb.mp4",

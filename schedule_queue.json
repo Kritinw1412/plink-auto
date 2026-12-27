@@ -117,7 +117,31 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-28T01:00:00+07:00",
-      "status": "pending"
+      "status": "done",
+      "results": {
+        "yt": {
+          "ok": true,
+          "video_id": "iHPK9-BYNl4",
+          "url": "https://youtube.com/shorts/iHPK9-BYNl4",
+          "status": "public"
+        },
+        "fb": {
+          "ok": true,
+          "video_id": "1196501176215781",
+          "state": "PUBLISHED",
+          "response": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122101925709597356"
+          }
+        },
+        "ig": {
+          "ok": true,
+          "media_id": "18064280321558122",
+          "state": "PUBLISHED"
+        }
+      },
+      "ran_at": "2026-12-27T22:00:08Z"
     },
     {
       "id": "ep05",
