@@ -617,6 +617,66 @@
       "video": "renders/ep108_math_cup.mp4",
       "sha256": "c421c87f4aa03f9cf192486f4292e25c51518c0386da189a49c97cbe6b8c729d",
       "platforms": {}
+    },
+    "ep109_math_cup": {
+      "sha256": "1a92d73ccb2b153f11d35132e00421cd8f945d2efa5f4a7217768d2a4f955503",
+      "platforms": {}
+    },
+    "ep110_math_cup": {
+      "sha256": "ecd472e89421a305413407c453ff9066510ab4ce16173eee342f856eb92e4d57",
+      "platforms": {}
+    },
+    "ep111_math_cup": {
+      "sha256": "cbe45a342f09843e2707aa82da752bf43e9e13adc4731c53a24f3d5d590e08a4",
+      "platforms": {}
+    },
+    "ep112_math_cup": {
+      "sha256": "d8a3337c5e164bbabf9b1db860bb236693db8563451f498d5c8ce051db206213",
+      "platforms": {}
+    },
+    "ep113_math_cup": {
+      "sha256": "c617510807626540df1b58625d8487161aa1ce96e0e4e8569a1cde95ebf1f931",
+      "platforms": {}
+    },
+    "ep114_math_cup": {
+      "sha256": "e32d283d8315ea2beec2ea4c2b79020885a218747c09e6042c2edf906cb885de",
+      "platforms": {}
+    },
+    "ep115_math_cup": {
+      "sha256": "56507484c42445e87ff099a6e6df27399d440267fb3fe15b2798ccc7b2204df2",
+      "platforms": {}
+    },
+    "ep116_math_cup": {
+      "sha256": "5588052ce7a2c720e8639e747d1908dec3b77568fb1aabf988b0e892e624829d",
+      "platforms": {}
+    },
+    "ep117_math_cup": {
+      "sha256": "a8d88db0a86d769de773d94185c6a695ce299ca6891709565149299455197c97",
+      "platforms": {}
+    },
+    "ep118_math_cup": {
+      "sha256": "5d60c0a355c95ecb8c53fb601c9beeeb0d7efb78e8aeedddc9d236634255e605",
+      "platforms": {}
+    },
+    "ep119_math_cup": {
+      "sha256": "e2287008c2c69d04ff229a412258653405593c6d2d7bcb1b66ac6baf0a9e1cca",
+      "platforms": {}
+    },
+    "ep120_math_cup": {
+      "sha256": "e16685593512bc3acc2b65f2654a180d5acd98a1c83b6a86c6cf755681711f30",
+      "platforms": {}
+    },
+    "ep121_math_cup": {
+      "sha256": "5f40fa2be0c64884f41aaf9c666f08cb704967e670106fbfd353d1a1d4ea6360",
+      "platforms": {}
+    },
+    "ep122_math_cup": {
+      "sha256": "2ccc846bfac3c321714e0cccb901171fb0e2ecb8448817a4b5503eed58a65ad6",
+      "platforms": {}
+    },
+    "ep123_math_cup": {
+      "sha256": "911b13ce56fd3fa1b7eb5cf8dd17345fc289c63cd8491fd8a6ac6459afcf338b",
+      "platforms": {}
     }
   }
 }
