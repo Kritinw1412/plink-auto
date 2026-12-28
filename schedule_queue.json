@@ -228,7 +228,31 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-28T20:00:00+07:00",
-      "status": "pending"
+      "status": "done",
+      "results": {
+        "yt": {
+          "ok": true,
+          "video_id": "qXj_6iF_mtM",
+          "url": "https://youtube.com/shorts/qXj_6iF_mtM",
+          "status": "public"
+        },
+        "fb": {
+          "ok": true,
+          "video_id": "3055082351527156",
+          "state": "PUBLISHED",
+          "response": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122102957187597356"
+          }
+        },
+        "ig": {
+          "ok": true,
+          "media_id": "17925605301464035",
+          "state": "PUBLISHED"
+        }
+      },
+      "ran_at": "2026-12-28T23:16:50Z"
     },
     {
       "id": "ep08",
@@ -241,7 +265,29 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-29T01:00:00+07:00",
-      "status": "pending"
+      "status": "partial",
+      "results": {
+        "yt": {
+          "ok": false,
+          "error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'locationType': 'other'}]\">"
+        },
+        "fb": {
+          "ok": true,
+          "video_id": "1250296057663041",
+          "state": "PUBLISHED",
+          "response": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122102958471597356"
+          }
+        },
+        "ig": {
+          "ok": true,
+          "media_id": "17987944112908087",
+          "state": "PUBLISHED"
+        }
+      },
+      "ran_at": "2026-12-28T23:16:50Z"
     },
     {
       "id": "ep09",
