@@ -154,7 +154,31 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-28T08:00:00+07:00",
-      "status": "pending"
+      "status": "done",
+      "results": {
+        "yt": {
+          "ok": true,
+          "video_id": "tIaIVPC6BT4",
+          "url": "https://youtube.com/shorts/tIaIVPC6BT4",
+          "status": "public"
+        },
+        "fb": {
+          "ok": true,
+          "video_id": "1156222377313675",
+          "state": "PUBLISHED",
+          "response": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122102274897597356"
+          }
+        },
+        "ig": {
+          "ok": true,
+          "media_id": "18159523573538614",
+          "state": "PUBLISHED"
+        }
+      },
+      "ran_at": "2026-12-28T07:53:44Z"
     },
     {
       "id": "ep06",
@@ -167,7 +191,31 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-28T12:00:00+07:00",
-      "status": "pending"
+      "status": "done",
+      "results": {
+        "yt": {
+          "ok": true,
+          "video_id": "BMyHygQqGAo",
+          "url": "https://youtube.com/shorts/BMyHygQqGAo",
+          "status": "public"
+        },
+        "fb": {
+          "ok": true,
+          "video_id": "42281086484823400",
+          "state": "PUBLISHED",
+          "response": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122102276247597356"
+          }
+        },
+        "ig": {
+          "ok": true,
+          "media_id": "17918452932482634",
+          "state": "PUBLISHED"
+        }
+      },
+      "ran_at": "2026-12-28T07:53:44Z"
     },
     {
       "id": "ep07",

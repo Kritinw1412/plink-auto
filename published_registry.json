@@ -129,12 +129,58 @@
     "ep05_growing_orb": {
       "video": "renders/ep05_growing_orb.mp4",
       "sha256": "bdb25d3e8410a0f8f71493c8349c404df8e8cad818eb3d7cd424d12cf1411528",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "public",
+          "id": "tIaIVPC6BT4",
+          "url": "https://youtube.com/shorts/tIaIVPC6BT4",
+          "sha256": "bdb25d3e8410a0f8f71493c8349c404df8e8cad818eb3d7cd424d12cf1411528",
+          "uploaded_at": "2026-12-28T07:53:53Z"
+        },
+        "fb": {
+          "state": "PUBLISHED",
+          "id": "1156222377313675",
+          "url": null,
+          "sha256": "bdb25d3e8410a0f8f71493c8349c404df8e8cad818eb3d7cd424d12cf1411528",
+          "uploaded_at": "2026-12-28T07:54:01Z",
+          "post_id": "122102274897597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "18159523573538614",
+          "url": null,
+          "sha256": "bdb25d3e8410a0f8f71493c8349c404df8e8cad818eb3d7cd424d12cf1411528",
+          "uploaded_at": "2026-12-28T07:55:25Z"
+        }
+      }
     },
     "ep06_laser_splitter": {
       "video": "renders/ep06_laser_splitter.mp4",
       "sha256": "128adc705aa62b8a5a4b4e3ff354072c9b330043ac7a24380cc9d5c644e325b2",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "public",
+          "id": "BMyHygQqGAo",
+          "url": "https://youtube.com/shorts/BMyHygQqGAo",
+          "sha256": "128adc705aa62b8a5a4b4e3ff354072c9b330043ac7a24380cc9d5c644e325b2",
+          "uploaded_at": "2026-12-28T07:55:36Z"
+        },
+        "fb": {
+          "state": "PUBLISHED",
+          "id": "42281086484823400",
+          "url": null,
+          "sha256": "128adc705aa62b8a5a4b4e3ff354072c9b330043ac7a24380cc9d5c644e325b2",
+          "uploaded_at": "2026-12-28T07:55:45Z",
+          "post_id": "122102276247597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "17918452932482634",
+          "url": null,
+          "sha256": "128adc705aa62b8a5a4b4e3ff354072c9b330043ac7a24380cc9d5c644e325b2",
+          "uploaded_at": "2026-12-28T07:56:47Z"
+        }
+      }
     },
     "ep07_prism_slicer": {
       "video": "renders/ep07_prism_slicer.mp4",
