@@ -374,7 +374,31 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-29T20:00:00+07:00",
-      "status": "pending"
+      "status": "done",
+      "results": {
+        "yt": {
+          "ok": true,
+          "video_id": "PvdUAyKGEFc",
+          "url": "https://youtube.com/shorts/PvdUAyKGEFc",
+          "status": "public"
+        },
+        "fb": {
+          "ok": true,
+          "video_id": "2010201549940299",
+          "state": "PUBLISHED",
+          "response": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122104004337597356"
+          }
+        },
+        "ig": {
+          "ok": true,
+          "media_id": "18121076405111695",
+          "state": "PUBLISHED"
+        }
+      },
+      "ran_at": "2026-12-29T20:41:03Z"
     },
     {
       "id": "ep12",
@@ -387,7 +411,31 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-30T01:00:00+07:00",
-      "status": "pending"
+      "status": "done",
+      "results": {
+        "yt": {
+          "ok": true,
+          "video_id": "mZRmg8DdEB0",
+          "url": "https://youtube.com/shorts/mZRmg8DdEB0",
+          "status": "public"
+        },
+        "fb": {
+          "ok": true,
+          "video_id": "1701139614846913",
+          "state": "PUBLISHED",
+          "response": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122104005795597356"
+          }
+        },
+        "ig": {
+          "ok": true,
+          "media_id": "18412414681202363",
+          "state": "PUBLISHED"
+        }
+      },
+      "ran_at": "2026-12-29T20:41:03Z"
     },
     {
       "id": "ep13",

@@ -335,7 +335,30 @@
     "ep11_last_string": {
       "video": "renders/ep11_last_string.mp4",
       "sha256": "9fbb7ada088246e8cfce20b1c0509374fecaf83256808a2f828d46e5f902a237",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "public",
+          "id": "PvdUAyKGEFc",
+          "url": "https://youtube.com/shorts/PvdUAyKGEFc",
+          "sha256": "9fbb7ada088246e8cfce20b1c0509374fecaf83256808a2f828d46e5f902a237",
+          "uploaded_at": "2026-12-29T20:41:13Z"
+        },
+        "fb": {
+          "state": "PUBLISHED",
+          "id": "2010201549940299",
+          "url": null,
+          "sha256": "9fbb7ada088246e8cfce20b1c0509374fecaf83256808a2f828d46e5f902a237",
+          "uploaded_at": "2026-12-29T20:41:23Z",
+          "post_id": "122104004337597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "18121076405111695",
+          "url": null,
+          "sha256": "9fbb7ada088246e8cfce20b1c0509374fecaf83256808a2f828d46e5f902a237",
+          "uploaded_at": "2026-12-29T20:42:56Z"
+        }
+      }
     },
     "ep12_lane_race": {
       "video": "renders/ep12_lane_race.mp4",
@@ -864,7 +887,31 @@
     },
     "ep12_gravity_maze": {
       "sha256": "7ad31ccc962b0a35ba7a60dbb58c7932018e9a4d569cde4527374e531a6692b6",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "public",
+          "id": "mZRmg8DdEB0",
+          "url": "https://youtube.com/shorts/mZRmg8DdEB0",
+          "sha256": "7ad31ccc962b0a35ba7a60dbb58c7932018e9a4d569cde4527374e531a6692b6",
+          "uploaded_at": "2026-12-29T20:43:07Z"
+        },
+        "fb": {
+          "state": "PUBLISHED",
+          "id": "1701139614846913",
+          "url": null,
+          "sha256": "7ad31ccc962b0a35ba7a60dbb58c7932018e9a4d569cde4527374e531a6692b6",
+          "uploaded_at": "2026-12-29T20:43:17Z",
+          "post_id": "122104005795597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "18412414681202363",
+          "url": null,
+          "sha256": "7ad31ccc962b0a35ba7a60dbb58c7932018e9a4d569cde4527374e531a6692b6",
+          "uploaded_at": "2026-12-29T20:44:23Z"
+        }
+      },
+      "video": "video.mp4"
     },
     "ep13_wrecking_ball": {
       "sha256": "23c8b9b3726ac208c144e3135a3c8e816b57dbb91f1314936590f161d230079e",
