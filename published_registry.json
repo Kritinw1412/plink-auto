@@ -234,12 +234,58 @@
     "ep09_bridge_stress": {
       "video": "renders/ep09_bridge_stress.mp4",
       "sha256": "ce38b62c66c37b5f0cc596f0456cf8c291f9b12c5164371ff3952a57afcb6564",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "public",
+          "id": "BoXyU9pC4XU",
+          "url": "https://youtube.com/shorts/BoXyU9pC4XU",
+          "sha256": "ce38b62c66c37b5f0cc596f0456cf8c291f9b12c5164371ff3952a57afcb6564",
+          "uploaded_at": "2026-12-29T07:58:45Z"
+        },
+        "fb": {
+          "state": "PUBLISHED",
+          "id": "1155634603949240",
+          "url": null,
+          "sha256": "ce38b62c66c37b5f0cc596f0456cf8c291f9b12c5164371ff3952a57afcb6564",
+          "uploaded_at": "2026-12-29T07:58:52Z",
+          "post_id": "122103304599597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "18110303033644627",
+          "url": null,
+          "sha256": "ce38b62c66c37b5f0cc596f0456cf8c291f9b12c5164371ff3952a57afcb6564",
+          "uploaded_at": "2026-12-29T08:00:47Z"
+        }
+      }
     },
     "ep10_laser_royale": {
       "video": "renders/ep10_laser_royale.mp4",
       "sha256": "3fb6cb12969286a158666c877cf6e2a07a07f6233b1c77095ca54d9dfcadeb76",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "public",
+          "id": "9n11AexCmKE",
+          "url": "https://youtube.com/shorts/9n11AexCmKE",
+          "sha256": "3fb6cb12969286a158666c877cf6e2a07a07f6233b1c77095ca54d9dfcadeb76",
+          "uploaded_at": "2026-12-29T08:00:56Z"
+        },
+        "fb": {
+          "state": "PUBLISHED",
+          "id": "1255232857163855",
+          "url": null,
+          "sha256": "3fb6cb12969286a158666c877cf6e2a07a07f6233b1c77095ca54d9dfcadeb76",
+          "uploaded_at": "2026-12-29T08:01:04Z",
+          "post_id": "122103306573597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "18139637446769375",
+          "url": null,
+          "sha256": "3fb6cb12969286a158666c877cf6e2a07a07f6233b1c77095ca54d9dfcadeb76",
+          "uploaded_at": "2026-12-29T08:02:51Z"
+        }
+      }
     },
     "ep201_side_eye_cat": {
       "video": "renders/ep201_side_eye_cat.mp4",
