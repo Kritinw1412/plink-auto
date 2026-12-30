@@ -265,12 +265,8 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-29T01:00:00+07:00",
-      "status": "partial",
+      "status": "pending",
       "results": {
-        "yt": {
-          "ok": false,
-          "error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'locationType': 'other'}]\">"
-        },
         "fb": {
           "ok": true,
           "video_id": "1250296057663041",

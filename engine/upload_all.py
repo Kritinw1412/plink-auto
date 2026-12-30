@@ -176,6 +176,16 @@ def parse_schedule_iso(schedule_str: str | None) -> Tuple[str | None, int | None
 # ---------------------------------------------------------------------------
 # 1. YouTube Shorts (Data API v3 OAuth2 resumable upload)
 # ---------------------------------------------------------------------------
+def sanitize_youtube_text(text: str) -> str:
+    """YouTube Data API rejects '<' and '>' in snippet titles/descriptions."""
+    return (
+        text.replace("->", "→")
+        .replace("<-", "←")
+        .replace("<", "‹")
+        .replace(">", "›")
+    )
+
+
 def upload_youtube(manifest: dict, video_path: Path, env_map: Dict[str, str]) -> dict:
     try:
         from google.auth.transport.requests import Request
@@ -223,8 +233,8 @@ def upload_youtube(manifest: dict, video_path: Path, env_map: Dict[str, str]) ->
 
     body = {
         "snippet": {
-            "title": yt_cfg["title"][:100],
-            "description": yt_cfg["description"],
+            "title": sanitize_youtube_text(yt_cfg["title"])[:100],
+            "description": sanitize_youtube_text(yt_cfg["description"]),
             "tags": yt_cfg.get("tags", []),
             "categoryId": str(yt_cfg.get("category_id", "24")),
         },
@@ -251,7 +261,10 @@ def upload_youtube(manifest: dict, video_path: Path, env_map: Dict[str, str]) ->
         print("    [YT] Thumbnail uploaded automatically.", flush=True)
     except Exception as exc:
         print(f"    [YT] WARN: thumbnail skipped ({exc})", flush=True)
-    return {"video_id": video_id, "url": f"https://youtube.com/shorts/{video_id}", "status": status_body["privacyStatus"]}
+    out = {"video_id": video_id, "url": f"https://youtube.com/shorts/{video_id}", "status": status_body["privacyStatus"]}
+    if "publishAt" in status_body:
+        out["publishAt"] = status_body["publishAt"]
+    return out
 
 
 # ---------------------------------------------------------------------------

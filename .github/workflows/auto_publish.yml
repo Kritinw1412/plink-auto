@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: auto-publish-queue
+  cancel-in-progress: false
+
 jobs:
   publish_due:
     runs-on: ubuntu-latest
