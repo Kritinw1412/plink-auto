@@ -448,7 +448,31 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-30T08:00:00+07:00",
-      "status": "pending"
+      "status": "done",
+      "results": {
+        "yt": {
+          "ok": true,
+          "video_id": "q831V5CwdmU",
+          "url": "https://youtube.com/shorts/q831V5CwdmU",
+          "status": "public"
+        },
+        "fb": {
+          "ok": true,
+          "video_id": "1896453821372928",
+          "state": "PUBLISHED",
+          "response": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122104381269597356"
+          }
+        },
+        "ig": {
+          "ok": true,
+          "media_id": "18028927142706918",
+          "state": "PUBLISHED"
+        }
+      },
+      "ran_at": "2026-12-30T07:45:10Z"
     },
     {
       "id": "ep14",
@@ -461,7 +485,31 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-30T12:00:00+07:00",
-      "status": "pending"
+      "status": "done",
+      "results": {
+        "yt": {
+          "ok": true,
+          "video_id": "P4XL0TdE0kA",
+          "url": "https://youtube.com/shorts/P4XL0TdE0kA",
+          "status": "public"
+        },
+        "fb": {
+          "ok": true,
+          "video_id": "1123397224039579",
+          "state": "PUBLISHED",
+          "response": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122104383213597356"
+          }
+        },
+        "ig": {
+          "ok": true,
+          "media_id": "18002988389868035",
+          "state": "PUBLISHED"
+        }
+      },
+      "ran_at": "2026-12-30T07:45:10Z"
     },
     {
       "id": "ep15",

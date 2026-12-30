@@ -915,11 +915,59 @@
     },
     "ep13_wrecking_ball": {
       "sha256": "23c8b9b3726ac208c144e3135a3c8e816b57dbb91f1314936590f161d230079e",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "public",
+          "id": "q831V5CwdmU",
+          "url": "https://youtube.com/shorts/q831V5CwdmU",
+          "sha256": "23c8b9b3726ac208c144e3135a3c8e816b57dbb91f1314936590f161d230079e",
+          "uploaded_at": "2026-12-30T07:45:19Z"
+        },
+        "fb": {
+          "state": "PUBLISHED",
+          "id": "1896453821372928",
+          "url": null,
+          "sha256": "23c8b9b3726ac208c144e3135a3c8e816b57dbb91f1314936590f161d230079e",
+          "uploaded_at": "2026-12-30T07:45:27Z",
+          "post_id": "122104381269597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "18028927142706918",
+          "url": null,
+          "sha256": "23c8b9b3726ac208c144e3135a3c8e816b57dbb91f1314936590f161d230079e",
+          "uploaded_at": "2026-12-30T07:46:47Z"
+        }
+      },
+      "video": "video.mp4"
     },
     "ep14_hold_the_wall": {
       "sha256": "eaaf0a556db7e240228cf4bc6c749192152552467752a85b9ae2bd47a28c7072",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "public",
+          "id": "P4XL0TdE0kA",
+          "url": "https://youtube.com/shorts/P4XL0TdE0kA",
+          "sha256": "eaaf0a556db7e240228cf4bc6c749192152552467752a85b9ae2bd47a28c7072",
+          "uploaded_at": "2026-12-30T07:46:57Z"
+        },
+        "fb": {
+          "state": "PUBLISHED",
+          "id": "1123397224039579",
+          "url": null,
+          "sha256": "eaaf0a556db7e240228cf4bc6c749192152552467752a85b9ae2bd47a28c7072",
+          "uploaded_at": "2026-12-30T07:47:07Z",
+          "post_id": "122104383213597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "18002988389868035",
+          "url": null,
+          "sha256": "eaaf0a556db7e240228cf4bc6c749192152552467752a85b9ae2bd47a28c7072",
+          "uploaded_at": "2026-12-30T07:48:08Z"
+        }
+      },
+      "video": "video.mp4"
     },
     "ep15_one_line": {
       "sha256": "af9f2dd685f8f137d4453761b25583015bf6ff6db67c458b786c82ac4698a7a4",
