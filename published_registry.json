@@ -1006,7 +1006,38 @@
     },
     "ep16_math_cup": {
       "sha256": "c421c87f4aa03f9cf192486f4292e25c51518c0386da189a49c97cbe6b8c729d",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "public",
+          "id": "-vLG49sN2_I",
+          "url": "https://youtube.com/shorts/-vLG49sN2_I",
+          "sha256": "c421c87f4aa03f9cf192486f4292e25c51518c0386da189a49c97cbe6b8c729d",
+          "uploaded_at": "2026-12-31T20:28:20Z"
+        },
+        "fb": {
+          "state": "PUBLISHED",
+          "id": "1586921349937625",
+          "url": null,
+          "sha256": "c421c87f4aa03f9cf192486f4292e25c51518c0386da189a49c97cbe6b8c729d",
+          "uploaded_at": "2026-12-31T20:28:32Z",
+          "post_id": "122105858529597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "18139487800662547",
+          "url": null,
+          "sha256": "c421c87f4aa03f9cf192486f4292e25c51518c0386da189a49c97cbe6b8c729d",
+          "uploaded_at": "2026-12-31T20:29:47Z"
+        },
+        "tt": {
+          "state": "INBOX_DRAFT",
+          "id": "v_inbox_file~v2.7725567708737275910",
+          "url": null,
+          "sha256": "c421c87f4aa03f9cf192486f4292e25c51518c0386da189a49c97cbe6b8c729d",
+          "uploaded_at": "2026-12-31T20:29:56Z"
+        }
+      },
+      "video": "video.mp4"
     },
     "ep17_math_cup": {
       "sha256": "1a92d73ccb2b153f11d35132e00421cd8f945d2efa5f4a7217768d2a4f955503",
@@ -1178,11 +1209,45 @@
     },
     "ep25_math_cup": {
       "sha256": "a8d88db0a86d769de773d94185c6a695ce299ca6891709565149299455197c97",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "private",
+          "id": "fRbJ3J510p8",
+          "url": "https://youtube.com/shorts/fRbJ3J510p8",
+          "sha256": "a8d88db0a86d769de773d94185c6a695ce299ca6891709565149299455197c97",
+          "uploaded_at": "2026-12-31T20:30:07Z"
+        },
+        "fb": {
+          "state": "SCHEDULED",
+          "id": "2299072167627405",
+          "url": null,
+          "sha256": "a8d88db0a86d769de773d94185c6a695ce299ca6891709565149299455197c97",
+          "uploaded_at": "2026-12-31T20:30:21Z",
+          "post_id": "122105860617597356"
+        }
+      },
+      "video": "video.mp4"
     },
     "ep26_math_cup": {
       "sha256": "5d60c0a355c95ecb8c53fb601c9beeeb0d7efb78e8aeedddc9d236634255e605",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "private",
+          "id": "xGczPf3EQ4s",
+          "url": "https://youtube.com/shorts/xGczPf3EQ4s",
+          "sha256": "5d60c0a355c95ecb8c53fb601c9beeeb0d7efb78e8aeedddc9d236634255e605",
+          "uploaded_at": "2026-12-31T20:30:32Z"
+        },
+        "fb": {
+          "state": "SCHEDULED",
+          "id": "2440405986775159",
+          "url": null,
+          "sha256": "5d60c0a355c95ecb8c53fb601c9beeeb0d7efb78e8aeedddc9d236634255e605",
+          "uploaded_at": "2026-12-31T20:30:46Z",
+          "post_id": "122105860869597356"
+        }
+      },
+      "video": "video.mp4"
     },
     "ep27_math_cup": {
       "sha256": "e2287008c2c69d04ff229a412258653405593c6d2d7bcb1b66ac6baf0a9e1cca",
