@@ -22,6 +22,11 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Sync latest main before running queue
+        run: git pull --ff-only origin main
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -58,7 +63,7 @@ jobs:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
-        run: python -u engine/run_queue.py --queue schedule_queue.json
+        run: python -u engine/run_queue.py --queue schedule_queue.json --max-preschedule-per-run 2
 
       - name: Commit updated queue and registry status
         run: |
