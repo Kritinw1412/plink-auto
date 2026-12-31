@@ -978,7 +978,31 @@
     },
     "ep15_one_line": {
       "sha256": "af9f2dd685f8f137d4453761b25583015bf6ff6db67c458b786c82ac4698a7a4",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "public",
+          "id": "ubzrA2ijJ-Y",
+          "url": "https://youtube.com/shorts/ubzrA2ijJ-Y",
+          "sha256": "af9f2dd685f8f137d4453761b25583015bf6ff6db67c458b786c82ac4698a7a4",
+          "uploaded_at": "2026-12-31T07:53:27Z"
+        },
+        "fb": {
+          "state": "PUBLISHED",
+          "id": "1366829035535454",
+          "url": null,
+          "sha256": "af9f2dd685f8f137d4453761b25583015bf6ff6db67c458b786c82ac4698a7a4",
+          "uploaded_at": "2026-12-31T07:53:38Z",
+          "post_id": "122105312145597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "17958044796083967",
+          "url": null,
+          "sha256": "af9f2dd685f8f137d4453761b25583015bf6ff6db67c458b786c82ac4698a7a4",
+          "uploaded_at": "2026-12-31T07:54:46Z"
+        }
+      },
+      "video": "video.mp4"
     },
     "ep16_math_cup": {
       "sha256": "c421c87f4aa03f9cf192486f4292e25c51518c0386da189a49c97cbe6b8c729d",
@@ -1070,11 +1094,45 @@
     },
     "ep21_math_cup": {
       "sha256": "c617510807626540df1b58625d8487161aa1ce96e0e4e8569a1cde95ebf1f931",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "private",
+          "id": "YBg9oPGI51Y",
+          "url": "https://youtube.com/shorts/YBg9oPGI51Y",
+          "sha256": "c617510807626540df1b58625d8487161aa1ce96e0e4e8569a1cde95ebf1f931",
+          "uploaded_at": "2026-12-31T07:54:58Z"
+        },
+        "fb": {
+          "state": "SCHEDULED",
+          "id": "1709784633978208",
+          "url": null,
+          "sha256": "c617510807626540df1b58625d8487161aa1ce96e0e4e8569a1cde95ebf1f931",
+          "uploaded_at": "2026-12-31T07:55:11Z",
+          "post_id": "122105312775597356"
+        }
+      },
+      "video": "video.mp4"
     },
     "ep22_math_cup": {
       "sha256": "e32d283d8315ea2beec2ea4c2b79020885a218747c09e6042c2edf906cb885de",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "private",
+          "id": "5Unse1VpPak",
+          "url": "https://youtube.com/shorts/5Unse1VpPak",
+          "sha256": "e32d283d8315ea2beec2ea4c2b79020885a218747c09e6042c2edf906cb885de",
+          "uploaded_at": "2026-12-31T07:55:22Z"
+        },
+        "fb": {
+          "state": "SCHEDULED",
+          "id": "1479176407764347",
+          "url": null,
+          "sha256": "e32d283d8315ea2beec2ea4c2b79020885a218747c09e6042c2edf906cb885de",
+          "uploaded_at": "2026-12-31T07:55:34Z",
+          "post_id": "122105312949597356"
+        }
+      },
+      "video": "video.mp4"
     },
     "ep23_math_cup": {
       "sha256": "56507484c42445e87ff099a6e6df27399d440267fb3fe15b2798ccc7b2204df2",
