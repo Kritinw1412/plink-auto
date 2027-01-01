@@ -649,7 +649,7 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-31T12:00:00+07:00",
-      "status": "pending",
+      "status": "partial",
       "results": {
         "yt": {
           "ok": true,
@@ -667,9 +667,19 @@
             "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
             "post_id": "122104981857597356"
           }
+        },
+        "ig": {
+          "ok": true,
+          "media_id": "18115423838346749",
+          "state": "PUBLISHED"
+        },
+        "tt": {
+          "ok": false,
+          "error": "TikTok init failed (401): {\"data\":{},\"error\":{\"code\":\"access_token_invalid\",\"message\":\"The access token is invalid or not found in the request.\",\"log_id\":\"20270102044606C7DDAF297500E9F237D8\"}}"
         }
       },
-      "prescheduled_at": "2026-12-30T21:59:25Z"
+      "prescheduled_at": "2026-12-30T21:59:25Z",
+      "ran_at": "2027-01-01T20:44:35Z"
     },
     {
       "id": "ep19",
@@ -1091,7 +1101,24 @@
       ],
       "mode": "public",
       "schedule_at": "2027-01-03T20:00:00+07:00",
-      "status": "pending"
+      "status": "pending",
+      "results": {
+        "yt": {
+          "ok": false,
+          "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+        },
+        "fb": {
+          "ok": true,
+          "video_id": "1492680499041893",
+          "state": "SCHEDULED",
+          "response": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122106473715597356"
+          }
+        }
+      },
+      "prescheduled_at": "2027-01-01T20:44:35Z"
     },
     {
       "id": "ep32",
@@ -1105,7 +1132,24 @@
       ],
       "mode": "public",
       "schedule_at": "2027-01-04T01:00:00+07:00",
-      "status": "pending"
+      "status": "pending",
+      "results": {
+        "yt": {
+          "ok": false,
+          "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+        },
+        "fb": {
+          "ok": true,
+          "video_id": "1054155131078968",
+          "state": "SCHEDULED",
+          "response": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122106473775597356"
+          }
+        }
+      },
+      "prescheduled_at": "2027-01-01T20:44:35Z"
     },
     {
       "id": "ep33",
