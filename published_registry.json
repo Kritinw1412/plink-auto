@@ -1056,6 +1056,13 @@
           "sha256": "1a92d73ccb2b153f11d35132e00421cd8f945d2efa5f4a7217768d2a4f955503",
           "uploaded_at": "2026-12-30T21:59:56Z",
           "post_id": "122104981617597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "18034358018938126",
+          "url": null,
+          "sha256": "1a92d73ccb2b153f11d35132e00421cd8f945d2efa5f4a7217768d2a4f955503",
+          "uploaded_at": "2027-01-01T07:59:53Z"
         }
       },
       "video": "video.mp4"
@@ -1293,11 +1300,45 @@
     },
     "ep29_math_cup": {
       "sha256": "5f40fa2be0c64884f41aaf9c666f08cb704967e670106fbfd353d1a1d4ea6360",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "private",
+          "id": "ac45BcmKJ-s",
+          "url": "https://youtube.com/shorts/ac45BcmKJ-s",
+          "sha256": "5f40fa2be0c64884f41aaf9c666f08cb704967e670106fbfd353d1a1d4ea6360",
+          "uploaded_at": "2027-01-01T08:00:04Z"
+        },
+        "fb": {
+          "state": "SCHEDULED",
+          "id": "1200755369014148",
+          "url": null,
+          "sha256": "5f40fa2be0c64884f41aaf9c666f08cb704967e670106fbfd353d1a1d4ea6360",
+          "uploaded_at": "2027-01-01T08:00:15Z",
+          "post_id": "122106210315597356"
+        }
+      },
+      "video": "video.mp4"
     },
     "ep30_math_cup": {
       "sha256": "2ccc846bfac3c321714e0cccb901171fb0e2ecb8448817a4b5503eed58a65ad6",
-      "platforms": {}
+      "platforms": {
+        "yt": {
+          "state": "private",
+          "id": "smrVqlwwRKU",
+          "url": "https://youtube.com/shorts/smrVqlwwRKU",
+          "sha256": "2ccc846bfac3c321714e0cccb901171fb0e2ecb8448817a4b5503eed58a65ad6",
+          "uploaded_at": "2027-01-01T08:00:27Z"
+        },
+        "fb": {
+          "state": "SCHEDULED",
+          "id": "1854801852467351",
+          "url": null,
+          "sha256": "2ccc846bfac3c321714e0cccb901171fb0e2ecb8448817a4b5503eed58a65ad6",
+          "uploaded_at": "2027-01-01T08:00:36Z",
+          "post_id": "122106210435597356"
+        }
+      },
+      "video": "video.mp4"
     },
     "ep31_math_cup": {
       "sha256": "911b13ce56fd3fa1b7eb5cf8dd17345fc289c63cd8491fd8a6ac6459afcf338b",
