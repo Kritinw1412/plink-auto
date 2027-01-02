@@ -1112,6 +1112,13 @@
           "sha256": "cbe45a342f09843e2707aa82da752bf43e9e13adc4731c53a24f3d5d590e08a4",
           "uploaded_at": "2026-12-30T22:00:44Z",
           "post_id": "122104982193597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "18110014397655581",
+          "url": null,
+          "sha256": "cbe45a342f09843e2707aa82da752bf43e9e13adc4731c53a24f3d5d590e08a4",
+          "uploaded_at": "2027-01-02T07:39:26Z"
         }
       },
       "video": "video.mp4"

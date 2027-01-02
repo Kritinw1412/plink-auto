@@ -693,7 +693,7 @@
       ],
       "mode": "public",
       "schedule_at": "2026-12-31T20:00:00+07:00",
-      "status": "pending",
+      "status": "partial",
       "results": {
         "yt": {
           "ok": true,
@@ -711,9 +711,19 @@
             "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
             "post_id": "122104982193597356"
           }
+        },
+        "ig": {
+          "ok": true,
+          "media_id": "18110014397655581",
+          "state": "PUBLISHED"
+        },
+        "tt": {
+          "ok": false,
+          "error": "TikTok init failed (401): {\"data\":{},\"error\":{\"code\":\"access_token_invalid\",\"message\":\"The access token is invalid or not found in the request.\",\"log_id\":\"20270102153927C9273B1E7870F30F3B0A\"}}"
         }
       },
-      "prescheduled_at": "2026-12-30T21:59:25Z"
+      "prescheduled_at": "2026-12-30T21:59:25Z",
+      "ran_at": "2027-01-02T07:37:50Z"
     },
     {
       "id": "ep20",
@@ -1118,7 +1128,7 @@
           }
         }
       },
-      "prescheduled_at": "2027-01-01T20:59:05Z"
+      "prescheduled_at": "2027-01-02T07:37:50Z"
     },
     {
       "id": "ep32",
@@ -1149,7 +1159,7 @@
           }
         }
       },
-      "prescheduled_at": "2027-01-01T20:59:05Z"
+      "prescheduled_at": "2027-01-02T07:37:50Z"
     },
     {
       "id": "ep33",
