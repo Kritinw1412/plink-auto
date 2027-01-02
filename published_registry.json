@@ -1140,6 +1140,13 @@
           "sha256": "d8a3337c5e164bbabf9b1db860bb236693db8563451f498d5c8ce051db206213",
           "uploaded_at": "2026-12-30T22:01:07Z",
           "post_id": "122104982439597356"
+        },
+        "ig": {
+          "state": "PUBLISHED",
+          "id": "18115300706298289",
+          "url": null,
+          "sha256": "d8a3337c5e164bbabf9b1db860bb236693db8563451f498d5c8ce051db206213",
+          "uploaded_at": "2027-01-02T18:55:52Z"
         }
       },
       "video": "video.mp4"
